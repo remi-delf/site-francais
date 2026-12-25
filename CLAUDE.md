@@ -10,6 +10,7 @@
 ## Fichiers
 
 - `index.html` : la page. Rien à y changer pour ajouter un texte.
+  Deux écoutes séparées, à garder : « 1. Écouter tout le texte » et « 2. Écouter phrase par phrase » (Avant / Écouter / Après, boucle), puis « 3. Afficher le texte ».
 - `textes.js` : tous les textes, le plus récent en haut. Les deux parcours et les numéros en sont tirés automatiquement (le plus ancien est le n° 1).
 - `audio/<id>-fr.mp3` et `audio/<id>-en.mp3` : un fichier par langue et par texte.
 
@@ -27,6 +28,7 @@ Il fournit le titre, les textes FR et EN et les audios FR et EN, parfois plusieu
 3. Ajouter le texte en haut de `TEXTES` dans `textes.js`, même format que les autres : une phrase FR avec sa phrase EN. Il apparaît ainsi dans les deux parcours.
 4. Petite vérification dans un navigateur :
    - les deux listes, le nouveau texte et un ancien s'affichent et se lisent, sans erreur ;
+   - les deux écoutes marchent, et le compteur « Phrase 1 sur … » donne le bon nombre ;
    - chaque audio va avec son texte et sa langue (bon fichier, nombre et durée des phrases cohérents) ;
    - les temps se suivent et ne dépassent pas la durée de l'audio.
 5. Poser une question seulement s'il y a un problème (fichier manquant, audio qui ne correspond pas, nombre de phrases différent…).
