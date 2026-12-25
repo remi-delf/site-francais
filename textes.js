@@ -3,6 +3,31 @@
 // Chaque phrase : [début en secondes, fin en secondes, "texte"]
 var TEXTES = [
   {
+    id: "activite",
+    titreFr: "Une nouvelle activité",
+    titreEn: "A New Activity",
+    phrases: [
+      { fr: [0.35, 4.68, "Depuis quelques semaines, Marie participe à un club de jardinage dans son quartier."],
+        en: [0, 4.52, "For the past few weeks, Marie has been taking part in a gardening club in her neighbourhood."] },
+      { fr: [5.28, 10.04, "Elle a choisi cette activité parce qu'elle aime les plantes et souhaite apprendre à s'occuper des fleurs."],
+        en: [4.55, 9.46, "She chose this activity because she likes plants and wants to learn how to look after flowers."] },
+      { fr: [10.55, 16.05, "Le club se réunit tous les samedis matin, de neuf heures à onze heures, dans un grand jardin près de chez elle."],
+        en: [10.2, 16.05, "The club meets every Saturday morning, from nine o'clock to eleven o'clock, in a large garden near her home."] },
+      { fr: [16.5, 18.33, "Marie y va avec son voisin Paul."],
+        en: [16.13, 18.12, "Marie goes there with her neighbour Paul."] },
+      { fr: [18.85, 21.8, "Ensemble, ils plantent des fleurs et arrosent les légumes."],
+        en: [18.34, 21.19, "Together, they plant flowers and water the vegetables."] },
+      { fr: [22.42, 25.76, "La semaine dernière, ils ont planté des tomates et des salades."],
+        en: [21.77, 24.52, "Last week, they planted tomatoes and lettuce."] },
+      { fr: [26.26, 30.07, "Le responsable leur a expliqué comment préparer la terre et utiliser les outils."],
+        en: [24.95, 28.5, "The organiser explained how to prepare the soil and use the tools."] },
+      { fr: [30.73, 32.6, "Marie est très contente de cette activité."],
+        en: [28.92, 31.22, "Marie is very happy with this activity."] },
+      { fr: [33.05, 35.24, "Elle souhaite maintenant avoir un petit jardin chez elle."],
+        en: [31.47, 33.55, "She now wants to have a small garden at home."] }
+    ]
+  },
+  {
     id: "achat-en-ligne",
     titreFr: "Qu'as-tu acheté en ligne récemment ?",
     titreEn: "What have you bought online recently?",
