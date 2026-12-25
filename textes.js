@@ -157,21 +157,21 @@ var TEXTES = [
     titreEn: "Do you have a pet?",
     phrases: [
       { fr: [2.66, 5.26, "Oui, j'ai un chat, il s'appelle Biscuit."],
-        en: [0, 2.08, "Yes, I have a cat, his name is Biscuit."] },
+        en: [0, 2.27, "Yes, I have a cat, his name is Biscuit."] },
       { fr: [5.65, 6.68, "Il a trois ans."],
-        en: [2.29, 3.01, "He's three."] },
+        en: [2.46, 3.16, "He's three."] },
       { fr: [7.13, 10.14, "Il est roux et blanc, avec de grands yeux verts."],
-        en: [3.55, 6.05, "He's ginger and white, with big green eyes."] },
+        en: [3.7, 6.4, "He's ginger and white, with big green eyes."] },
       { fr: [10.55, 12.87, "Il est très calme, mais un peu paresseux."],
-        en: [6.21, 8.94, "He's very calm, but also a bit lazy."] },
+        en: [6.68, 9.37, "He's very calm, but also a bit lazy."] },
       { fr: [12.88, 15.23, "Il dort toute la journée sur le canapé."],
-        en: [9.45, 11.45, "All day long, he sleeps on the sofa."] },
+        en: [9.77, 11.71, "All day long, he sleeps on the sofa."] },
       { fr: [15.82, 18.04, "Le soir, il joue avec une petite balle."],
-        en: [11.79, 13.63, "In the evening, he plays with a little ball."] },
+        en: [12.11, 14.1, "In the evening, he plays with a little ball."] },
       { fr: [18.69, 21.16, "J'adore rentrer à la maison et le voir derrière la porte."],
-        en: [14.48, 16.94, "I love coming home and seeing him behind the door."] },
+        en: [14.85, 17.04, "I love coming home and seeing him behind the door."] },
       { fr: [21.54, 23, "Et toi, tu as un animal ?"],
-        en: [17.2, 18.51, "And you, do you have a pet?"] }
+        en: [17.56, 18.67, "And you, do you have a pet?"] }
     ]
   },
   {
