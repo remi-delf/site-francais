@@ -3,6 +3,220 @@
 // Chaque phrase : [début en secondes, fin en secondes, "texte"]
 var TEXTES = [
   {
+    id: "demenagement",
+    titreFr: "Le déménagement",
+    titreEn: "Moving house",
+    phrases: [
+      { fr: [1.91, 5.25, "Le mois dernier, j'ai déménagé dans un appartement plus grand."],
+        en: [0, 1.9, "Last month I moved into a bigger flat."] },
+      { fr: [5.41, 7.47, "Au départ, tout semblait bien organisé."],
+        en: [2.39, 4.93, "At first, everything seemed well organised."] },
+      { fr: [8, 11.1, "Mais le jour J, le camion est arrivé avec deux heures de retard."],
+        en: [5, 7.93, "But on the day, the van arrived two hours late."] },
+      { fr: [11.73, 14.87, "Pendant que mes amis portaient les cartons, il s'est mis à pleuvoir."],
+        en: [8.26, 11.77, "While my friends were carrying the boxes, it started to rain."] },
+      { fr: [15.4, 17.69, "Résultat : certains livres ont été abîmés."],
+        en: [11.8, 13.7, "As a result, some books were damaged."] },
+      { fr: [18.23, 21.21, "Malgré tout, nous avons fini par tout installer avant minuit."],
+        en: [14.26, 17.43, "Despite everything, we managed to set everything up before midnight."] },
+      { fr: [22.02, 25.6, "Avec le recul, c'était une journée épuisante, mais pleine de bons souvenirs."],
+        en: [17.86, 21.48, "Looking back, it was an exhausting day, but full of good memories."] }
+    ]
+  },
+  {
+    id: "langues-parlees",
+    titreFr: "Quelles langues parles-tu ?",
+    titreEn: "What languages do you speak?",
+    phrases: [
+      { fr: [2.04, 4.76, "Je parle anglais, c'est ma langue maternelle."],
+        en: [0, 2.1, "I speak English, it's my mother tongue."] },
+      { fr: [5, 6.95, "J'apprends le français depuis six mois."],
+        en: [2.55, 4.63, "I've been learning French for six months."] },
+      { fr: [7.38, 9.82, "Je comprends bien, mais je parle encore lentement."],
+        en: [4.74, 8.14, "My understanding is good, but I still speak slowly."] },
+      { fr: [10.44, 12.32, "Je connais aussi quelques mots d'espagnol."],
+        en: [8.54, 10.31, "I also know a few words of Spanish."] },
+      { fr: [13.16, 17.27, "Ma langue préférée, c'est le français, parce que c'est une langue très musicale."],
+        en: [11.17, 14.86, "My favourite language is French, because it's a very musical language."] },
+      { fr: [18, 20.71, "Mon rêve : parler avec mes voisins à Montréal."],
+        en: [15.46, 18.89, "My dream: chatting with my neighbours in Montreal."] },
+      { fr: [21.29, 23.22, "Et toi, tu parles combien de langues ?"],
+        en: [19.61, 21.8, "And you, how many languages do you speak?"] }
+    ]
+  },
+  {
+    id: "musique",
+    titreFr: "Quelle musique écoutes-tu ?",
+    titreEn: "What music do you listen to?",
+    phrases: [
+      { fr: [2.04, 4.39, "J'écoute souvent de la musique, surtout le matin."],
+        en: [0, 2.76, "I often listen to music, especially in the morning."] },
+      { fr: [4.88, 6.54, "J'aime beaucoup la pop et le jazz."],
+        en: [2.76, 4.65, "I really like pop and jazz."] },
+      { fr: [7.04, 10.04, "Mon style préféré, c'est la chanson française, pour les paroles."],
+        en: [4.89, 7.79, "My favourite style is French chanson, for the lyrics."] },
+      { fr: [10.91, 13.4, "Dans le bus, j'écoute mes chansons avec mes écouteurs."],
+        en: [8.29, 10.66, "On the bus, I listen to my songs with my earphones."] },
+      { fr: [14.03, 16.98, "Le soir, je chante dans la cuisine, mais pas très bien !"],
+        en: [11.01, 14.73, "In the evening, I sing in the kitchen, but not very well!"] },
+      { fr: [17.59, 19.02, "Je n'aime pas la musique trop forte."],
+        en: [14.95, 16.55, "I don't like music that's too loud."] },
+      { fr: [19.27, 20.9, "Et toi, quelle musique aimes-tu ?"],
+        en: [17.14, 18.47, "And you, what music do you like?"] }
+    ]
+  },
+  {
+    id: "aller-au-travail",
+    titreFr: "Comment vas-tu au travail ?",
+    titreEn: "How do you get to work?",
+    phrases: [
+      { fr: [2.31, 3.85, "Pour aller au travail, je prends le métro."],
+        en: [0, 1.86, "To get to work, I take the metro."] },
+      { fr: [4.19, 6.02, "Le trajet dure vingt minutes."],
+        en: [2.3, 4.09, "The journey takes twenty minutes."] },
+      { fr: [6.38, 8.08, "D'abord, je marche jusqu'à la station."],
+        en: [4.58, 6.08, "First, I walk to the station."] },
+      { fr: [8.37, 10.13, "Ensuite, je change de ligne une fois."],
+        en: [6.44, 7.9, "Then I change lines once."] },
+      { fr: [10.77, 13.28, "Dans le métro, je lis ou j'écoute un podcast."],
+        en: [8.39, 11.29, "On the metro, I read or listen to a podcast."] },
+      { fr: [13.69, 15.46, "Quand il fait beau, je préfère prendre mon vélo."],
+        en: [11.9, 14.1, "When the weather is nice, I prefer to take my bike."] },
+      { fr: [15.73, 17.48, "C'est plus rapide et c'est bon pour la santé."],
+        en: [14.54, 16.24, "It's faster and better for my health."] },
+      { fr: [18.16, 19.66, "Et toi, comment vas-tu au travail ?"],
+        en: [16.92, 18.51, "And you, how do you get to work?"] }
+    ]
+  },
+  {
+    id: "cafe-ou-the",
+    titreFr: "Café ou thé ?",
+    titreEn: "Coffee or tea?",
+    phrases: [
+      { fr: [1.46, 3.77, "Moi, je préfère le café, sans hésiter."],
+        en: [0, 2.13, "Me, I prefer coffee, no question."] },
+      { fr: [4.29, 6.44, "Le matin, je bois un grand café au lait."],
+        en: [2.61, 5.4, "In the morning, I drink a big milky coffee."] },
+      { fr: [6.97, 9.63, "Au bureau, je prends un petit expresso avec mes collègues."],
+        en: [5.83, 8.77, "At the office, I have a small espresso with my colleagues."] },
+      { fr: [10.05, 12.04, "Je ne bois pas de café le soir, sinon je ne dors pas."],
+        en: [9.16, 11.68, "I don't drink coffee in the evening, otherwise I can't sleep."] },
+      { fr: [12.93, 15.23, "Le thé, j'en bois seulement quand je suis malade."],
+        en: [12.18, 14.13, "Tea, I only drink it when I'm ill."] },
+      { fr: [15.81, 18.33, "Mon endroit préféré, c'est le petit café en bas de chez moi."],
+        en: [14.7, 17.67, "My favourite place is the little café downstairs from my flat."] },
+      { fr: [18.85, 20.44, "Et toi, tu es plutôt café ou thé ?"],
+        en: [18.21, 20.76, "And you, are you more of a coffee or a tea person?"] }
+    ]
+  },
+  {
+    id: "jour-prefere",
+    titreFr: "Quel est ton jour préféré ?",
+    titreEn: "What is your favourite day?",
+    phrases: [
+      { fr: [2.63, 4.66, "Mon jour préféré, c'est le vendredi."],
+        en: [0, 1.41, "My favourite day is Friday."] },
+      { fr: [5, 7.5, "Le vendredi, je finis le travail à seize heures."],
+        en: [1.76, 3.93, "On Fridays, I finish work at four."] },
+      { fr: [8.17, 10.24, "Le soir, je retrouve mes amis au restaurant."],
+        en: [4.14, 6.36, "In the evening, I meet my friends at a restaurant."] },
+      { fr: [10.59, 13.5, "On parle, on rit et on oublie la semaine."],
+        en: [6.56, 9.29, "We talk, we laugh and we forget the week."] },
+      { fr: [14.44, 17.03, "Je n'aime pas beaucoup le lundi, parce que je me lève très tôt."],
+        en: [9.83, 12.53, "I don't really like Mondays, because I get up very early."] },
+      { fr: [17.72, 21.59, "Le samedi, c'est bien aussi, mais il y a les courses et le ménage !"],
+        en: [13.05, 16.82, "Saturday is nice too, but there's the shopping and the cleaning!"] },
+      { fr: [22.2, 24, "Et toi, quel est ton jour préféré ?"],
+        en: [17.37, 18.93, "And you, what's your favourite day?"] }
+    ]
+  },
+  {
+    id: "langues-etrangeres",
+    titreFr: "Pourquoi apprendre des langues étrangères ?",
+    titreEn: "Why learn foreign languages?",
+    phrases: [
+      { fr: [3.22, 7.76, "À l'heure de la mondialisation, apprendre des langues étrangères est devenu essentiel."],
+        en: [0, 4.42, "In this era of globalisation, learning foreign languages has become essential."] },
+      { fr: [8.17, 11.68, "Tout d'abord, cela ouvre de nombreuses portes sur le plan professionnel."],
+        en: [5.23, 7.73, "First of all, it opens many doors professionally."] },
+      { fr: [12.2, 17.57, "De plus, parler une autre langue permet de découvrir de nouvelles cultures et de voyager plus facilement."],
+        en: [8.1, 12.44, "Moreover, speaking another language lets you discover new cultures and travel more easily."] },
+      { fr: [17.82, 20.97, "Il est prouvé que l'apprentissage des langues stimule aussi la mémoire."],
+        en: [13.1, 15.89, "It's been proven that learning languages also boosts memory."] },
+      { fr: [21.47, 24.22, "Bien sûr, cela demande du temps et beaucoup de pratique."],
+        en: [16.32, 18.5, "Of course, it takes time and a lot of practice."] },
+      { fr: [24.37, 27.5, "Néanmoins, je suis convaincu que les efforts en valent la peine."],
+        en: [19.02, 21.5, "Nevertheless, I'm convinced the effort is worth it."] },
+      { fr: [27.8, 30.58, "Chaque langue est une fenêtre ouverte sur le monde."],
+        en: [21.91, 24.34, "Every language is a window open onto the world."] }
+    ]
+  },
+  {
+    id: "animal",
+    titreFr: "As-tu un animal de compagnie ?",
+    titreEn: "Do you have a pet?",
+    phrases: [
+      { fr: [2.66, 5.26, "Oui, j'ai un chat, il s'appelle Biscuit."],
+        en: [0, 2.08, "Yes, I have a cat, his name is Biscuit."] },
+      { fr: [5.65, 6.68, "Il a trois ans."],
+        en: [2.29, 3.01, "He's three."] },
+      { fr: [7.13, 10.14, "Il est roux et blanc, avec de grands yeux verts."],
+        en: [3.55, 6.05, "He's ginger and white, with big green eyes."] },
+      { fr: [10.55, 12.87, "Il est très calme, mais un peu paresseux."],
+        en: [6.21, 8.94, "He's very calm, but also a bit lazy."] },
+      { fr: [12.88, 15.23, "Il dort toute la journée sur le canapé."],
+        en: [9.45, 11.45, "All day long, he sleeps on the sofa."] },
+      { fr: [15.82, 18.04, "Le soir, il joue avec une petite balle."],
+        en: [11.79, 13.63, "In the evening, he plays with a little ball."] },
+      { fr: [18.69, 21.16, "J'adore rentrer à la maison et le voir derrière la porte."],
+        en: [14.48, 16.94, "I love coming home and seeing him behind the door."] },
+      { fr: [21.54, 23, "Et toi, tu as un animal ?"],
+        en: [17.2, 18.51, "And you, do you have a pet?"] }
+    ]
+  },
+  {
+    id: "saison",
+    titreFr: "Quelle est ta saison préférée ?",
+    titreEn: "What is your favourite season?",
+    phrases: [
+      { fr: [1.98, 3.95, "Ma saison préférée, c'est l'automne."],
+        en: [0, 1.93, "My favourite season is autumn."] },
+      { fr: [4.46, 8.8, "J'aime les couleurs des arbres : rouges, jaunes et orange."],
+        en: [2.27, 5.88, "I love the colours of the trees: red, yellow and orange."] },
+      { fr: [9.23, 10.91, "Il fait frais, mais pas trop froid."],
+        en: [6.34, 7.97, "It's cool, but not too cold."] },
+      { fr: [11.56, 14.54, "En automne, je me promène dans le parc et je ramasse des feuilles."],
+        en: [8.48, 11.07, "In autumn, I walk in the park and pick up leaves."] },
+      { fr: [15.07, 17.14, "Le week-end, je prépare une bonne soupe."],
+        en: [11.52, 13.39, "At the weekend, I make a nice soup."] },
+      { fr: [17.38, 20.03, "Je n'aime pas l'été, parce qu'il fait trop chaud pour moi."],
+        en: [13.88, 16.65, "I don't like summer, because it's too hot for me."] },
+      { fr: [20.48, 22.02, "Et toi, quelle saison préfères-tu ?"],
+        en: [17.33, 19.23, "And you, which season do you prefer?"] }
+    ]
+  },
+  {
+    id: "promenade",
+    titreFr: "Où aimes-tu te promener ?",
+    titreEn: "Where do you like to go for a walk?",
+    phrases: [
+      { fr: [2.1, 4.44, "J'aime me promener au bord du fleuve, près de chez moi."],
+        en: [0, 2.72, "I like walking along the river, near my home."] },
+      { fr: [4.88, 7.49, "Il y a un long chemin avec des arbres et des bancs."],
+        en: [2.93, 5.86, "There's a long path with trees and benches."] },
+      { fr: [8.06, 9.97, "Le dimanche matin, j'y vais avec mon chien."],
+        en: [6.34, 8.44, "On Sunday mornings, I go there with my dog."] },
+      { fr: [10.45, 12.4, "On croise des familles et des cyclistes."],
+        en: [8.87, 11.7, "We pass lots of families and cyclists."] },
+      { fr: [12.92, 15.18, "Quand il fait beau, je m'arrête pour boire un café."],
+        en: [12.28, 14.78, "When the weather is nice, I stop for a coffee."] },
+      { fr: [15.94, 18.91, "Cette promenade me fait beaucoup de bien après une longue semaine."],
+        en: [15.42, 17.93, "This walk does me a lot of good after a long week."] },
+      { fr: [19.56, 21.53, "Et toi, où aimes-tu te promener ?"],
+        en: [18.41, 20.62, "And you, where do you like to go for a walk?"] }
+    ]
+  },
+  {
     id: "jour-de-conge",
     titreFr: "Que fais-tu un jour de congé ?",
     titreEn: "What do you do on a day off?",
