@@ -3,6 +3,27 @@
 // Chaque phrase : [début en secondes, fin en secondes, "texte"]
 var TEXTES = [
   {
+    id: "achat-en-ligne",
+    titreFr: "Qu'as-tu acheté en ligne récemment ?",
+    titreEn: "What have you bought online recently?",
+    phrases: [
+      { fr: [0, 3.5, "La semaine dernière, j'ai acheté des chaussures de course en ligne."],
+        en: [0, 2.5, "Last week, I bought running shoes online."] },
+      { fr: [3.6, 6.3, "J'ai comparé les prix sur plusieurs sites."],
+        en: [2.65, 4.85, "I compared prices on several sites."] },
+      { fr: [6.63, 9.05, "J'ai choisi une paire bleue, en promotion."],
+        en: [5.1, 7.05, "I chose a blue pair, on sale."] },
+      { fr: [9.58, 11.65, "Le colis est arrivé deux jours après."],
+        en: [7.92, 9.75, "The parcel arrived two days later."] },
+      { fr: [12.6, 15.45, "Malheureusement, les chaussures étaient trop petites."],
+        en: [10.45, 12.4, "Unfortunately, the shoes were too small."] },
+      { fr: [15.93, 20.12, "Alors, je les ai renvoyées et j'ai commandé une autre pointure."],
+        en: [12.43, 15.2, "So I sent them back and ordered another size."] },
+      { fr: [20.87, 23.88, "La prochaine fois, je vais les essayer en magasin !"],
+        en: [15.9, 18.24, "Next time, I'll try them on in the shop!"] }
+    ]
+  },
+  {
     id: "jardin",
     titreFr: "Le jardin sur le balcon",
     titreEn: "The Balcony Garden",
