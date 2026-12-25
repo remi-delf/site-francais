@@ -1,0 +1,36 @@
+# Site « Mes textes en français »
+
+- Dépôt : remi-delf/site-francais, branche `main` (GitHub Pages)
+- Lien, à ne jamais changer : https://remi-delf.github.io/site-francais/
+- Projet séparé du site DELF et de Nova : ne toucher à rien d'autre que ce dossier.
+- Échange privé entre deux personnes, mais le site et le dépôt sont **publics** : n'y mettre aucune information personnelle.
+- Rester simple et rapide. L'utilisateur est débutant : répondre en français, sans jargon.
+- Demander avant d'installer ou d'acheter quoi que ce soit.
+
+## Fichiers
+
+- `index.html` : la page. Rien à y changer pour ajouter un texte.
+- `textes.js` : tous les textes, le plus récent en haut. Les deux parcours et les numéros en sont tirés automatiquement (le plus ancien est le n° 1).
+- `audio/<id>-fr.mp3` et `audio/<id>-en.mp3` : un fichier par langue et par texte.
+
+`<id>` : court, en minuscules, sans accent ni espace (ex. `jardin`), unique, et ne finit pas par `-anglais`. Interdits : `accueil`, `francais`, `anglais`. Ne jamais changer l'id d'un texte en ligne : il fait partie de son lien (`#jardin`, `#jardin-anglais`).
+
+## Quand l'utilisateur dit « ajoute ce texte »
+
+Il fournit le titre, les textes FR et EN et les audios FR et EN, parfois plusieurs textes à la fois.
+
+1. Convertir les audios en MP3 :
+   `ffmpeg -i SOURCE -map 0:a:0 -map_metadata -1 -ac 1 -ar 24000 -b:a 64k audio/<id>-fr.mp3`
+2. Les découper phrase par phrase : on garde un seul MP3 par langue et on note le début et la fin de chaque phrase, en secondes, dans `textes.js`. Repérer les silences dans le MP3 final :
+   `ffmpeg -hide_banner -i audio/<id>-fr.mp3 -af silencedetect=n=-35dB:d=0.25 -f null -`
+   Début environ 0,1 s avant la voix, fin environ 0,1 s après. Attention aux pauses à l'intérieur d'une phrase.
+3. Ajouter le texte en haut de `TEXTES` dans `textes.js`, même format que les autres : une phrase FR avec sa phrase EN. Il apparaît ainsi dans les deux parcours.
+4. Petite vérification dans un navigateur :
+   - les deux listes, le nouveau texte et un ancien s'affichent et se lisent, sans erreur ;
+   - chaque audio va avec son texte et sa langue (bon fichier, nombre et durée des phrases cohérents) ;
+   - les temps se suivent et ne dépassent pas la durée de l'audio.
+5. Poser une question seulement s'il y a un problème (fichier manquant, audio qui ne correspond pas, nombre de phrases différent…).
+6. Résumer en quelques lignes, puis attendre son « OK ».
+7. Après son « OK » seulement : mettre en ligne (pousser sur `main`), puis vérifier sur le vrai lien que le nouveau texte et ses audios répondent.
+
+Ne pas mettre les fichiers sources (audios d'origine, documents) dans le dépôt.
