@@ -16,6 +16,8 @@
 
 `<id>` : court, en minuscules, sans accent ni espace (ex. `jardin`), unique, et ne finit pas par `-anglais`. Interdits : `accueil`, `francais`, `anglais`. Ne jamais changer l'id d'un texte en ligne : il fait partie de son lien (`#jardin`, `#jardin-anglais`).
 
+Dans les deux parcours, tous les boutons, consignes et titres sont en français, avec l'anglais juste en dessous, plus petit. Les titres des textes suivent automatiquement (`titreFr`, `titreEn`).
+
 ## Quand l'utilisateur dit « ajoute ce texte »
 
 Il fournit le titre, les textes FR et EN et les audios FR et EN, parfois plusieurs textes à la fois.

@@ -13,35 +13,39 @@ a.retour{color:var(--blue);display:inline-block;padding:10px 0} audio{width:100%
 .ph b{color:var(--blue);font-size:12px} .ph.actif{background:var(--soft);outline:2px solid var(--blue)}
 .boucle{display:flex;gap:10px;align-items:center;background:var(--bg);padding:10px 0} .boucle input{width:22px;height:22px}
 .titre{font-weight:bold;margin:8px 0 4px}
-button{display:block;width:100%;min-height:48px;margin:8px 0;border:2px solid var(--blue);border-radius:12px;background:var(--card);color:var(--blue);font:bold 17px system-ui,sans-serif;cursor:pointer}
+button{display:block;width:100%;min-height:48px;padding:7px 6px;margin:8px 0;border:2px solid var(--blue);border-radius:12px;background:var(--card);color:var(--blue);font:bold 17px system-ui,sans-serif;cursor:pointer}
 div.ph{padding:4px 8px;line-height:1.6} .paire{padding:8px 0;border-bottom:1px solid var(--line)}
 .paire{display:flex;flex-direction:column} .vers-en .paire{flex-direction:column-reverse}
 #texte:not(.vers-en) .ph.en,#texte.vers-en .ph.fr{font-style:italic;opacity:.85}
 #texte.sans-trad:not(.vers-en) .ph.en,#texte.sans-trad.vers-en .ph.fr{display:none}
 .carres{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:40px}
-.carres a.carte{aspect-ratio:1;display:flex;align-items:center;justify-content:center;text-align:center;font-size:20px;margin:0;border:2px solid var(--blue)}
-.trois{display:flex;gap:8px} .trois button{font-size:15px;padding:0 4px} #num{margin:0;text-align:center}
+.carres a.carte{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:20px;margin:0;border:2px solid var(--blue)}
+.trois{display:flex;gap:8px} .trois button{font-size:15px;padding:7px 4px} #num{margin:0;text-align:center}
+small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.85} h1 small{font-size:19px;margin-top:4px} .trois small{font-size:13px}
+@media(max-width:359px){.carres a.carte{padding:8px;font-size:18px} .trois{gap:6px} .trois button{font-size:14px;padding:7px 0}}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
-<div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français</a><a class="carte" href="#anglais">J'apprends l'anglais</a></div>
-<div id="francais" hidden><a class="retour" href="#accueil">← Accueil</a><h1>J'apprends le français</h1></div>
-<div id="anglais" hidden><a class="retour" href="#accueil">← Accueil</a><h1>J'apprends l'anglais</h1></div>
-<div id="lecture" hidden><a class="retour" id="liste-retour" href="#francais">← Tous les textes</a><a class="carte" id="autre" href="#accueil">Voir la version anglaise</a><h1 id="h-titre"></h1>
-<p>Appuie sur une phrase pour l'écouter. Appuie encore pour la réécouter.</p>
+<div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a></div>
+<div id="francais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends le français<small lang="en">I'm learning French</small></h1></div>
+<div id="anglais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends l'anglais<small lang="en">I'm learning English</small></h1></div>
+<div id="lecture" hidden><a class="retour" id="liste-retour" href="#francais">← Tous les textes<small lang="en">All texts</small></a><a class="carte" id="autre" href="#accueil"></a><h1 id="h-titre"></h1>
 
-<section class="carte"><div id="bloc-fr"><p class="titre">1. Écouter tout le texte</p><audio id="a-fr" controls preload="auto"></audio></div><div id="bloc-en"><p class="titre">1. Écouter tout le texte</p><audio id="a-en" controls preload="auto"></audio></div></section>
-<section class="carte"><p class="titre">2. Écouter phrase par phrase</p><p id="num"></p>
-<div class="trois"><button type="button" id="prec">◀ Avant</button><button type="button" id="rejouer">▶ Écouter</button><button type="button" id="suiv">Après ▶</button></div>
-<label class="boucle"><input type="checkbox" id="boucle"> Répéter la phrase en boucle</label><audio id="p-fr" preload="auto"></audio><audio id="p-en" preload="auto"></audio></section>
-<button type="button" id="b-texte" aria-expanded="false">3. Afficher le texte</button>
-<section class="carte sans-trad" id="texte" hidden><button type="button" id="b-en" aria-expanded="false">Afficher la traduction</button></section></div>
+<section class="carte"><div id="bloc-fr"><p class="titre">1. Écouter tout le texte<small lang="en">Listen to the whole text</small></p><audio id="a-fr" controls preload="auto"></audio></div><div id="bloc-en"><p class="titre">1. Écouter tout le texte<small lang="en">Listen to the whole text</small></p><audio id="a-en" controls preload="auto"></audio></div></section>
+<section class="carte"><p class="titre">2. Écouter phrase par phrase<small lang="en">Listen sentence by sentence</small></p>
+<p>Appuie sur une phrase pour l'écouter. Appuie encore pour la réécouter.<small lang="en">Tap a sentence to hear it. Tap again to replay it.</small></p><p id="num"></p>
+<div class="trois"><button type="button" id="prec">◀ Avant<small lang="en">Previous</small></button><button type="button" id="rejouer">▶ Écouter<small lang="en">Listen</small></button><button type="button" id="suiv">Après ▶<small lang="en">Next</small></button></div>
+<label class="boucle"><input type="checkbox" id="boucle"> <span>Répéter la phrase en boucle<small lang="en">Repeat the sentence</small></span></label><audio id="p-fr" preload="auto"></audio><audio id="p-en" preload="auto"></audio></section>
+<button type="button" id="b-texte" aria-expanded="false">3. Afficher le texte<small lang="en">Show the text</small></button>
+<section class="carte sans-trad" id="texte" hidden><button type="button" id="b-en" aria-expanded="false">Afficher la traduction<small lang="en">Show the translation</small></button></section></div>
 </main><script src="textes.js"></script><script>
 // Les textes sont dans textes.js, les audios dans audio/. Rien à changer ici pour ajouter un texte.
 var courant=null,seg=null,idx=0;
 function el(id){return document.getElementById(id)}
+// Français, avec l'anglais dessous en plus petit
+function deux(e,fr,en){var s=document.createElement("small");s.lang="en";s.textContent=en;e.replaceChildren(fr.replace(/ ([?!])/g,"\u00a0$1"),s)}
 TEXTES.forEach(function(x,i){var n=TEXTES.length-i;
-  [["francais",x.id,x.titreFr],["anglais",x.id+"-anglais",x.titreEn]].forEach(function(c){
-    var a=document.createElement("a");a.className="carte";a.href="#"+c[1];a.textContent=n+". "+c[2];el(c[0]).appendChild(a)})});
+  [["francais",x.id],["anglais",x.id+"-anglais"]].forEach(function(c){
+    var a=document.createElement("a");a.className="carte";a.href="#"+c[1];deux(a,n+". "+x.titreFr,x.titreEn);el(c[0]).appendChild(a)})});
 function phrase(l,p){var d=document.createElement("div"),b=document.createElement("b");
   d.className="ph "+l;d.lang=l;d.setAttribute("role","button");d.tabIndex=0;d.dataset.l=l;d.dataset.d=p[0];d.dataset.f=p[1];
   b.setAttribute("aria-hidden","true");b.textContent="▶";d.append(b," "+p[2]);
@@ -61,16 +65,16 @@ document.getElementById("liste-retour").setAttribute("href",en?"#anglais":"#fran
 document.querySelectorAll("audio").forEach(function(x){x.pause()});
 if(!j){scrollTo(0,0);return}
 charger(x);
-var au=document.getElementById("autre");au.setAttribute("href","#"+x.id+(en?"":"-anglais"));au.textContent=en?"Voir la version française":"Voir la version anglaise";
-document.getElementById("h-titre").textContent=en?x.titreEn:x.titreFr;
+var au=document.getElementById("autre");au.setAttribute("href","#"+x.id+(en?"":"-anglais"));en?deux(au,"Voir la version française","See the French version"):deux(au,"Voir la version anglaise","See the English version");
+deux(el("h-titre"),x.titreFr,x.titreEn);
 document.getElementById("bloc-fr").hidden=en;document.getElementById("bloc-en").hidden=!en;
 var t=document.getElementById("texte");t.hidden=true;t.classList.toggle("vers-en",en);t.classList.add("sans-trad");
-document.getElementById("b-texte").textContent="3. Afficher le texte";document.getElementById("b-en").textContent="Afficher la traduction";
+deux(el("b-texte"),"3. Afficher le texte","Show the text");deux(el("b-en"),"Afficher la traduction","Show the translation");
 document.getElementById("b-texte").setAttribute("aria-expanded",false);document.getElementById("b-en").setAttribute("aria-expanded",false);
 document.querySelectorAll(".ph.actif").forEach(function(x){x.classList.remove("actif")});idx=0;seg=null;numero();scrollTo(0,0)}
 var audios=document.querySelectorAll("audio");
 function langue(){return document.getElementById("texte").classList.contains("vers-en")?"en":"fr"}
-function numero(){document.getElementById("num").textContent="Phrase "+(idx+1)+" sur "+document.querySelectorAll(".ph."+langue()).length}
+function numero(){var n=document.querySelectorAll(".ph."+langue()).length;deux(el("num"),"Phrase "+(idx+1)+" sur "+n,"Sentence "+(idx+1)+" of "+n)}
 function aller(pas){var l=document.querySelectorAll(".ph."+langue());idx=Math.max(0,Math.min(l.length-1,idx+pas));l[idx].click();
 if(!document.getElementById("texte").hidden)l[idx].scrollIntoView({block:"nearest"})}
 document.getElementById("prec").onclick=function(){aller(-1)};
@@ -97,10 +101,10 @@ function jouer(p){var a=el("p-"+p.dataset.l);idx=Array.prototype.indexOf.call(do
   if(a.readyState>0)a.currentTime=s.d;
   else{s.attente=true;a.addEventListener("loadedmetadata",function(){if(seg===s){a.currentTime=s.d;s.attente=false}},{once:true})}
   a.play().catch(function(){})}
-function bascule(btn,montre,oui,non){btn.textContent=montre?oui:non;btn.setAttribute("aria-expanded",montre)}
+function bascule(btn,montre,oui,non){deux.apply(null,[btn].concat(montre?oui:non));btn.setAttribute("aria-expanded",montre)}
 var bt=document.getElementById("b-texte"),be=document.getElementById("b-en"),tx=document.getElementById("texte");
-bt.onclick=function(){tx.hidden=!tx.hidden;bascule(bt,!tx.hidden,"Cacher le texte","3. Afficher le texte")};
-be.onclick=function(){var v=!tx.classList.toggle("sans-trad");bascule(be,v,"Cacher la traduction","Afficher la traduction")};
+bt.onclick=function(){tx.hidden=!tx.hidden;bascule(bt,!tx.hidden,["Cacher le texte","Hide the text"],["3. Afficher le texte","Show the text"])};
+be.onclick=function(){var v=!tx.classList.toggle("sans-trad");bascule(be,v,["Cacher la traduction","Hide the translation"],["Afficher la traduction","Show the translation"])};
 document.querySelectorAll('a[href^="#"]').forEach(function(l){l.addEventListener("click",function(e){e.preventDefault();var h=l.getAttribute("href");
 try{history.pushState(null,"",h)}catch(x){}voir(h)})});
 addEventListener("popstate",function(){voir()});addEventListener("hashchange",function(){voir()});voir();
