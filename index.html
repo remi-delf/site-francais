@@ -89,7 +89,7 @@ function suivre(a){
   requestAnimationFrame(function(){suivre(a)});
 }
 audios.forEach(function(a){
-  a.addEventListener("play",function(){audios.forEach(function(o){if(o!==a)o.pause()});suivre(a)});
+  a.addEventListener("play",function(){audios.forEach(function(o){if(o!==a)o.pause()});if(seg&&seg.a!==a)seg=null;suivre(a)});
   a.addEventListener("ended",function(){if(seg&&seg.a===a&&document.getElementById("boucle").checked){a.currentTime=seg.d;a.play()}});
 });
 function jouer(p){var a=el("p-"+p.dataset.l);idx=Array.prototype.indexOf.call(document.querySelectorAll(".ph."+p.dataset.l),p);numero();a.pause();
