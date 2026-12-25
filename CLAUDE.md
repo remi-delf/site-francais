@@ -32,7 +32,8 @@ Il fournit le titre, les textes FR et EN et les audios FR et EN, parfois plusieu
    - chaque audio va avec son texte et sa langue (bon fichier, nombre et durée des phrases cohérents) ;
    - les temps se suivent et ne dépassent pas la durée de l'audio.
 5. Poser une question seulement s'il y a un problème (fichier manquant, audio qui ne correspond pas, nombre de phrases différent…).
-6. Résumer en quelques lignes, puis attendre son « OK ».
+6. Mettre à jour l'aperçu privé (artifact claude.ai « Aperçu – Mes textes en français » : la page en un seul fichier, textes et audios inclus) et lui donner le lien. Ne pas envoyer l'aperçu en fichier HTML : les boutons n'y marchent pas chez lui. Ne pas écrire le lien privé dans ce dépôt public.
+   Résumer en quelques lignes, puis attendre son « OK ».
 7. Après son « OK » seulement : mettre en ligne (pousser sur `main`), puis vérifier sur le vrai lien que le nouveau texte et ses audios répondent.
 
 Ne pas mettre les fichiers sources (audios d'origine, documents) dans le dépôt.
