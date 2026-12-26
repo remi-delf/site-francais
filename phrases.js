@@ -2,6 +2,31 @@
 // Même format que textes.js. Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var THEMES = [
   {
+    id: "maison",
+    titreFr: "Maison et ménage",
+    titreEn: "Home and chores",
+    phrases: [
+      { fr: [0, 3.16, "Après avoir envoyé mes devoirs, je vais faire la vaisselle."],
+        en: [0, 2.87, "After sending my homework, I'm going to do the washing-up."] },
+      { fr: [4.69, 6.42, "Je plie une feuille de papier en deux."],
+        en: [4.42, 6.06, "I fold a sheet of paper in half."] },
+      { fr: [7.36, 9.32, "Je plie une serviette de table en deux."],
+        en: [7.69, 9.09, "I fold a napkin in half."] },
+      { fr: [10.68, 12.23, "J'ai plié la couverture en deux."],
+        en: [10.44, 11.95, "I folded the blanket in half."] },
+      { fr: [13.31, 14.94, "Je ne veux pas allumer le chauffage."],
+        en: [13.48, 15.07, "I don't want to turn the heating on."] },
+      { fr: [15.79, 17.26, "J'ai besoin d'une couverture."],
+        en: [15.61, 16.52, "I need a blanket."] },
+      { fr: [18.2, 19.64, "Je veux nettoyer les toilettes."],
+        en: [17.84, 19, "I want to clean the toilet."] },
+      { fr: [20.53, 22.03, "Je veux nettoyer la salle de bains."],
+        en: [20.12, 21.44, "I want to clean the bathroom."] },
+      { fr: [23, 24.27, "Je veux nettoyer la douche."],
+        en: [22.6, 23.7, "I want to clean the shower."] }
+    ]
+  },
+  {
     id: "restaurant",
     titreFr: "Au restaurant",
     titreEn: "At the restaurant",
