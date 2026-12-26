@@ -23,11 +23,14 @@ div.ph{padding:4px 8px;line-height:1.6} .paire{padding:8px 0;border-bottom:1px s
 .trois{display:flex;gap:8px} .trois button{font-size:15px;padding:7px 4px} #num{margin:0;text-align:center}
 small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.85} h1 small{font-size:19px;margin-top:4px} .trois small{font-size:13px}
 @media(max-width:359px){.carres a.carte{padding:8px;font-size:18px} .trois{gap:6px} .trois button{font-size:14px;padding:7px 0}}
+a.rubrique{border:2px solid var(--blue)}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
 <div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a></div>
-<div id="francais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends le français<small lang="en">I'm learning French</small></h1></div>
-<div id="anglais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends l'anglais<small lang="en">I'm learning English</small></h1></div>
+<div id="francais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends le français<small lang="en">I'm learning French</small></h1><a class="carte rubrique" href="#phrases">Phrases utiles<small lang="en">Useful phrases</small></a></div>
+<div id="phrases" hidden><a class="retour" href="#francais">← J'apprends le français<small lang="en">I'm learning French</small></a><h1>Phrases utiles<small lang="en">Useful phrases</small></h1></div>
+<div id="anglais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends l'anglais<small lang="en">I'm learning English</small></h1><a class="carte rubrique" href="#phrases-anglais">Phrases utiles<small lang="en">Useful phrases</small></a></div>
+<div id="phrases-anglais" hidden><a class="retour" href="#anglais">← J'apprends l'anglais<small lang="en">I'm learning English</small></a><h1>Phrases utiles<small lang="en">Useful phrases</small></h1></div>
 <div id="lecture" hidden><a class="retour" id="liste-retour" href="#francais">← Tous les textes<small lang="en">All texts</small></a><a class="carte" id="autre" href="#accueil"></a><h1 id="h-titre"></h1>
 
 <section class="carte"><div id="bloc-fr"><p class="titre">1. Écouter tout le texte<small lang="en">Listen to the whole text</small></p><audio id="a-fr" controls preload="auto"></audio></div><div id="bloc-en"><p class="titre">1. Écouter tout le texte<small lang="en">Listen to the whole text</small></p><audio id="a-en" controls preload="auto"></audio></div></section>
@@ -37,15 +40,17 @@ small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.
 <label class="boucle"><input type="checkbox" id="boucle"> <span>Répéter la phrase en boucle<small lang="en">Repeat the sentence</small></span></label><audio id="p-fr" preload="auto"></audio><audio id="p-en" preload="auto"></audio></section>
 <button type="button" id="b-texte" aria-expanded="false">3. Afficher le texte<small lang="en">Show the text</small></button>
 <section class="carte sans-trad" id="texte" hidden><button type="button" id="b-en" aria-expanded="false">Afficher la traduction<small lang="en">Show the translation</small></button></section></div>
-</main><script src="textes.js"></script><script>
-// Les textes sont dans textes.js, les audios dans audio/. Rien à changer ici pour ajouter un texte.
+</main><script src="textes.js"></script><script src="phrases.js"></script><script>
+// Les textes sont dans textes.js, les phrases utiles dans phrases.js, les audios dans audio/. Rien à changer ici pour en ajouter.
 var courant=null,seg=null,idx=0;
 function el(id){return document.getElementById(id)}
 // Français, avec l'anglais dessous en plus petit
 function deux(e,fr,en){var s=document.createElement("small");s.lang="en";s.textContent=en;e.replaceChildren(fr.replace(/ ([?!])/g,"\u00a0$1"),s)}
-TEXTES.forEach(function(x,i){var n=TEXTES.length-i;
-  [["francais",x.id],["anglais",x.id+"-anglais"]].forEach(function(c){
-    var a=document.createElement("a");a.className="carte";a.href="#"+c[1];deux(a,n+". "+x.titreFr,x.titreEn);el(c[0]).appendChild(a)})});
+var LISTES=["francais","anglais","phrases","phrases-anglais"];
+function lister(t,lf,la){t.forEach(function(x,i){var n=t.length-i;
+  [[lf,x.id],[la,x.id+"-anglais"]].forEach(function(c){
+    var a=document.createElement("a");a.className="carte";a.href="#"+c[1];deux(a,n+". "+x.titreFr,x.titreEn);el(c[0]).appendChild(a)})})}
+lister(TEXTES,"francais","anglais");lister(THEMES,"phrases","phrases-anglais");
 function phrase(l,p){var d=document.createElement("div"),b=document.createElement("b");
   d.className="ph "+l;d.lang=l;d.setAttribute("role","button");d.tabIndex=0;d.dataset.l=l;d.dataset.d=p[0];d.dataset.f=p[1];
   b.setAttribute("aria-hidden","true");b.textContent="▶";d.append(b," "+p[2]);
@@ -57,14 +62,15 @@ function charger(x){if(courant===x)return;courant=x;seg=null;
   x.phrases.forEach(function(p){var d=document.createElement("div");d.className="paire";d.append(phrase("fr",p.fr),phrase("en",p.en));el("texte").appendChild(d)});
   ["fr","en"].forEach(function(l){el("a-"+l).src=el("p-"+l).src="audio/"+x.id+"-"+l+".mp3"})}
 function voir(h){if(typeof h!=="string")h=location.hash;var en=false,x=null;
-TEXTES.forEach(function(y){if(h==="#"+y.id){x=y;en=false}else if(h==="#"+y.id+"-anglais"){x=y;en=true}});
+TEXTES.concat(THEMES).forEach(function(y){if(h==="#"+y.id){x=y;en=false}else if(h==="#"+y.id+"-anglais"){x=y;en=true}});
 var j=!!x;
-document.getElementById("lecture").hidden=!j;document.getElementById("accueil").hidden=j||h==="#francais"||h==="#anglais";
-document.getElementById("francais").hidden=h!=="#francais";document.getElementById("anglais").hidden=h!=="#anglais";
-document.getElementById("liste-retour").setAttribute("href",en?"#anglais":"#francais");
+document.getElementById("lecture").hidden=!j;document.getElementById("accueil").hidden=j||LISTES.indexOf(h.slice(1))>=0;
+LISTES.forEach(function(l){el(l).hidden=h!=="#"+l});
 document.querySelectorAll("audio").forEach(function(x){x.pause()});
 if(!j){scrollTo(0,0);return}
 charger(x);
+var th=THEMES.indexOf(x)>=0,lr=el("liste-retour");lr.setAttribute("href","#"+LISTES[(th?2:0)+(en?1:0)]);
+th?deux(lr,"← Phrases utiles","Useful phrases"):deux(lr,"← Tous les textes","All texts");
 var au=document.getElementById("autre");au.setAttribute("href","#"+x.id+(en?"":"-anglais"));en?deux(au,"Voir la version française","See the French version"):deux(au,"Voir la version anglaise","See the English version");
 deux(el("h-titre"),x.titreFr,x.titreEn);
 document.getElementById("bloc-fr").hidden=en;document.getElementById("bloc-en").hidden=!en;

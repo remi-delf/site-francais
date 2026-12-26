@@ -12,9 +12,10 @@
 - `index.html` : la page. Rien à y changer pour ajouter un texte.
   Deux écoutes séparées, à garder : « 1. Écouter tout le texte » et « 2. Écouter phrase par phrase » (Avant / Écouter / Après, boucle), puis « 3. Afficher le texte ».
 - `textes.js` : tous les textes, le plus récent en haut. Les deux parcours et les numéros en sont tirés automatiquement (le plus ancien est le n° 1).
-- `audio/<id>-fr.mp3` et `audio/<id>-en.mp3` : un fichier par langue et par texte.
+- `phrases.js` : rubrique « Phrases utiles / Useful phrases », présente dans chaque parcours (`#phrases`, `#phrases-anglais`). Un bloc par thème, le plus récent en haut, même format et même fonctionnement que les textes.
+- `audio/<id>-fr.mp3` et `audio/<id>-en.mp3` : un fichier par langue et par texte ou thème.
 
-`<id>` : court, en minuscules, sans accent ni espace (ex. `jardin`), unique, et ne finit pas par `-anglais`. Interdits : `accueil`, `francais`, `anglais`. Ne jamais changer l'id d'un texte en ligne : il fait partie de son lien (`#jardin`, `#jardin-anglais`).
+`<id>` : court, en minuscules, sans accent ni espace (ex. `jardin`), unique, et ne finit pas par `-anglais`. Unique aussi entre textes et thèmes. Interdits : `accueil`, `francais`, `anglais`, `phrases`, `lecture`, `texte`. Ne jamais changer l'id d'un texte en ligne : il fait partie de son lien (`#jardin`, `#jardin-anglais`).
 
 Dans les deux parcours, tous les boutons, consignes et titres sont en français, avec l'anglais juste en dessous, plus petit. Les titres des textes suivent automatiquement (`titreFr`, `titreEn`).
 
@@ -37,5 +38,7 @@ Il fournit le titre, les textes FR et EN et les audios FR et EN, parfois plusieu
 6. Mettre à jour l'aperçu privé (artifact claude.ai « Aperçu – Mes textes en français » : la page en un seul fichier, textes et audios inclus) et lui donner le lien. Ne pas envoyer l'aperçu en fichier HTML : les boutons n'y marchent pas chez lui. Ne pas écrire le lien privé dans ce dépôt public.
    Résumer en quelques lignes, puis attendre son « OK ».
 7. Après son « OK » seulement : mettre en ligne (pousser sur `main`), puis vérifier sur le vrai lien que le nouveau texte et ses audios répondent.
+
+Pour un nouveau thème de phrases utiles : mêmes étapes, mais dans `THEMES` (`phrases.js`).
 
 Ne pas mettre les fichiers sources (audios d'origine, documents) dans le dépôt.
