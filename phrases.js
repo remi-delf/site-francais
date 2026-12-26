@@ -2,6 +2,35 @@
 // Même format que textes.js. Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var THEMES = [
   {
+    id: "nature",
+    titreFr: "Jardin, nature et animaux",
+    titreEn: "Garden, nature and animals",
+    phrases: [
+      { fr: [0, 1.99, "Nous avons vu beaucoup d'écureuils."],
+        en: [0, 1.6, "We saw lots of squirrels."] },
+      { fr: [2.37, 4.43, "Nous avons donné à manger aux écureuils."],
+        en: [2.14, 3.66, "We fed the squirrels."] },
+      { fr: [5.11, 7.78, "Cet après-midi, je suis allée dans mon potager."],
+        en: [4.4, 6.42, "I went to my vegetable garden this afternoon."] },
+      { fr: [8.19, 9.7, "J'ai nettoyé mon potager."],
+        en: [7.09, 8.8, "I cleaned up my vegetable garden."] },
+      { fr: [10.18, 12, "Les tomates sont tombées par terre."],
+        en: [9.24, 11.04, "The tomatoes fell on the ground."] },
+      { fr: [12.39, 13.26, "Elles sont pourries."],
+        en: [11.59, 12.58, "They're rotten."] },
+      { fr: [13.96, 15.76, "Je dois enlever les mauvaises herbes."],
+        en: [13.16, 14.56, "I need to pull out the weeds."] },
+      { fr: [16.2, 18.23, "On a vu beaucoup d'écureuils dans les bois."],
+        en: [15.24, 17.17, "We saw lots of squirrels in the woods."] },
+      { fr: [18.61, 20.44, "Il y a beaucoup de noix dans les bois."],
+        en: [17.61, 19.58, "There are lots of nuts in the woods."] },
+      { fr: [21, 22.52, "Les écureuils peuvent être gris."],
+        en: [20.05, 21.41, "Squirrels can be grey."] },
+      { fr: [22.94, 24.45, "Certains écureuils sont roux."],
+        en: [21.9, 23.05, "Some squirrels are red."] }
+    ]
+  },
+  {
     id: "maison",
     titreFr: "Maison et ménage",
     titreEn: "Home and chores",
