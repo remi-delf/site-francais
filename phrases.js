@@ -2,6 +2,39 @@
 // Même format que textes.js. Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var THEMES = [
   {
+    id: "sante",
+    titreFr: "La santé",
+    titreEn: "Health",
+    phrases: [
+      { fr: [0, 2.27, "Les aliments trop durs sont difficiles à manger."],
+        en: [0, 2.66, "Food that's too hard is difficult to eat."] },
+      { fr: [3.08, 4.81, "Je dois aller chez le dentiste demain."],
+        en: [3.58, 5.07, "I have to go to the dentist tomorrow."] },
+      { fr: [5.67, 7.16, "Une partie des frais est remboursée."],
+        en: [5.91, 8.01, "Some of the costs are reimbursed."] },
+      { fr: [8.15, 9.77, "J'ai rendez-vous chez le dentiste demain."],
+        en: [8.73, 10.4, "I've got a dentist's appointment tomorrow."] },
+      { fr: [10.6, 12.44, "Les soins dentaires privés coûtent cher."],
+        en: [11.29, 13.51, "Private dental treatment is expensive."] },
+      { fr: [13.27, 14.96, "Les gencives peuvent saigner parfois."],
+        en: [14.33, 16.06, "Gums can sometimes bleed."] },
+      { fr: [15.82, 17.69, "Je vais chez le dentiste tous les six mois."],
+        en: [16.88, 18.75, "I go to the dentist every six months."] },
+      { fr: [18.5, 19.32, "Je n'ai pas le choix."],
+        en: [19.67, 20.9, "I have no choice."] },
+      { fr: [20.14, 21.72, "Mon ancien dentiste a pris sa retraite."],
+        en: [21.65, 23.52, "My previous dentist has retired."] },
+      { fr: [22.51, 24.78, "Certains cabinets n'acceptent pas de nouveaux patients."],
+        en: [24.27, 27, "Some dental practices aren't accepting new patients."] },
+      { fr: [25.57, 26.56, "J'ai mal aux gencives."],
+        en: [27.71, 28.68, "My gums hurt."] },
+      { fr: [27.41, 28.77, "Je devrai peut-être y retourner."],
+        en: [29.53, 30.97, "I might have to go back there."] },
+      { fr: [29.62, 30.89, "Certaines dents peuvent bouger."],
+        en: [31.7, 33.3, "Some teeth can be loose."] }
+    ]
+  },
+  {
     id: "sorties",
     titreFr: "Sorties, transports et vacances",
     titreEn: "Going out, transport and holidays",
