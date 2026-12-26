@@ -2,6 +2,41 @@
 // Même format que textes.js. Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var THEMES = [
   {
+    id: "meteo",
+    titreFr: "Météo et saisons",
+    titreEn: "Weather and seasons",
+    phrases: [
+      { fr: [0, 1.48, "Quel temps faisait-il aujourd'hui ?"],
+        en: [0, 1.35, "What was the weather like today?"] },
+      { fr: [2.17, 2.93, "Il faisait beau."],
+        en: [2.22, 3.33, "The weather was nice."] },
+      { fr: [3.56, 5.71, "Ce matin, il faisait froid et humide."],
+        en: [4.23, 6.29, "It was cold and damp this morning."] },
+      { fr: [6.46, 7.6, "Il y avait du brouillard."],
+        en: [7.01, 7.9, "It was foggy."] },
+      { fr: [8.26, 9.52, "La nuit tombe très tôt."],
+        en: [8.78, 10.49, "It gets dark very early."] },
+      { fr: [10.11, 10.95, "Il fait déjà nuit."],
+        en: [11.23, 12.34, "It's already dark."] },
+      { fr: [11.57, 13.86, "Les journées sont courtes et les nuits sont longues."],
+        en: [13.17, 15.51, "The days are short and the nights are long."] },
+      { fr: [14.28, 15.33, "L'été me manque."],
+        en: [16.35, 17.52, "I miss summer."] },
+      { fr: [15.81, 16.98, "L'hiver est trop long."],
+        en: [18.38, 19.69, "Winter is too long."] },
+      { fr: [17.54, 18.95, "Tu as déjà allumé le chauffage ?"],
+        en: [20.53, 21.98, "Have you turned the heating on yet?"] },
+      { fr: [19.47, 21.35, "Il faisait sept ou huit degrés dehors."],
+        en: [22.8, 24.59, "It was seven or eight degrees outside."] },
+      { fr: [21.97, 22.74, "C'est l'automne."],
+        en: [25.42, 26.21, "It's autumn."] },
+      { fr: [23.3, 24.21, "Il pleut beaucoup."],
+        en: [27.01, 28.08, "It rains a lot."] },
+      { fr: [24.66, 25.94, "Elle a envie d'aller au soleil."],
+        en: [28.72, 30.6, "She feels like going somewhere sunny."] }
+    ]
+  },
+  {
     id: "nature",
     titreFr: "Jardin, nature et animaux",
     titreEn: "Garden, nature and animals",
