@@ -7,6 +7,10 @@
 - Rester simple et rapide. L'utilisateur est débutant : répondre en français, sans jargon.
 - Demander avant d'installer ou d'acheter quoi que ce soit.
 
+## Navigation
+
+Accueil (deux carrés) → parcours (`#francais`, `#anglais`) → deux rubriques : « Textes / Texts » (`#textes`, `#textes-anglais`) et « Phrases utiles / Useful phrases » (`#phrases`, `#phrases-anglais`) → page de lecture. Le lien « ← » remonte toujours d'une seule étape.
+
 ## Fichiers
 
 - `index.html` : la page. Rien à y changer pour ajouter un texte.
@@ -15,7 +19,7 @@
 - `phrases.js` : rubrique « Phrases utiles / Useful phrases », présente dans chaque parcours (`#phrases`, `#phrases-anglais`). Un bloc par thème, le plus récent en haut, même format et même fonctionnement que les textes. Seuls les libellés changent : « Écouter toutes les phrases », « Afficher les phrases », « Cacher les phrases ».
 - `audio/<id>-fr.mp3` et `audio/<id>-en.mp3` : un fichier par langue et par texte ou thème.
 
-`<id>` : court, en minuscules, sans accent ni espace (ex. `jardin`), unique, et ne finit pas par `-anglais`. Unique aussi entre textes et thèmes. Interdits : `accueil`, `francais`, `anglais`, `phrases`, `lecture`, `texte`. Ne jamais changer l'id d'un texte en ligne : il fait partie de son lien (`#jardin`, `#jardin-anglais`).
+`<id>` : court, en minuscules, sans accent ni espace (ex. `jardin`), unique, et ne finit pas par `-anglais`. Unique aussi entre textes et thèmes. Interdits : `accueil`, `francais`, `anglais`, `textes`, `phrases`, `lecture`, `texte`. Ne jamais changer l'id d'un texte en ligne : il fait partie de son lien (`#jardin`, `#jardin-anglais`).
 
 Dans les deux parcours, tous les boutons, consignes et titres sont en français, avec l'anglais juste en dessous, plus petit. Les titres des textes suivent automatiquement (`titreFr`, `titreEn`).
 
