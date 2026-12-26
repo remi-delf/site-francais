@@ -33,7 +33,7 @@ a.rubrique{border:2px solid var(--blue)}
 <div id="phrases-anglais" hidden><a class="retour" href="#anglais">← J'apprends l'anglais<small lang="en">I'm learning English</small></a><h1>Phrases utiles<small lang="en">Useful phrases</small></h1></div>
 <div id="lecture" hidden><a class="retour" id="liste-retour" href="#francais">← Tous les textes<small lang="en">All texts</small></a><a class="carte" id="autre" href="#accueil"></a><h1 id="h-titre"></h1>
 
-<section class="carte"><div id="bloc-fr"><p class="titre">1. Écouter tout le texte<small lang="en">Listen to the whole text</small></p><audio id="a-fr" controls preload="auto"></audio></div><div id="bloc-en"><p class="titre">1. Écouter tout le texte<small lang="en">Listen to the whole text</small></p><audio id="a-en" controls preload="auto"></audio></div></section>
+<section class="carte"><div id="bloc-fr"><p class="titre tout"></p><audio id="a-fr" controls preload="auto"></audio></div><div id="bloc-en"><p class="titre tout"></p><audio id="a-en" controls preload="auto"></audio></div></section>
 <section class="carte"><p class="titre">2. Écouter phrase par phrase<small lang="en">Listen sentence by sentence</small></p>
 <p>Appuie sur une phrase pour l'écouter. Appuie encore pour la réécouter.<small lang="en">Tap a sentence to hear it. Tap again to replay it.</small></p><p id="num"></p>
 <div class="trois"><button type="button" id="prec">◀ Avant<small lang="en">Previous</small></button><button type="button" id="rejouer">▶ Écouter<small lang="en">Listen</small></button><button type="button" id="suiv">Après ▶<small lang="en">Next</small></button></div>
@@ -51,6 +51,10 @@ function lister(t,lf,la){t.forEach(function(x,i){var n=t.length-i;
   [[lf,x.id],[la,x.id+"-anglais"]].forEach(function(c){
     var a=document.createElement("a");a.className="carte";a.href="#"+c[1];deux(a,n+". "+x.titreFr,x.titreEn);el(c[0]).appendChild(a)})})}
 lister(TEXTES,"francais","anglais");lister(THEMES,"phrases","phrases-anglais");
+// Libellés : textes ou phrases utiles
+function mots(){return THEMES.indexOf(courant)>=0?
+  {tout:["1. Écouter toutes les phrases","Listen to all the sentences"],voir:["3. Afficher les phrases","Show the sentences"],cacher:["Cacher les phrases","Hide the sentences"]}:
+  {tout:["1. Écouter tout le texte","Listen to the whole text"],voir:["3. Afficher le texte","Show the text"],cacher:["Cacher le texte","Hide the text"]}}
 function phrase(l,p){var d=document.createElement("div"),b=document.createElement("b");
   d.className="ph "+l;d.lang=l;d.setAttribute("role","button");d.tabIndex=0;d.dataset.l=l;d.dataset.d=p[0];d.dataset.f=p[1];
   b.setAttribute("aria-hidden","true");b.textContent="▶";d.append(b," "+p[2]);
@@ -75,7 +79,7 @@ var au=document.getElementById("autre");au.setAttribute("href","#"+x.id+(en?"":"
 deux(el("h-titre"),x.titreFr,x.titreEn);
 document.getElementById("bloc-fr").hidden=en;document.getElementById("bloc-en").hidden=!en;
 var t=document.getElementById("texte");t.hidden=true;t.classList.toggle("vers-en",en);t.classList.add("sans-trad");
-deux(el("b-texte"),"3. Afficher le texte","Show the text");deux(el("b-en"),"Afficher la traduction","Show the translation");
+var m=mots();document.querySelectorAll(".tout").forEach(function(e){deux(e,m.tout[0],m.tout[1])});deux(el("b-texte"),m.voir[0],m.voir[1]);deux(el("b-en"),"Afficher la traduction","Show the translation");
 document.getElementById("b-texte").setAttribute("aria-expanded",false);document.getElementById("b-en").setAttribute("aria-expanded",false);
 document.querySelectorAll(".ph.actif").forEach(function(x){x.classList.remove("actif")});idx=0;seg=null;numero();scrollTo(0,0)}
 var audios=document.querySelectorAll("audio");
@@ -109,7 +113,7 @@ function jouer(p){var a=el("p-"+p.dataset.l);idx=Array.prototype.indexOf.call(do
   a.play().catch(function(){})}
 function bascule(btn,montre,oui,non){deux.apply(null,[btn].concat(montre?oui:non));btn.setAttribute("aria-expanded",montre)}
 var bt=document.getElementById("b-texte"),be=document.getElementById("b-en"),tx=document.getElementById("texte");
-bt.onclick=function(){tx.hidden=!tx.hidden;bascule(bt,!tx.hidden,["Cacher le texte","Hide the text"],["3. Afficher le texte","Show the text"])};
+bt.onclick=function(){tx.hidden=!tx.hidden;bascule(bt,!tx.hidden,mots().cacher,mots().voir)};
 be.onclick=function(){var v=!tx.classList.toggle("sans-trad");bascule(be,v,["Cacher la traduction","Hide the translation"],["Afficher la traduction","Show the translation"])};
 document.querySelectorAll('a[href^="#"]').forEach(function(l){l.addEventListener("click",function(e){e.preventDefault();var h=l.getAttribute("href");
 try{history.pushState(null,"",h)}catch(x){}voir(h)})});
