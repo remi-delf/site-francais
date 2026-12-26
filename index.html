@@ -23,14 +23,13 @@ div.ph{padding:4px 8px;line-height:1.6} .paire{padding:8px 0;border-bottom:1px s
 .trois{display:flex;gap:8px} .trois button{font-size:15px;padding:7px 4px} #num{margin:0;text-align:center}
 small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.85} h1 small{font-size:19px;margin-top:4px} .trois small{font-size:13px}
 @media(max-width:359px){.carres a.carte{padding:8px;font-size:18px} .trois{gap:6px} .trois button{font-size:14px;padding:7px 0}}
-.carres.rubriques{padding-top:10px}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
 <div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a></div>
-<div id="francais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends le français<small lang="en">I'm learning French</small></h1><div class="carres rubriques"><a class="carte" href="#textes">Textes<small lang="en">Texts</small></a><a class="carte" href="#phrases">Phrases utiles<small lang="en">Useful phrases</small></a></div></div>
+<div id="francais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends le français<small lang="en">I'm learning French</small></h1><a class="carte" href="#textes">Textes<small lang="en">Texts</small></a><a class="carte" href="#phrases">Phrases utiles<small lang="en">Useful phrases</small></a></div>
 <div id="textes" hidden><a class="retour" href="#francais">← J'apprends le français<small lang="en">I'm learning French</small></a><h1>Textes<small lang="en">Texts</small></h1></div>
 <div id="phrases" hidden><a class="retour" href="#francais">← J'apprends le français<small lang="en">I'm learning French</small></a><h1>Phrases utiles<small lang="en">Useful phrases</small></h1></div>
-<div id="anglais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends l'anglais<small lang="en">I'm learning English</small></h1><div class="carres rubriques"><a class="carte" href="#textes-anglais">Textes<small lang="en">Texts</small></a><a class="carte" href="#phrases-anglais">Phrases utiles<small lang="en">Useful phrases</small></a></div></div>
+<div id="anglais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends l'anglais<small lang="en">I'm learning English</small></h1><a class="carte" href="#textes-anglais">Textes<small lang="en">Texts</small></a><a class="carte" href="#phrases-anglais">Phrases utiles<small lang="en">Useful phrases</small></a></div>
 <div id="textes-anglais" hidden><a class="retour" href="#anglais">← J'apprends l'anglais<small lang="en">I'm learning English</small></a><h1>Textes<small lang="en">Texts</small></h1></div>
 <div id="phrases-anglais" hidden><a class="retour" href="#anglais">← J'apprends l'anglais<small lang="en">I'm learning English</small></a><h1>Phrases utiles<small lang="en">Useful phrases</small></h1></div>
 <div id="lecture" hidden><a class="retour" id="liste-retour" href="#francais">← Tous les textes<small lang="en">All texts</small></a><a class="carte" id="autre" href="#accueil"></a><h1 id="h-titre"></h1>
