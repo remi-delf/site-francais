@@ -3,6 +3,25 @@
 // Chaque phrase : [début en secondes, fin en secondes, "texte"]
 var TEXTES = [
   {
+    id: "livre",
+    titreFr: "Quel livre t'a marqué ?",
+    titreEn: "Which book left a mark on you?",
+    phrases: [
+      { fr: [0, 2.61, "Un livre qui m'a marqué, c'est Le Petit Prince."],
+        en: [0, 3.05, "A book that left a mark on me is The Little Prince."] },
+      { fr: [3.11, 6.74, "Je l'ai lu pour la première fois à dix ans, puis je l'ai relu adulte."],
+        en: [3.54, 7.84, "I read it for the first time at ten, then I read it again as an adult."] },
+      { fr: [7.19, 9.74, "Enfant, j'y voyais seulement un joli conte."],
+        en: [8.41, 11.12, "As a child, I only saw a pretty tale in it."] },
+      { fr: [10.23, 14.29, "Adulte, j'ai compris qu'il parlait d'amitié et de ce qui compte vraiment."],
+        en: [11.73, 16.39, "As an adult, I understood it was about friendship and what really matters."] },
+      { fr: [14.92, 18.69, "La phrase qui me touche le plus, c'est : « On ne voit bien qu'avec le cœur. »"],
+        en: [16.95, 21.32, "The line that moves me most is: \"One sees clearly only with the heart.\""] },
+      { fr: [19.19, 20.7, "Depuis, je l'offre à tous mes amis."],
+        en: [22.01, 24.45, "Since then, I've given it to all my friends."] }
+    ]
+  },
+  {
     id: "demenagement",
     titreFr: "Le déménagement",
     titreEn: "Moving house",
