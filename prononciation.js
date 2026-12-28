@@ -31,13 +31,13 @@ var PRONONCIATION = [
         en: "The hens are brooding." },
       { fr: [15.32, 16.88, "Elle visite un couvent."], mot: ["couvent", 2],
         en: "She is visiting a convent." },
-      { fr: [17.59, 19.36, "Ils président la réunion."], mot: ["président", 1],
+      { fr: [17.59, 20.48, "Ils président la réunion."], mot: ["président", 1],
         en: "They chair the meeting." },
-      { fr: [20.09, 21.66, "Le président est là."], mot: ["président", 2],
+      { fr: [21.21, 22.78, "Le président est là."], mot: ["président", 2],
         en: "The president is here." },
-      { fr: [22.33, 24.18, "Ils excellent en cuisine."], mot: ["excellent", 1],
+      { fr: [23.45, 25.3, "Ils excellent en cuisine."], mot: ["excellent", 1],
         en: "They excel at cooking." },
-      { fr: [24.84, 26.01, "C'est excellent."], mot: ["excellent", 2],
+      { fr: [25.96, 27.13, "C'est excellent."], mot: ["excellent", 2],
         en: "It's excellent." }
     ]
   },
