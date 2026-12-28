@@ -9,17 +9,18 @@
 
 ## Navigation
 
-Accueil (deux carrés) → parcours (`#francais`, `#anglais`) → deux rubriques : « Textes / Texts » (`#textes`, `#textes-anglais`) et « Phrases utiles / Useful phrases » (`#phrases`, `#phrases-anglais`) → page de lecture. Le lien « ← » remonte toujours d'une seule étape.
+Accueil (deux carrés) → parcours (`#francais`, `#anglais`) → trois rubriques : « Textes / Texts » (`#textes`, `#textes-anglais`), « Phrases utiles / Useful phrases » (`#phrases`, `#phrases-anglais`), « Prononciation / Pronunciation » (`#prononciation`, `#prononciation-anglais`) → page de lecture. Le lien « ← » remonte toujours d'une seule étape.
 
 ## Fichiers
 
 - `index.html` : la page. Rien à y changer pour ajouter un texte.
   Deux écoutes séparées, à garder : « 1. Écouter tout le texte » et « 2. Écouter phrase par phrase » (Avant / Écouter / Après, boucle), puis « 3. Afficher le texte ».
 - `textes.js` : tous les textes, le plus récent en haut. Les deux parcours et les numéros en sont tirés automatiquement (le plus ancien est le n° 1).
-- `phrases.js` : rubrique « Phrases utiles / Useful phrases », présente dans chaque parcours (`#phrases`, `#phrases-anglais`). Un bloc par thème, le plus récent en haut, même format et même fonctionnement que les textes. Seuls les libellés changent : « Écouter toutes les phrases », « Afficher les phrases », « Cacher les phrases ». Un thème peut avoir une petite explication facultative, `pourquoi` (titre, fr, en, exemples) : elle s'ouvre avec le bouton « 4. Pourquoi ? / Why? » (exemple : `prononciation-s`).
+- `phrases.js` : rubrique « Phrases utiles / Useful phrases », présente dans chaque parcours (`#phrases`, `#phrases-anglais`). Un bloc par thème, le plus récent en haut, même format et même fonctionnement que les textes. Seuls les libellés changent : « Écouter toutes les phrases », « Afficher les phrases », « Cacher les phrases ».
+- `prononciation.js` : rubrique « Prononciation / Pronunciation ». Toutes les règles de prononciation vont ici (`PRONONCIATION`), pas dans `phrases.js`. Même format et même fonctionnement que les phrases utiles, avec en plus une explication facultative, `pourquoi` (titre, fr, en, exemples), qui s'ouvre avec le bouton « 4. Pourquoi ? / Why? » (exemple : `prononciation-s`). `parcours: "francais"` (ou `"anglais"`) limite une règle à un seul parcours : le bouton « Voir la version… » disparaît. Une rubrique vide affiche « Bientôt / Coming soon ».
 - `audio/<id>-fr.mp3` et `audio/<id>-en.mp3` : un fichier par langue et par texte ou thème.
 
-`<id>` : court, en minuscules, sans accent ni espace (ex. `jardin`), unique, et ne finit pas par `-anglais`. Unique aussi entre textes et thèmes. Interdits : `accueil`, `francais`, `anglais`, `textes`, `phrases`, `lecture`, `texte`. Ne jamais changer l'id d'un texte en ligne : il fait partie de son lien (`#jardin`, `#jardin-anglais`).
+`<id>` : court, en minuscules, sans accent ni espace (ex. `jardin`), unique, et ne finit pas par `-anglais`. Unique aussi entre textes, thèmes et règles de prononciation. Interdits : `accueil`, `francais`, `anglais`, `textes`, `phrases`, `prononciation`, `lecture`, `texte`. Ne jamais changer l'id d'un texte en ligne : il fait partie de son lien (`#jardin`, `#jardin-anglais`).
 
 Dans les deux parcours, tous les boutons, consignes et titres sont en français, avec l'anglais juste en dessous, plus petit. Les titres des textes suivent automatiquement (`titreFr`, `titreEn`).
 
@@ -43,6 +44,6 @@ Il fournit le titre, les textes FR et EN et les audios FR et EN, parfois plusieu
    Résumer en quelques lignes, puis attendre son « OK ».
 7. Après son « OK » seulement : mettre en ligne (pousser sur `main`), puis vérifier sur le vrai lien que le nouveau texte et ses audios répondent.
 
-Pour un nouveau thème de phrases utiles : mêmes étapes, mais dans `THEMES` (`phrases.js`).
+Pour un nouveau thème de phrases utiles : mêmes étapes, mais dans `THEMES` (`phrases.js`). Pour une règle de prononciation : dans `PRONONCIATION` (`prononciation.js`).
 
 Ne pas mettre les fichiers sources (audios d'origine, documents) dans le dépôt.
