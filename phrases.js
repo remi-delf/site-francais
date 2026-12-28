@@ -20,7 +20,7 @@ var THEMES = [
         en: [11.65, 13.39, "I talk to you while watching the video."] },
       { fr: [16.43, 17.3, "Elle en veut encore."],
         en: [14.1, 14.99, "She wants some more."] },
-      { fr: [17.95, 18.68, "Elle en veut plus."],
+      { fr: [17.95, 18.77, "Elle en veut plus."],
         en: [15.75, 16.61, "She wants more."] },
       { fr: [19.27, 20.04, "Elle n'en veut plus."],
         en: [17.29, 18.54, "She doesn't want any more."] },
