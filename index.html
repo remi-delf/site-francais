@@ -25,7 +25,7 @@ small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.
 @media(max-width:359px){.carres a.carte{padding:8px;font-size:18px} .trois{gap:6px} .trois button{font-size:14px;padding:7px 0}}
 .regle{padding:10px 0;border-bottom:1px solid var(--line)} .regle:last-child{border:0} .regle p{margin:4px 0} .regle ul{margin:4px 0;padding-left:22px}
 .son1,.son2,.son3{font-weight:bold;font-style:normal;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px} .son1{color:var(--son1);text-decoration-style:dotted} .son2{color:var(--son2)} .son3{color:var(--son3);text-decoration-style:double}
-.legende{margin:10px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px} .legende p{margin:4px 0} .ph.ecrit{cursor:default}
+.partie{margin:22px 0 6px} .legende{margin:10px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px} .legende p{margin:4px 0} .ph.ecrit{cursor:default}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
 <div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a></div>
@@ -67,12 +67,15 @@ function mots(){return TEXTES.indexOf(courant)<0?
   {tout:["1. Écouter tout le texte","Listen to the whole text"],voir:["3. Afficher le texte","Show the text"],cacher:["Cacher le texte","Hide the text"]}}
 // Mot souligné en couleur (prononciation)
 function son(mot,c){var s=document.createElement("span");s.className="son"+c;s.textContent=mot;return s}
-function phrase(l,p,mot){var d=document.createElement("div"),b=document.createElement("b");
+// Ce qu'il faut colorer dans une phrase : un mot entier (mot) ou des lettres (lettres) → [début, fin, couleur]
+function marques(p){var t=p.fr[2],m=p.mot,L=(p.lettres||[]).map(function(x){var i=t.search(new RegExp("(^|[^a-zà-ÿ])"+x[0]+"($|[^a-zà-ÿ])","i"));i=t.indexOf(x[0],i)+x[0].lastIndexOf(x[1]);return [i,i+x[1].length,x[2]]});
+  if(m){var i=t.indexOf(m[0]);L.push([i,i+m[0].length,m[1]])}return L}
+function phrase(l,p,marques){var d=document.createElement("div"),b=document.createElement("b");
   d.className="ph "+l;d.lang=l;
   if(typeof p==="string"){d.classList.add("ecrit");d.textContent=p;return d}
   d.setAttribute("role","button");d.tabIndex=0;d.dataset.l=l;d.dataset.d=p[0];d.dataset.f=p[1];
   b.setAttribute("aria-hidden","true");b.textContent="▶";d.append(b," "+p[2]);
-  if(mot){var i=p[2].indexOf(mot[0]);d.lastChild.replaceWith(" "+p[2].slice(0,i),son(mot[0],mot[1]),p[2].slice(i+mot[0].length))}
+  if(marques&&marques.length){var n=0,m=[" "];marques.forEach(function(k){m.push(p[2].slice(n,k[0]),son(p[2].slice(k[0],k[1]),k[2]));n=k[1]});m.push(p[2].slice(n));d.lastChild.replaceWith.apply(d.lastChild,m)}
   d.addEventListener("click",function(){jouer(d)});
   d.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();jouer(d)}});
   return d}
@@ -82,8 +85,9 @@ function regle(r){var d=document.createElement("div"),t=document.createElement("
   d.className="regle";t.className="titre";t.textContent=net(r.titre||"");t.hidden=!r.titre;u.hidden=!r.exemples;deux(p,net(r.fr),r.en);
   (r.exemples||[]).forEach(function(x){var i=document.createElement("li");deux(i,x[0],x[1]);u.appendChild(i)});d.append(t,p,u);return d}
 function charger(x){if(courant===x)return;courant=x;seg=null;
-  el("texte").querySelectorAll(".paire").forEach(function(p){p.remove()});
-  x.phrases.forEach(function(p){var d=document.createElement("div");d.className="paire";d.append(phrase("fr",p.fr,p.mot),phrase("en",p.en));el("texte").appendChild(d)});
+  el("texte").querySelectorAll(".paire,.partie").forEach(function(p){p.remove()});
+  x.phrases.forEach(function(p,i){if(x.parties&&x.parties[i]){var h=document.createElement("h2");h.className="partie";deux(h,x.parties[i][0].replace(/ :/g,"\u00a0:"),x.parties[i][1]);el("texte").appendChild(h)}
+  var d=document.createElement("div");d.className="paire";d.append(phrase("fr",p.fr,marques(p)),phrase("en",p.en));el("texte").appendChild(d)});
   el("pourquoi").replaceChildren.apply(el("pourquoi"),(x.pourquoi||[]).map(regle));
   el("legende").hidden=!x.legende;el("legende").replaceChildren.apply(el("legende"),(x.legende||[]).map(function(g){
     var p=document.createElement("p"),s=document.createElement("small");s.lang="en";s.textContent=g[3];p.append(son(g[0],g[1])," = "+g[2],s);return p}));

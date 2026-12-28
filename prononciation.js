@@ -2,8 +2,68 @@
 // parcours : "francais" ou "anglais" = la règle n'apparaît que dans ce parcours.
 // en: "phrase" au lieu de [début, fin, "phrase"] = traduction écrite, sans audio.
 // mot: ["mot", 1, 2 ou 3] = mot souligné en couleur (1 = muet, 2 = son entendu, 3 = autre son) ; legende: [["exemple", couleur, "français", "anglais"], ...]
+// lettres: [["mot", "lettre", couleur], ...] = seulement la dernière fois que la lettre apparaît dans ce mot.
+// parties: { 0: ["Partie 1 …", "Part 1 …"], 12: [...] } = titre affiché avant la phrase n° 1, n° 13…
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
+  {
+    id: "prononciation-finales",
+    titreFr: "Les lettres muettes à la fin",
+    titreEn: "Silent final letters",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : Les lettres muettes", "Part 1: Silent letters"], 12: ["Partie 2 : Les consonnes qu'on entend", "Part 2: Final consonants you hear"] },
+    legende: [["t", 1, "muet", "silent"], ["t", 2, "entendu", "you hear it"]],
+    pourquoi: [
+      { titre: "1. Les lettres muettes",
+        fr: "En français, la dernière consonne est souvent muette. Quand on ajoute un \"e\", on l'entend : petit, petite.",
+        en: "In French, the final consonant is often silent. When you add an \"e\", you hear it: petit, petite." },
+      { titre: "2. Les consonnes qu'on entend",
+        fr: "À la fin d'un mot, on entend souvent C, R, F et L. Attention, il y a des exceptions : blanc, parler.",
+        en: "At the end of a word, C, R, F and L are often pronounced. Be careful, there are exceptions: blanc, parler." }
+    ],
+    phrases: [
+      { fr: [0, 1.49, "Il est petit."], lettres: [["petit", "t", 1]],
+        en: "He is small." },
+      { fr: [2.39, 4.24, "Elle est petite."], lettres: [["petite", "t", 2]],
+        en: "She is small." },
+      { fr: [5.25, 6.51, "Il est grand."], lettres: [["grand", "d", 1]],
+        en: "He is tall." },
+      { fr: [7.43, 8.97, "Elle est grande."], lettres: [["grande", "d", 2]],
+        en: "She is tall." },
+      { fr: [9.95, 11.47, "Il est français."], lettres: [["français", "s", 1]],
+        en: "He is French." },
+      { fr: [12.36, 14.21, "Elle est française."], lettres: [["française", "s", 2]],
+        en: "She is French." },
+      { fr: [15.25, 16.96, "Le lait est chaud."], lettres: [["lait", "t", 1], ["chaud", "d", 1]],
+        en: "The milk is hot." },
+      { fr: [17.9, 20.07, "La soupe est chaude."], lettres: [["chaude", "d", 2]],
+        en: "The soup is hot." },
+      { fr: [20.99, 22.13, "Il est gros."], lettres: [["gros", "s", 1]],
+        en: "He is big." },
+      { fr: [23.02, 24.59, "Elle est grosse."], lettres: [["grosse", "ss", 2]],
+        en: "She is big." },
+      { fr: [25.41, 27.44, "Le manteau est gris."], lettres: [["gris", "s", 1]],
+        en: "The coat is grey." },
+      { fr: [28.21, 30.16, "La veste est grise."], lettres: [["grise", "s", 2]],
+        en: "The jacket is grey." },
+      { fr: [31.16, 33.03, "Il a un sac."], lettres: [["sac", "c", 2]],
+        en: "He has a bag." },
+      { fr: [34.03, 36.78, "Il nage dans le lac."], lettres: [["lac", "c", 2]],
+        en: "He swims in the lake." },
+      { fr: [37.95, 39.82, "Je vois la mer."], lettres: [["mer", "r", 2]],
+        en: "I see the sea." },
+      { fr: [40.82, 42.28, "C'est l'hiver."], lettres: [["hiver", "r", 2]],
+        en: "It's winter." },
+      { fr: [43.33, 45.21, "Voici le chef."], lettres: [["chef", "f", 2]],
+        en: "Here is the boss." },
+      { fr: [46.36, 48.57, "Ce vélo est neuf."], lettres: [["neuf", "f", 2]],
+        en: "This bike is brand new." },
+      { fr: [49.77, 51.75, "Passe-moi le sel."], lettres: [["sel", "l", 2]],
+        en: "Pass me the salt." },
+      { fr: [52.87, 55.03, "Nous sommes en avril."], lettres: [["avril", "l", 2]],
+        en: "It's April." }
+    ]
+  },
   {
     id: "prononciation-ent",
     titreFr: "Pièges de prononciation : -ent",
