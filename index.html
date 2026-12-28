@@ -23,6 +23,7 @@ div.ph{padding:4px 8px;line-height:1.6} .paire{padding:8px 0;border-bottom:1px s
 .trois{display:flex;gap:8px} .trois button{font-size:15px;padding:7px 4px} #num{margin:0;text-align:center}
 small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.85} h1 small{font-size:19px;margin-top:4px} .trois small{font-size:13px}
 @media(max-width:359px){.carres a.carte{padding:8px;font-size:18px} .trois{gap:6px} .trois button{font-size:14px;padding:7px 0}}
+.regle{padding:10px 0;border-bottom:1px solid var(--line)} .regle:last-child{border:0} .regle p{margin:4px 0} .regle ul{margin:4px 0;padding-left:22px}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
 <div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a></div>
@@ -40,7 +41,9 @@ small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.
 <div class="trois"><button type="button" id="prec">◀ Avant<small lang="en">Previous</small></button><button type="button" id="rejouer">▶ Écouter<small lang="en">Listen</small></button><button type="button" id="suiv">Après ▶<small lang="en">Next</small></button></div>
 <label class="boucle"><input type="checkbox" id="boucle"> <span>Répéter la phrase en boucle<small lang="en">Repeat the sentence</small></span></label><audio id="p-fr" preload="auto"></audio><audio id="p-en" preload="auto"></audio></section>
 <button type="button" id="b-texte" aria-expanded="false">3. Afficher le texte<small lang="en">Show the text</small></button>
-<section class="carte sans-trad" id="texte" hidden><button type="button" id="b-en" aria-expanded="false">Afficher la traduction<small lang="en">Show the translation</small></button></section></div>
+<section class="carte sans-trad" id="texte" hidden><button type="button" id="b-en" aria-expanded="false">Afficher la traduction<small lang="en">Show the translation</small></button></section>
+<button type="button" id="b-pourquoi" aria-expanded="false" hidden></button>
+<section class="carte" id="pourquoi" hidden></section></div>
 </main><script src="textes.js"></script><script src="phrases.js"></script><script>
 // Les textes sont dans textes.js, les phrases utiles dans phrases.js, les audios dans audio/. Rien à changer ici pour en ajouter.
 var courant=null,seg=null,idx=0;
@@ -62,10 +65,17 @@ function phrase(l,p){var d=document.createElement("div"),b=document.createElemen
   d.addEventListener("click",function(){jouer(d)});
   d.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();jouer(d)}});
   return d}
+// Petite explication « Pourquoi ? » d'un thème (facultative)
+function regle(r){var d=document.createElement("div"),t=document.createElement("p"),p=document.createElement("p"),u=document.createElement("ul");
+  function net(s){return s.replace(/ ([?!:])/g,"\u00a0$1")}
+  d.className="regle";t.className="titre";t.textContent=net(r.titre);deux(p,net(r.fr),r.en);
+  r.exemples.forEach(function(x){var i=document.createElement("li");deux(i,x[0],x[1]);u.appendChild(i)});d.append(t,p,u);return d}
 function charger(x){if(courant===x)return;courant=x;seg=null;
   el("texte").querySelectorAll(".paire").forEach(function(p){p.remove()});
   x.phrases.forEach(function(p){var d=document.createElement("div");d.className="paire";d.append(phrase("fr",p.fr),phrase("en",p.en));el("texte").appendChild(d)});
+  el("pourquoi").replaceChildren.apply(el("pourquoi"),(x.pourquoi||[]).map(regle));
   ["fr","en"].forEach(function(l){el("a-"+l).src=el("p-"+l).src="audio/"+x.id+"-"+l+".mp3"})}
+var PQ=[["4. Pourquoi ?","Why?"],["Cacher l'explication","Hide the explanation"]];
 function voir(h){if(typeof h!=="string")h=location.hash;var en=false,x=null;
 TEXTES.concat(THEMES).forEach(function(y){if(h==="#"+y.id){x=y;en=false}else if(h==="#"+y.id+"-anglais"){x=y;en=true}});
 var j=!!x;
@@ -81,6 +91,7 @@ deux(el("h-titre"),x.titreFr,x.titreEn);
 document.getElementById("bloc-fr").hidden=en;document.getElementById("bloc-en").hidden=!en;
 var t=document.getElementById("texte");t.hidden=true;t.classList.toggle("vers-en",en);t.classList.add("sans-trad");
 var m=mots();document.querySelectorAll(".tout").forEach(function(e){deux(e,m.tout[0],m.tout[1])});deux(el("b-texte"),m.voir[0],m.voir[1]);deux(el("b-en"),"Afficher la traduction","Show the translation");
+el("pourquoi").hidden=true;el("b-pourquoi").hidden=!x.pourquoi;bascule(el("b-pourquoi"),false,PQ[1],PQ[0]);
 document.getElementById("b-texte").setAttribute("aria-expanded",false);document.getElementById("b-en").setAttribute("aria-expanded",false);
 document.querySelectorAll(".ph.actif").forEach(function(x){x.classList.remove("actif")});idx=0;seg=null;numero();scrollTo(0,0)}
 var audios=document.querySelectorAll("audio");
@@ -115,6 +126,7 @@ function jouer(p){var a=el("p-"+p.dataset.l);idx=Array.prototype.indexOf.call(do
 function bascule(btn,montre,oui,non){deux.apply(null,[btn].concat(montre?oui:non));btn.setAttribute("aria-expanded",montre)}
 var bt=document.getElementById("b-texte"),be=document.getElementById("b-en"),tx=document.getElementById("texte");
 bt.onclick=function(){tx.hidden=!tx.hidden;bascule(bt,!tx.hidden,mots().cacher,mots().voir)};
+el("b-pourquoi").onclick=function(){var s=el("pourquoi");s.hidden=!s.hidden;bascule(this,!s.hidden,PQ[1],PQ[0])};
 be.onclick=function(){var v=!tx.classList.toggle("sans-trad");bascule(be,v,["Cacher la traduction","Hide the translation"],["Afficher la traduction","Show the translation"])};
 document.querySelectorAll('a[href^="#"]').forEach(function(l){l.addEventListener("click",function(e){e.preventDefault();var h=l.getAttribute("href");
 try{history.pushState(null,"",h)}catch(x){}voir(h)})});
