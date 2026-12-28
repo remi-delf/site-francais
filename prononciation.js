@@ -69,10 +69,10 @@ var PRONONCIATION = [
     titreFr: "Pièges de prononciation : -ent",
     titreEn: "Pronunciation traps: -ent",
     parcours: "francais",
-    legende: [["-ent", 1, "muet", "silent"], ["-ent", 2, "on entend \"an\"", "you hear a nasal \"an\" sound"]],
+    legende: [["-ent", 1, "muet", "silent"], ["-ent", 2, "on entend \"an\"", "you hear a nasal \"an\" sound"], ["ient", 3, "on entend \"in\"", "you hear a nasal \"in\" sound"]],
     pourquoi: [
-      { fr: "À la fin d'un verbe avec \"ils\" ou \"elles\", \"-ent\" est muet. Dans les autres mots de cette liste, on entend \"an\".",
-        en: "At the end of a verb with \"ils\" or \"elles\", \"-ent\" is silent. In the other words in this list, you hear a nasal \"an\" sound." }
+      { fr: "Quand \"-ent\" est la terminaison d'un verbe au pluriel (avec \"ils\", \"elles\" ou un nom au pluriel, comme \"les poules\"), il est muet. La prononciation est la même qu'au singulier : ils chantent, il chante. Sinon, on entend généralement \"an\". Exception : dans \"il vient\" et \"il tient\", on entend \"in\".",
+        en: "When \"-ent\" is the ending of a plural verb (with \"ils\", \"elles\" or a plural noun, such as \"les poules\"), it is silent. The verb sounds the same as in the singular: ils chantent, il chante. Otherwise, you usually hear a nasal \"an\" sound. Exception: in \"il vient\" and \"il tient\", you hear a nasal \"in\" sound." }
     ],
     phrases: [
       { fr: [0, 1.47, "Ils parlent français."], mot: ["parlent", 1],
@@ -98,7 +98,11 @@ var PRONONCIATION = [
       { fr: [23.45, 25.3, "Ils excellent en cuisine."], mot: ["excellent", 1],
         en: "They excel at cooking." },
       { fr: [25.96, 27.13, "C'est excellent."], mot: ["excellent", 2],
-        en: "It's excellent." }
+        en: "It's excellent." },
+      { fr: [27.91, 29.83, "Il vient demain."], lettres: [["vient", "ient", 3]],
+        en: "He's coming tomorrow." },
+      { fr: [31.25, 33.59, "Il tient un sac."], lettres: [["tient", "ient", 3]],
+        en: "He is holding a bag." }
     ]
   },
   {
