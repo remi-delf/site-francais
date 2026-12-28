@@ -2,8 +2,8 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>Mes textes en français</title>
 <style>
-:root{color-scheme:light dark;--bg:#f7faff;--card:#fff;--ink:#10244a;--line:#d3dff3;--blue:#2257d6;--soft:#e6f0ff}
-@media(prefers-color-scheme:dark){:root{--bg:#14181f;--card:#1e2430;--ink:#e8ecf3;--line:#3a4252;--blue:#7aa2ff;--soft:#232d45}}
+:root{color-scheme:light dark;--bg:#f7faff;--card:#fff;--ink:#10244a;--line:#d3dff3;--blue:#2257d6;--soft:#e6f0ff;--son1:#ad3d00;--son2:#00695f}
+@media(prefers-color-scheme:dark){:root{--bg:#14181f;--card:#1e2430;--ink:#e8ecf3;--line:#3a4252;--blue:#7aa2ff;--soft:#232d45;--son1:#ffb27a;--son2:#5fe0c8}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
 main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
 h1{font-size:28px;line-height:1.2} h2{font-size:20px;margin:0 0 10px}
@@ -24,6 +24,8 @@ div.ph{padding:4px 8px;line-height:1.6} .paire{padding:8px 0;border-bottom:1px s
 small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.85} h1 small{font-size:19px;margin-top:4px} .trois small{font-size:13px}
 @media(max-width:359px){.carres a.carte{padding:8px;font-size:18px} .trois{gap:6px} .trois button{font-size:14px;padding:7px 0}}
 .regle{padding:10px 0;border-bottom:1px solid var(--line)} .regle:last-child{border:0} .regle p{margin:4px 0} .regle ul{margin:4px 0;padding-left:22px}
+.son1,.son2{font-weight:bold;font-style:normal;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px} .son1{color:var(--son1);text-decoration-style:dotted} .son2{color:var(--son2)}
+.legende{margin:10px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px} .legende p{margin:4px 0} .ph.ecrit{cursor:default}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
 <div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a></div>
@@ -43,7 +45,7 @@ small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.
 <div class="trois"><button type="button" id="prec">◀ Avant<small lang="en">Previous</small></button><button type="button" id="rejouer">▶ Écouter<small lang="en">Listen</small></button><button type="button" id="suiv">Après ▶<small lang="en">Next</small></button></div>
 <label class="boucle"><input type="checkbox" id="boucle"> <span>Répéter la phrase en boucle<small lang="en">Repeat the sentence</small></span></label><audio id="p-fr" preload="auto"></audio><audio id="p-en" preload="auto"></audio></section>
 <button type="button" id="b-texte" aria-expanded="false">3. Afficher le texte<small lang="en">Show the text</small></button>
-<section class="carte sans-trad" id="texte" hidden><button type="button" id="b-en" aria-expanded="false">Afficher la traduction<small lang="en">Show the translation</small></button></section>
+<section class="carte sans-trad" id="texte" hidden><div class="legende" id="legende" hidden></div><button type="button" id="b-en" aria-expanded="false">Afficher la traduction<small lang="en">Show the translation</small></button></section>
 <button type="button" id="b-pourquoi" aria-expanded="false" hidden></button>
 <section class="carte" id="pourquoi" hidden></section></div>
 </main><script src="textes.js"></script><script src="phrases.js"></script><script src="prononciation.js"></script><script>
@@ -63,22 +65,30 @@ lister(TEXTES,"textes","textes-anglais");lister(THEMES,"phrases","phrases-anglai
 function mots(){return TEXTES.indexOf(courant)<0?
   {tout:["1. Écouter toutes les phrases","Listen to all the sentences"],voir:["3. Afficher les phrases","Show the sentences"],cacher:["Cacher les phrases","Hide the sentences"]}:
   {tout:["1. Écouter tout le texte","Listen to the whole text"],voir:["3. Afficher le texte","Show the text"],cacher:["Cacher le texte","Hide the text"]}}
-function phrase(l,p){var d=document.createElement("div"),b=document.createElement("b");
-  d.className="ph "+l;d.lang=l;d.setAttribute("role","button");d.tabIndex=0;d.dataset.l=l;d.dataset.d=p[0];d.dataset.f=p[1];
+// Mot souligné en couleur (prononciation)
+function son(mot,c){var s=document.createElement("span");s.className="son"+c;s.textContent=mot;return s}
+function phrase(l,p,mot){var d=document.createElement("div"),b=document.createElement("b");
+  d.className="ph "+l;d.lang=l;
+  if(typeof p==="string"){d.classList.add("ecrit");d.textContent=p;return d}
+  d.setAttribute("role","button");d.tabIndex=0;d.dataset.l=l;d.dataset.d=p[0];d.dataset.f=p[1];
   b.setAttribute("aria-hidden","true");b.textContent="▶";d.append(b," "+p[2]);
+  if(mot){var i=p[2].indexOf(mot[0]);d.lastChild.replaceWith(" "+p[2].slice(0,i),son(mot[0],mot[1]),p[2].slice(i+mot[0].length))}
   d.addEventListener("click",function(){jouer(d)});
   d.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();jouer(d)}});
   return d}
 // Petite explication « Pourquoi ? » d'un thème (facultative)
 function regle(r){var d=document.createElement("div"),t=document.createElement("p"),p=document.createElement("p"),u=document.createElement("ul");
   function net(s){return s.replace(/ ([?!:])/g,"\u00a0$1")}
-  d.className="regle";t.className="titre";t.textContent=net(r.titre);deux(p,net(r.fr),r.en);
-  r.exemples.forEach(function(x){var i=document.createElement("li");deux(i,x[0],x[1]);u.appendChild(i)});d.append(t,p,u);return d}
+  d.className="regle";t.className="titre";t.textContent=net(r.titre||"");t.hidden=!r.titre;u.hidden=!r.exemples;deux(p,net(r.fr),r.en);
+  (r.exemples||[]).forEach(function(x){var i=document.createElement("li");deux(i,x[0],x[1]);u.appendChild(i)});d.append(t,p,u);return d}
 function charger(x){if(courant===x)return;courant=x;seg=null;
   el("texte").querySelectorAll(".paire").forEach(function(p){p.remove()});
-  x.phrases.forEach(function(p){var d=document.createElement("div");d.className="paire";d.append(phrase("fr",p.fr),phrase("en",p.en));el("texte").appendChild(d)});
+  x.phrases.forEach(function(p){var d=document.createElement("div");d.className="paire";d.append(phrase("fr",p.fr,p.mot),phrase("en",p.en));el("texte").appendChild(d)});
   el("pourquoi").replaceChildren.apply(el("pourquoi"),(x.pourquoi||[]).map(regle));
-  ["fr","en"].forEach(function(l){el("a-"+l).src=el("p-"+l).src="audio/"+x.id+"-"+l+".mp3"})}
+  el("legende").hidden=!x.legende;el("legende").replaceChildren.apply(el("legende"),(x.legende||[]).map(function(g){
+    var p=document.createElement("p"),s=document.createElement("small");s.lang="en";s.textContent=g[3];p.append(son(g[0],g[1])," = "+g[2],s);return p}));
+  ["fr","en"].forEach(function(l){if(typeof x.phrases[0][l]==="string"){el("a-"+l).removeAttribute("src");el("p-"+l).removeAttribute("src");return}
+    el("a-"+l).src=el("p-"+l).src="audio/"+x.id+"-"+l+".mp3"})}
 var PQ=[["4. Pourquoi ?","Why?"],["Cacher l'explication","Hide the explanation"]];
 function voir(h){if(typeof h!=="string")h=location.hash;var en=false,x=null;
 TEXTES.concat(THEMES,PRONONCIATION).forEach(function(y){if(h==="#"+y.id){x=y;en=false}else if(h==="#"+y.id+"-anglais"){x=y;en=true}});

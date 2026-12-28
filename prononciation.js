@@ -1,7 +1,46 @@
 // Rubrique « Prononciation » : un bloc par règle, LE PLUS RÉCENT EN HAUT.
 // parcours : "francais" ou "anglais" = la règle n'apparaît que dans ce parcours.
+// en: "phrase" au lieu de [début, fin, "phrase"] = traduction écrite, sans audio.
+// mot: ["mot", 1 ou 2] = mot souligné en couleur 1 ou 2 ; legende: [["exemple", couleur, "français", "anglais"], ...]
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
+  {
+    id: "prononciation-ent",
+    titreFr: "Pièges de prononciation : -ent",
+    titreEn: "Pronunciation traps: -ent",
+    parcours: "francais",
+    legende: [["-ent", 1, "muet", "silent"], ["-ent", 2, "on entend \"an\"", "you hear a nasal \"an\" sound"]],
+    pourquoi: [
+      { fr: "À la fin d'un verbe avec \"ils\" ou \"elles\", \"-ent\" est muet. Dans les autres mots de cette liste, on entend \"an\".",
+        en: "At the end of a verb with \"ils\" or \"elles\", \"-ent\" is silent. In the other words in this list, you hear a nasal \"an\" sound." }
+    ],
+    phrases: [
+      { fr: [0, 1.47, "Ils parlent français."], mot: ["parlent", 1],
+        en: "They speak French." },
+      { fr: [2.19, 3.81, "Je viens souvent."], mot: ["souvent", 2],
+        en: "I often come." },
+      { fr: [4.62, 5.81, "Elles chantent bien."], mot: ["chantent", 1],
+        en: "They sing well." },
+      { fr: [6.58, 8.1, "Elle parle lentement."], mot: ["lentement", 2],
+        en: "She speaks slowly." },
+      { fr: [8.84, 10.38, "Ils mangent ensemble."], mot: ["mangent", 1],
+        en: "They eat together." },
+      { fr: [11.09, 12.33, "Attends un moment."], mot: ["moment", 2],
+        en: "Wait a moment." },
+      { fr: [13.1, 14.55, "Les poules couvent."], mot: ["couvent", 1],
+        en: "The hens are brooding." },
+      { fr: [15.32, 16.88, "Elle visite un couvent."], mot: ["couvent", 2],
+        en: "She is visiting a convent." },
+      { fr: [17.59, 19.36, "Ils président la réunion."], mot: ["président", 1],
+        en: "They chair the meeting." },
+      { fr: [20.09, 21.66, "Le président est là."], mot: ["président", 2],
+        en: "The president is here." },
+      { fr: [22.33, 24.18, "Ils excellent en cuisine."], mot: ["excellent", 1],
+        en: "They excel at cooking." },
+      { fr: [24.84, 26.01, "C'est excellent."], mot: ["excellent", 2],
+        en: "It's excellent." }
+    ]
+  },
   {
     id: "prononciation-s",
     titreFr: "Pièges de prononciation : le S",
