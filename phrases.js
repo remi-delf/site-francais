@@ -2,6 +2,41 @@
 // Même format que textes.js. Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var THEMES = [
   {
+    id: "prononciation-s",
+    titreFr: "Pièges de prononciation : le S",
+    titreEn: "Pronunciation traps: the S",
+    phrases: [
+      { fr: [0, 0.87, "Elle en veut plus."],
+        en: [0, 1.02, "She wants more."] },
+      { fr: [1.42, 2.38, "Elle n'en veut plus."],
+        en: [1.35, 2.76, "She doesn't want any more."] },
+      { fr: [3.17, 4.24, "Je travaille plus."],
+        en: [3.31, 4.23, "I work more."] },
+      { fr: [4.81, 5.79, "Je ne travaille plus."],
+        en: [4.61, 5.78, "I don't work any more."] },
+      { fr: [6.67, 7.85, "Tous les jours, je marche."],
+        en: [6.6, 7.94, "Every day, I walk."] },
+      { fr: [8.63, 9.76, "Je les aime tous."],
+        en: [8.45, 9.28, "I love them all."] },
+      { fr: [10.53, 11.56, "Tous mes amis sont là."],
+        en: [9.84, 11.12, "All my friends are here."] },
+      { fr: [12.33, 13.53, "Mes amis sont tous là."],
+        en: [11.55, 12.77, "My friends are all here."] },
+      { fr: [14.35, 15.34, "J'ai six pommes."],
+        en: [13.52, 14.79, "I have six apples."] },
+      { fr: [16.13, 16.91, "J'en ai six."],
+        en: [15.19, 16.06, "I have six of them."] },
+      { fr: [17.63, 18.57, "J'ai six amis."],
+        en: [16.65, 17.89, "I have six friends."] },
+      { fr: [19.34, 20.36, "J'ai dix livres."],
+        en: [18.34, 19.64, "I have ten books."] },
+      { fr: [21.1, 21.96, "J'en ai dix."],
+        en: [20.01, 20.95, "I have ten of them."] },
+      { fr: [22.69, 23.5, "Il est dix heures."],
+        en: [21.37, 22.31, "It's ten o'clock."] }
+    ]
+  },
+  {
     id: "grammaire-1",
     titreFr: "Grammaire 1",
     titreEn: "Grammar 1",
