@@ -7,6 +7,52 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-e-sans-accent",
+    titreFr: "Le e sans accent",
+    titreEn: "E without an accent",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : E muet", "Part 1: Silent e"], 4: ["Partie 2 : E prononcé eu", "Part 2: E pronounced eu"], 12: ["Partie 3 : E prononcé è", "Part 3: E pronounced è"] },
+    legende: [["e", 1, "muet", "silent"], ["e", 2, "on entend \"eu\"", "you hear \"eu\""], ["e", 3, "on entend \"è\"", "you hear \"è\""]],
+    pourquoi: [
+      { fr: "Sans accent, le \"e\" peut être muet, se prononcer \"eu\" (le, je, me) ou \"è\" (elle, merci, mer).",
+        en: "Without an accent, \"e\" can be silent, sound like \"eu\" (le, je, me) or like \"è\" (elle, merci, mer)." }
+    ],
+    phrases: [
+      { fr: [0, 2.05, "La table est ronde."], lettres: [["table", "e", 1], ["ronde", "e", 1]],
+        en: "The table is round." },
+      { fr: [2.8, 4.76, "Une petite pomme."], lettres: [["Une", "e", 1], ["petite", "e", 1], ["pomme", "e", 1]],
+        en: "A small apple." },
+      { fr: [5.61, 6.78, "À samedi !"], lettres: [["samedi", "e", 1]],
+        en: "See you on Saturday!" },
+      { fr: [7.62, 9.89, "Nous achetons du pain."], lettres: [["achetons", "e", 1]],
+        en: "We're buying bread." },
+      { fr: [10.69, 12.54, "Le chat dort."], lettres: [["Le", "e", 2]],
+        en: "The cat is sleeping." },
+      { fr: [13.88, 15.98, "Le train arrive."], lettres: [["Le", "e", 2]],
+        en: "The train is arriving." },
+      { fr: [17.27, 18.32, "Je pars."], lettres: [["Je", "e", 2]],
+        en: "I'm leaving." },
+      { fr: [19.65, 20.7, "Je dors."], lettres: [["Je", "e", 2]],
+        en: "I'm sleeping." },
+      { fr: [21.81, 22.9, "Il me voit."], lettres: [["me", "e", 2]],
+        en: "He sees me." },
+      { fr: [24.18, 25.33, "Tu me parles."], lettres: [["me", "e", 2]],
+        en: "You're talking to me." },
+      { fr: [26.46, 27.22, "Prends-le."], lettres: [["le", "e", 2]],
+        en: "Take it." },
+      { fr: [28.35, 29.54, "Regarde-le."], lettres: [["le", "e", 2]],
+        en: "Look at it." },
+      { fr: [30.34, 31.76, "Elle est belle."], lettres: [["Elle", "E", 3], ["belle", "e", 3, 1]],
+        en: "She is beautiful." },
+      { fr: [32.74, 34.5, "Merci beaucoup."], lettres: [["Merci", "e", 3]],
+        en: "Thank you very much." },
+      { fr: [35.7, 37.74, "Voici la mer."], lettres: [["mer", "e", 3]],
+        en: "Here is the sea." },
+      { fr: [38.68, 40.1, "Passe le sel."], lettres: [["sel", "e", 3]],
+        en: "Pass the salt." }
+    ]
+  },
+  {
     id: "prononciation-e",
     titreFr: "Les sons é et è",
     titreEn: "The é and è sounds",
