@@ -7,6 +7,52 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-u-ou",
+    titreFr: "Les sons u et ou",
+    titreEn: "The u and ou sounds",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : Le son u", "Part 1: The u sound"], 8: ["Partie 2 : Le son ou", "Part 2: The ou sound"] },
+    legende: [["u", 2, "on entend \"u\"", "you hear \"u\""], ["ou", 3, "on entend \"ou\"", "you hear \"ou\""]],
+    pourquoi: [
+      { fr: "\"u\" et \"ou\" sont deux sons différents, et le sens change (tu / tout, rue / roue). Pour \"ou\", la langue recule. Pour \"u\", dis \"i\" en arrondissant les lèvres.",
+        en: "\"u\" and \"ou\" are two different sounds, and the meaning changes (tu / tout, rue / roue). For \"ou\", the tongue moves back. For \"u\", say \"ee\" with rounded lips." }
+    ],
+    phrases: [
+      { fr: [0, 1.05, "Tu es là."], lettres: [["Tu", "u", 2]],
+        en: "You're there." },
+      { fr: [2.38, 4.63, "La rue est calme."], lettres: [["rue", "u", 2]],
+        en: "The street is quiet." },
+      { fr: [5.88, 7.19, "Il est dessus."], lettres: [["dessus", "u", 2]],
+        en: "It's on top." },
+      { fr: [8.2, 9.42, "Je l'ai vu."], lettres: [["vu", "u", 2]],
+        en: "I saw it." },
+      { fr: [10.5, 11.85, "C'est pur."], lettres: [["pur", "u", 2]],
+        en: "It's pure." },
+      { fr: [13.02, 13.96, "Il a bu."], lettres: [["bu", "u", 2]],
+        en: "He drank." },
+      { fr: [15.14, 16.15, "J'ai lu."], lettres: [["lu", "u", 2]],
+        en: "I read." },
+      { fr: [17.33, 18.84, "Elle l'a su."], lettres: [["su", "u", 2]],
+        en: "She found out." },
+      { fr: [19.64, 20.98, "Tout est là."], lettres: [["Tout", "ou", 3]],
+        en: "Everything is there." },
+      { fr: [21.89, 24.35, "La roue est cassée."], lettres: [["roue", "ou", 3]],
+        en: "The wheel is broken." },
+      { fr: [25.37, 26.94, "Il est dessous."], lettres: [["dessous", "ou", 3]],
+        en: "It's underneath." },
+      { fr: [27.92, 28.98, "C'est à vous."], lettres: [["vous", "ou", 3]],
+        en: "It's yours." },
+      { fr: [30.05, 31.15, "C'est pour toi."], lettres: [["pour", "ou", 3]],
+        en: "It's for you." },
+      { fr: [32.11, 34.06, "Il y a de la boue."], lettres: [["boue", "ou", 3]],
+        en: "There is mud." },
+      { fr: [34.88, 36.74, "Voici un loup."], lettres: [["loup", "ou", 3]],
+        en: "Here is a wolf." },
+      { fr: [37.76, 40.06, "Il est sous la table."], lettres: [["sous", "ou", 3]],
+        en: "It's under the table." }
+    ]
+  },
+  {
     id: "prononciation-e-sans-accent",
     titreFr: "Le e sans accent",
     titreEn: "E without an accent",
