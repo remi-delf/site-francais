@@ -68,7 +68,7 @@ function mots(){return TEXTES.indexOf(courant)<0?
 // Mot souligné en couleur (prononciation)
 function son(mot,c){var s=document.createElement("span");s.className="son"+c;s.textContent=mot;return s}
 // Ce qu'il faut colorer dans une phrase : un mot entier (mot) ou des lettres (lettres) → [début, fin, couleur]
-function marques(p){var t=p.fr[2],m=p.mot,L=(p.lettres||[]).map(function(x){var i=t.search(new RegExp("(^|[^a-zà-ÿ])"+x[0]+"($|[^a-zà-ÿ])","i"));i=t.indexOf(x[0],i)+x[0].lastIndexOf(x[1]);return [i,i+x[1].length,x[2]]});
+function marques(p){var t=p.fr[2],m=p.mot,L=(p.lettres||[]).map(function(x){var i=t.search(new RegExp("(^|[^a-zà-ÿ])"+x[0]+"($|[^a-zà-ÿ])","i"));i=t.indexOf(x[0],i)+(x[3]===undefined?x[0].lastIndexOf(x[1]):x[3]);return [i,i+x[1].length,x[2]]});
   if(m){var i=t.indexOf(m[0]);L.push([i,i+m[0].length,m[1]])}return L}
 function phrase(l,p,marques){var d=document.createElement("div"),b=document.createElement("b");
   d.className="ph "+l;d.lang=l;
