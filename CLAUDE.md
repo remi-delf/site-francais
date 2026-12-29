@@ -9,7 +9,7 @@
 
 ## Navigation
 
-Accueil (deux carrés) → parcours (`#francais`, `#anglais`) → trois rubriques : « Textes / Texts » (`#textes`, `#textes-anglais`), « Phrases utiles / Useful phrases » (`#phrases`, `#phrases-anglais`), « Prononciation / Pronunciation » (`#prononciation`, `#prononciation-anglais`) → page de lecture. Le lien « ← » remonte toujours d'une seule étape.
+Accueil (deux carrés) → parcours (`#francais`, `#anglais`) → trois rubriques : « Textes / Texts » (`#textes`, `#textes-anglais`), « Phrases utiles / Useful phrases » (`#phrases`, `#phrases-anglais`), « Prononciation / Pronunciation » (`#prononciation`, `#prononciation-anglais`) → page de lecture. Sous les deux carrés, un lien ouvre « Côte à côte / Side by side » (`#cote-a-cote`) : toutes les phrases de `textes.js` et `phrases.js` (pas la prononciation), français à gauche, anglais à droite. Elle se remplit toute seule. Le lien « ← » remonte toujours d'une seule étape.
 
 ## Fichiers
 
@@ -20,7 +20,7 @@ Accueil (deux carrés) → parcours (`#francais`, `#anglais`) → trois rubrique
 - `prononciation.js` : rubrique « Prononciation / Pronunciation ». Toutes les règles de prononciation vont ici (`PRONONCIATION`), pas dans `phrases.js`. Même format et même fonctionnement que les phrases utiles, avec en plus une explication facultative, `pourquoi` (titre, fr, en, exemples), qui s'ouvre avec le bouton « 4. Pourquoi ? / Why? » (exemple : `prononciation-s`). `parcours: "francais"` (ou `"anglais"`) limite une règle à un seul parcours : le bouton « Voir la version… » disparaît. `en: "phrase"` (sans temps) = traduction écrite, sans audio anglais. `mot` et `legende` : mots soulignés en couleur 1 (toujours « muet »), 2 ou 3, avec leur légende (exemple : `prononciation-ent`). `lettres` : seulement une lettre dans un mot ; `parties` : titres des parties dans la liste (exemple : `prononciation-finales`, deux audios réunis en un seul MP3). Une rubrique vide affiche « Bientôt / Coming soon ». Dans `lettres`, un 4e nombre facultatif donne la position des lettres dans le mot, à partir de 0, quand elles y sont deux fois : `["été", "é", 2, 0]` colore le premier « é » (sans ce nombre, c'est le dernier).
 - `audio/<id>-fr.mp3` et `audio/<id>-en.mp3` : un fichier par langue et par texte ou thème.
 
-`<id>` : court, en minuscules, sans accent ni espace (ex. `jardin`), unique, et ne finit pas par `-anglais`. Unique aussi entre textes, thèmes et règles de prononciation. Interdits : `accueil`, `francais`, `anglais`, `textes`, `phrases`, `prononciation`, `lecture`, `texte`. Ne jamais changer l'id d'un texte en ligne : il fait partie de son lien (`#jardin`, `#jardin-anglais`).
+`<id>` : court, en minuscules, sans accent ni espace (ex. `jardin`), unique, et ne finit pas par `-anglais`. Unique aussi entre textes, thèmes et règles de prononciation. Interdits : `accueil`, `francais`, `anglais`, `textes`, `phrases`, `prononciation`, `lecture`, `texte`, `cote-a-cote`. Ne jamais changer l'id d'un texte en ligne : il fait partie de son lien (`#jardin`, `#jardin-anglais`).
 
 Dans les deux parcours, tous les boutons, consignes et titres sont en français, avec l'anglais juste en dessous, plus petit. Les titres des textes suivent automatiquement (`titreFr`, `titreEn`).
 
