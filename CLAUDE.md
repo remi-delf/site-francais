@@ -9,7 +9,7 @@
 
 ## Navigation
 
-Accueil (deux carrés) → parcours (`#francais`, `#anglais`) → trois rubriques : « Textes / Texts » (`#textes`, `#textes-anglais`), « Phrases utiles / Useful phrases » (`#phrases`, `#phrases-anglais`), « Prononciation / Pronunciation » (`#prononciation`, `#prononciation-anglais`) → page de lecture. Sous les deux carrés, un lien ouvre « Côte à côte / Side by side » (`#cote-a-cote`) : toutes les phrases de `textes.js` et `phrases.js` (pas la prononciation), français à gauche, anglais à droite. Elle se remplit toute seule. Le lien « ← » remonte toujours d'une seule étape.
+Accueil (deux carrés) → parcours (`#francais`, `#anglais`) → trois rubriques : « Textes / Texts » (`#textes`, `#textes-anglais`), « Phrases utiles / Useful phrases » (`#phrases`, `#phrases-anglais`), « Prononciation / Pronunciation » (`#prononciation`, `#prononciation-anglais`) → page de lecture. Sous les deux carrés, un lien ouvre « Côte à côte / Side by side » (`#cote-a-cote`) : français à gauche, anglais à droite. Règle de l'utilisateur : uniquement les textes et les phrases qu'il ajoute (`textes.js` et `phrases.js`), jamais les phrases de la rubrique Prononciation (`prononciation.js`). Elle se remplit toute seule. Le lien « ← » remonte toujours d'une seule étape.
 
 ## Fichiers
 
