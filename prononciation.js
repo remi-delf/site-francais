@@ -13,8 +13,8 @@ var PRONONCIATION = [
     parcours: "francais",
     legende: [["ien", 3, "on entend \"in\"", "you hear a nasal \"in\" sound"], ["ent", 2, "on entend \"an\"", "you hear a nasal \"an\" sound"]],
     pourquoi: [
-      { fr: "Dans \"vient\", \"tient\", \"bien\", \"chien\" et \"rien\", on entend \"in\". Dans \"client\" et \"patient\", la fin \"ent\" se prononce \"an\".",
-        en: "In \"vient\", \"tient\", \"bien\", \"chien\" and \"rien\", you hear a nasal \"in\" sound. In \"client\" and \"patient\", the \"ent\" part sounds like a nasal \"an\"." }
+      { fr: "\"Il vient\" et \"il tient\" sont les verbes \"venir\" et \"tenir\" : on entend \"in\", comme dans toute leur famille (il revient, il obtient). Attention : les verbes en \"-ir\" ne se prononcent pas tous ainsi. Dans \"il sent\" et \"il ment\", on entend \"an\". \"Client\" et \"patient\" sont des noms : la fin \"ent\" se prononce \"an\". \"Bien\", \"chien\" et \"rien\" se prononcent avec le son \"in\".",
+        en: "\"Il vient\" and \"il tient\" are forms of the verbs \"venir\" and \"tenir\": you hear a nasal \"in\" sound, as in all related verbs (il revient, il obtient). Be careful: not all \"-ir\" verbs sound like this. In \"il sent\" and \"il ment\", you hear a nasal \"an\" sound. \"Client\" and \"patient\" are nouns: the \"ent\" part sounds like \"an\". \"Bien\", \"chien\" and \"rien\" have the nasal \"in\" sound." }
     ],
     phrases: [
       { fr: [0, 2.05, "Il vient ce soir."], lettres: [["vient", "ien", 3]],
