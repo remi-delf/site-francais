@@ -14,8 +14,8 @@ var PRONONCIATION = [
     parties: { 0: ["Partie 1 : E muet", "Part 1: Silent e"], 4: ["Partie 2 : E prononcé eu", "Part 2: E pronounced eu"], 12: ["Partie 3 : E prononcé è", "Part 3: E pronounced è"] },
     legende: [["e", 1, "muet", "silent"], ["e", 2, "on entend \"eu\"", "you hear \"eu\""], ["e", 3, "on entend \"è\"", "you hear \"è\""]],
     pourquoi: [
-      { fr: "Sans accent, le \"e\" peut être muet, se prononcer \"eu\" (le, je, me) ou \"è\" (elle, merci, mer).",
-        en: "Without an accent, \"e\" can be silent, sound like \"eu\" (le, je, me) or like \"è\" (elle, merci, mer)." }
+      { fr: "Le son du \"e\" dépend de ce qui le suit. Suivi d'une consonne dans la même syllabe, il se prononce souvent \"è\" (mer, sel, mer-ci, bel-le). À la fin d'une syllabe ou d'un petit mot, il se prononce \"eu\" (le, je, re-garde). À la fin d'un mot plus long, il est muet (table, pomme). Au milieu d'un mot, il disparaît souvent quand on parle (sam(e)di). Il y a des exceptions : les, des, femme.",
+        en: "The sound of \"e\" depends on what follows it. Followed by a consonant in the same syllable, it often sounds like \"è\" (mer, sel, mer-ci, bel-le). At the end of a syllable or a short word, it sounds like \"eu\" (le, je, re-garde). At the end of a longer word, it is silent (table, pomme). In the middle of a word, it often drops in speech (sam(e)di). There are exceptions: les, des, femme." }
     ],
     phrases: [
       { fr: [0, 2.05, "La table est ronde."], lettres: [["table", "e", 1], ["ronde", "e", 1]],
