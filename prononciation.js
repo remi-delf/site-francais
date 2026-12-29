@@ -7,6 +7,31 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-ien",
+    titreFr: "ien : in ou an ?",
+    titreEn: "ien: which sound?",
+    parcours: "francais",
+    legende: [["ien", 3, "on entend \"in\"", "you hear a nasal \"in\" sound"], ["ent", 2, "on entend \"an\"", "you hear a nasal \"an\" sound"]],
+    pourquoi: [
+      { fr: "Dans \"vient\", \"tient\", \"bien\", \"chien\" et \"rien\", on entend \"in\". Dans \"client\" et \"patient\", la fin \"ent\" se prononce \"an\".",
+        en: "In \"vient\", \"tient\", \"bien\", \"chien\" and \"rien\", you hear a nasal \"in\" sound. In \"client\" and \"patient\", the \"ent\" part sounds like a nasal \"an\"." }
+    ],
+    phrases: [
+      { fr: [0, 2.05, "Il vient ce soir."], lettres: [["vient", "ien", 3]],
+        en: "He's coming tonight." },
+      { fr: [3.05, 5.4, "Il tient la porte."], lettres: [["tient", "ien", 3]],
+        en: "He's holding the door." },
+      { fr: [6.23, 7.96, "C'est très bien."], lettres: [["bien", "ien", 3]],
+        en: "That's very good." },
+      { fr: [8.84, 11.31, "Le chien ne veut rien."], lettres: [["chien", "ien", 3], ["rien", "ien", 3]],
+        en: "The dog doesn't want anything." },
+      { fr: [12.32, 14.41, "Le client attend."], lettres: [["client", "ent", 2]],
+        en: "The customer is waiting." },
+      { fr: [15.21, 17.19, "Le patient est là."], lettres: [["patient", "ent", 2]],
+        en: "The patient is here." }
+    ]
+  },
+  {
     id: "prononciation-finales",
     titreFr: "Les lettres muettes à la fin",
     titreEn: "Silent final letters",
