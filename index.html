@@ -3,8 +3,8 @@
 <meta name="robots" content="noindex"><title>Mes textes en français</title>
 <link rel="manifest" href="manifest.webmanifest">
 <style>
-:root{color-scheme:light dark;--bg:#f7faff;--card:#fff;--ink:#10244a;--line:#d3dff3;--blue:#2257d6;--soft:#e6f0ff;--son1:#ad3d00;--son2:#00695f;--son3:#8a1c9c}
-@media(prefers-color-scheme:dark){:root{--bg:#14181f;--card:#1e2430;--ink:#e8ecf3;--line:#3a4252;--blue:#7aa2ff;--soft:#232d45;--son1:#ffb27a;--son2:#5fe0c8;--son3:#e3a3ff}}
+:root{color-scheme:light dark;--bg:#f7faff;--card:#fff;--ink:#10244a;--line:#d3dff3;--blue:#2257d6;--soft:#e6f0ff;--son1:#ad3d00;--son2:#00695f;--son3:#8a1c9c;--faux:#c62828}
+@media(prefers-color-scheme:dark){:root{--bg:#14181f;--card:#1e2430;--ink:#e8ecf3;--line:#3a4252;--blue:#7aa2ff;--soft:#232d45;--son1:#ffb27a;--son2:#5fe0c8;--son3:#e3a3ff;--faux:#ff8a80}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
 main{max-width:760px;margin:0 auto;padding:18px 16px 60px}
 h1{font-size:28px;line-height:1.2} h2{font-size:20px;margin:0 0 10px}
@@ -45,8 +45,8 @@ small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.
 .ex-regle p,.ex p{margin:4px 0} .ex-regle h3{font-size:18px;line-height:1.35;margin:0} .ex-regle h3 span{font-size:16px;font-weight:normal}
 .ex-regle .structure{display:inline-block;background:var(--soft);border-radius:8px;padding:3px 10px} .ex-trad{font-style:italic;opacity:.85}
 .choix{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0} .choix button{flex:1 1 auto;width:auto;margin:0;padding:7px 12px;font-size:16px}
-.choix button:disabled{cursor:default;border-color:var(--line);color:var(--ink)} .choix button.bon{border-color:var(--son2);color:var(--son2)} .choix button.faux{border-color:var(--son1);color:var(--son1)}
-button.voir-reponse{min-height:44px;font-size:15px;border-width:1px} .reponse b{color:var(--son2)}
+.choix button:disabled{cursor:default;border-color:var(--line);color:var(--ink)} .choix button.bon{border-color:var(--son2);color:var(--son2)} .choix button.faux{border-color:var(--faux);color:var(--faux)}
+button.voir-reponse{min-height:44px;font-size:15px;border-width:1px} .reponse b{color:var(--son2)} h2.serie{font-size:24px;line-height:1.25;margin:34px 0 18px;padding-top:22px;border-top:2px solid var(--line)}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
 <div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a><a class="carte vers-cote" href="#cote-a-cote">Côte à côte<small lang="en">Side by side</small></a></div>
@@ -143,7 +143,8 @@ function exPage(h){var x=REGLES.filter(function(r){return r.id===h})[0],L=[];if(
   function bloc(l){var s=exEl("section","carte");s.append.apply(s,l);L.push(s)}
   if(x){x.parties.forEach(function(p){if(p.titreFr)L.push(exTitre("h2",p));bloc(p.regles.map(exRegle))});
     L.push(exTitre("h2",{titreFr:"Exercices : choisis la bonne réponse",titreEn:"Exercises: choose the right answer"}));bloc(x.qcm.map(function(q,i){return exQuestion(i+1,q,"en",true)}))}
-  else EXERCICES.forEach(function(e){L.push(exTitre("h2",e));bloc(e.questions.map(function(q,i){return exQuestion(i+1,q,e.langue)}))});
+  else EXERCICES.forEach(function(e){if(e.serieFr){var s=exTitre("h2",{titreFr:e.serieFr,titreEn:e.serieEn});s.className="serie";L.push(s)}
+    L.push(exTitre("h2",e));bloc((e.qcm||e.questions).map(function(q,i){return exQuestion(i+1,q,e.langue||"en",!!e.qcm)}))});
   var c=el(h).querySelector(".ex-corps");c.replaceChildren.apply(c,L)}
 // Libellés : textes, ou phrases (phrases utiles et prononciation)
 function mots(){return TEXTES.indexOf(courant)<0?

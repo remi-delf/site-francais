@@ -28,7 +28,7 @@ var REGLES = [
       ] }
     ],
     qcm: [
-      ["She ___ every day.", "works*", "is working", "has worked"],
+      ["She ___ every day.", "works*", "is working", "work"],
       ["Look! It ___.", "rains", "is raining*", "rained"],
       ["I ___ here since 2020.", "work", "am working", "have worked*"],
       ["We ___ him yesterday.", "see", "have seen", "saw*"],
@@ -65,15 +65,16 @@ var REGLES = [
     qcm: [
       ["Wash your hands before ___.", "eat", "eating*", "to eat"],
       ["She left without ___ goodbye.", "say", "saying*", "said"],
-      ["You can learn ___ practicing every day.", "by*", "for", "without"],
+      ["You can learn ___ practicing every day.", "by*", "for", "of"],
       ["___ taking the bus, he walked.", "Instead of*", "By", "For"],
       ["This knife is for ___ bread.", "cut", "cutting*", "to cut"],
       ["After ___ the film, we went to bed.", "watching*", "watch", "watched"]
     ]
   }
 ];
-// EXERCICES : séries à réponse cachée, toutes sur la même page.
-//   langue : langue des questions ; questions : [question, réponse en anglais]
+// EXERCICES : séries à réponse cachée ou à choix, toutes sur la même page.
+//   langue : langue des questions ; questions : [question, réponse en anglais], ou qcm comme dans REGLES
+//   serieFr, serieEn : grand titre au-dessus (facultatif, commence un nouveau groupe)
 var EXERCICES = [
   {
     titreFr: "1. Quel est le temps ?",
@@ -97,6 +98,67 @@ var EXERCICES = [
       ["Il est parti sans payer.", "He left without paying."],
       ["Au lieu d'attendre, appelle-le.", "Instead of waiting, call him."],
       ["J'ai appris en écoutant.", "I learned by listening."]
+    ]
+  },
+  {
+    serieFr: "Avec les phrases du site",
+    serieEn: "With sentences from the site",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["Before leaving her house, she ___ a quick breakfast.", "makes", "made*", "has made"],
+      ["This year, I ___ planted any courgettes.", "haven't*", "didn't", "am not"],
+      ["While we were travelling in Italy, we ___ museums.", "visit", "visited*", "have visited"]
+    ]
+  },
+  {
+    titreFr: "2. Complète avec le verbe",
+    titreEn: "Complete with the verb",
+    langue: "en",
+    questions: [
+      ["While she was ___, she saw her friend Tom. (walk)", "walking"],
+      ["Are you going to ___ with us for lunch tomorrow? (eat)", "eat"],
+      ["If you were my neighbour, you ___ some tomatoes. (can have)", "could have"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Si tu étais ici, tu pourrais m'aider.", "If you were here, you could help me."],
+      ["Je ne l'ai pas encore promené.", "I haven't walked him yet."],
+      ["J'ai acheté du pain, mais je ne l'ai pas encore mis dans le sac.", "I have bought some bread, but I haven't put it in the bag yet."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["yet / walked / I / him / haven't", "I haven't walked him yet."],
+      ["ever / you / seen / a giraffe / have", "Have you ever seen a giraffe?"],
+      ["evening / the match / are / this / you / to / going / watch", "Are you going to watch the match this evening?"]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["My father woke up early but he didn't had breakfast.", "didn't have"],
+      ["Have you ever be to China?", "been"],
+      ["My house is more big than your apartment.", "bigger"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["At the moment, my sister is baking a cake.", "Present Continuous"],
+      ["I have lost my keys.", "Present Perfect Simple"],
+      ["My sister was baking a cake when I saw her.", "was baking : Past Continuous ; saw : Past Simple"]
     ]
   }
 ];
