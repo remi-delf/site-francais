@@ -648,5 +648,60 @@ var EXERCICES = [
       ["The computer helped us check the stock.", "Past Simple"],
       ["Have you finished the series?", "Present Perfect Simple"]
     ]
+  },
+  {
+    serieFr: "Apprendre les langues",
+    serieEn: "Learning languages",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["I need some time ___ the old sentences.", "to practise*", "practise", "practising"],
+      ["We can practise together ___ Sunday.", "on*", "in", "at"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["Tomorrow, I'm going ___ some active recall. (do)", "to do"],
+      ["I can't say them ___ yet. (fluent)", "fluently"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Je ne me souviens pas.", "I don't remember.", "I can't remember."],
+      ["Nous pratiquons le chinois ensemble tous les jours.", "We practise Chinese together every day.", "practice, en anglais américain"]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["lots / are / new / of / there / sentences", "There are lots of new sentences."],
+      ["yesterday / the / I / conversation / reviewed", "I reviewed the conversation yesterday.", "Yesterday I reviewed the conversation."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["I haven't review the sentences.", "reviewed", "I didn't review the sentences."],
+      ["She practise Chinese with me every day.", "practises", "practised"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["We won't study together tomorrow.", "Future Simple"],
+      ["We're not practising tomorrow.", "Present Continuous"]
+    ]
   }
 ];
