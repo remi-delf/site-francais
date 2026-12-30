@@ -593,5 +593,60 @@ var EXERCICES = [
       ["I cleaned up my vegetable garden.", "Past Simple"],
       ["I am folding the blanket.", "Present Continuous"]
     ]
+  },
+  {
+    serieFr: "Travail et séries",
+    serieEn: "Work and series",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["I haven't finished ___ this episode yet.", "watching*", "watch", "watched"],
+      ["The series ___ six episodes.", "has*", "have", "having"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["He needs money to help ___ family. (il)", "his"],
+      ["Yesterday, I ___ to work. (go)", "went"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["J'utilise ChatGPT pour mon travail.", "I use ChatGPT for my work.", "I use ChatGPT for work."],
+      ["Nous allons faire une liste.", "We're going to make a list.", "We will make a list."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["got / watch / episode / I've / to / one / left", "I've got one episode left to watch."],
+      ["time / TV / don't / I / to / watch / have", "I don't have time to watch TV."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["There is lots of mistakes.", "There are", "There were"],
+      ["He have to stay alive.", "has", "had"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["The computer helped us check the stock.", "Past Simple"],
+      ["Have you finished the series?", "Present Perfect Simple"]
+    ]
   }
 ];
