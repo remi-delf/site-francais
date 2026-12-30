@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>Mes textes en français</title>
+<link rel="manifest" href="manifest.webmanifest">
 <style>
 :root{color-scheme:light dark;--bg:#f7faff;--card:#fff;--ink:#10244a;--line:#d3dff3;--blue:#2257d6;--soft:#e6f0ff;--son1:#ad3d00;--son2:#00695f;--son3:#8a1c9c}
 @media(prefers-color-scheme:dark){:root{--bg:#14181f;--card:#1e2430;--ink:#e8ecf3;--line:#3a4252;--blue:#7aa2ff;--soft:#232d45;--son1:#ffb27a;--son2:#5fe0c8;--son3:#e3a3ff}}
@@ -26,9 +27,24 @@ small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.
 .regle{padding:10px 0;border-bottom:1px solid var(--line)} .regle:last-child{border:0} .regle p{margin:4px 0} .regle ul{margin:4px 0;padding-left:22px}
 .son1,.son2,.son3{font-weight:bold;font-style:normal;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px} .son1{color:var(--son1);text-decoration-style:dotted} .son2{color:var(--son2)} .son3{color:var(--son3);text-decoration-style:double}
 .partie{margin:22px 0 6px} .legende{margin:10px 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px} .legende p{margin:4px 0} .ph.ecrit{cursor:default}
+/* Page « Côte à côte » */
+.carres a.carte.vers-cote{grid-column:1/-1;aspect-ratio:auto;border-width:1px}
+#cote-a-cote{--trait:#d9534f} .cc-haut{position:sticky;top:0;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--bg);padding:6px 0} .cc-haut button{margin:0;font-size:16px}
+.cc-bloc{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:0 0 22px} #cote-a-cote h2{margin:24px 0 8px} #cote-a-cote h3{font-size:17px;line-height:1.3;margin:0;padding:10px 12px;background:var(--soft)}
+.cc-ligne{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+.cc-case{display:flex;gap:4px;padding:4px 6px 4px 2px;font-size:16px;line-height:1.4} .cc-case+.cc-case{border-left:2px solid var(--trait)} .cc-case.joue{background:var(--soft)}
+.cc-outils{flex:none;width:44px} .cc-case .cc-son{width:44px;min-height:44px;height:44px;margin:0;padding:0;border:0;background:none;font-size:18px} .cc-son span{display:block;width:32px;height:32px;line-height:30px;margin:auto;border:1px solid var(--blue);border-radius:50%;box-sizing:border-box;text-indent:2px;font-size:14px}
+.cc-voir{display:flex;width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer} .cc-voir input{width:20px;height:20px;margin:0;accent-color:var(--blue)}
+.cc-texte{flex:1;min-width:0;padding:10px 0;overflow-wrap:break-word} .cc-case.cache .cc-texte{visibility:hidden}
+@media(max-width:419px){.cc-case{gap:0;padding-right:3px;font-size:15px}}
+@media(max-width:599px){#cote-a-cote{margin:0 -10px} #cote-a-cote>.retour,#cote-a-cote>h1,#cote-a-cote>h2,#cote-a-cote>p{margin-left:10px;margin-right:10px}}
+@media(min-width:600px){.cc-outils{display:flex;width:88px}}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
-<div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a></div>
+<div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a><a class="carte vers-cote" href="#cote-a-cote">Côte à côte<small lang="en">Side by side</small></a></div>
+<div id="cote-a-cote" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>Côte à côte<small lang="en">Side by side</small></h1>
+<p>▶ : écouter la phrase. Case : montrer ou cacher la phrase.<small lang="en">▶: listen to the sentence. Box: show or hide the sentence.</small></p>
+<div class="cc-haut"><button type="button" id="cc-fr"></button><button type="button" id="cc-en"></button></div></div>
 <div id="francais" hidden><a class="retour" href="#accueil">← Accueil<small lang="en">Home</small></a><h1>J'apprends le français<small lang="en">I'm learning French</small></h1><a class="carte" href="#textes">Textes<small lang="en">Texts</small></a><a class="carte" href="#phrases">Phrases utiles<small lang="en">Useful phrases</small></a><a class="carte" href="#prononciation">Prononciation<small lang="en">Pronunciation</small></a></div>
 <div id="textes" hidden><a class="retour" href="#francais">← J'apprends le français<small lang="en">I'm learning French</small></a><h1>Textes<small lang="en">Texts</small></h1></div>
 <div id="phrases" hidden><a class="retour" href="#francais">← J'apprends le français<small lang="en">I'm learning French</small></a><h1>Phrases utiles<small lang="en">Useful phrases</small></h1></div>
@@ -49,12 +65,40 @@ small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.
 <button type="button" id="b-pourquoi" aria-expanded="false" hidden></button>
 <section class="carte" id="pourquoi" hidden></section></div>
 </main><script src="textes.js"></script><script src="phrases.js"></script><script src="prononciation.js"></script><script>
+// Page « Côte à côte » : toutes les phrases de textes.js et phrases.js, construite à la première ouverture
+var ccAudio=new Audio(),ccSeg=null,ccPrete=false;
+function ccStop(){ccAudio.pause();if(ccSeg)ccSeg.c.classList.remove("joue");ccSeg=null}
+function ccSuivre(s){if(ccSeg!==s)return;
+  if(!s.attente&&!ccAudio.seeking&&(ccAudio.currentTime>=s.f||ccAudio.ended)){ccStop();return}
+  requestAnimationFrame(function(){ccSuivre(s)})}
+function ccJouer(c,src,p){ccStop();var s=ccSeg={c:c,f:p[1],attente:true};c.classList.add("joue");
+  function debut(){if(ccSeg===s){ccAudio.currentTime=p[0];s.attente=false}}
+  if(ccAudio.dataset.src!==src||ccAudio.error){ccAudio.dataset.src=src;ccAudio.src=src}
+  if(ccAudio.readyState>0)debut();else ccAudio.addEventListener("loadedmetadata",debut,{once:true});
+  ccAudio.play().catch(function(){if(ccSeg===s)ccStop()});ccSuivre(s)}
+function ccCase(x,l,p){var c=document.createElement("div"),o=document.createElement("div"),t=document.createElement("div");
+  c.className="cc-case "+l;o.className="cc-outils";t.className="cc-texte";t.lang=l;c.append(o,t);if(!p)return c;
+  t.textContent=typeof p==="string"?p:p[2];
+  if(typeof p!=="string"){var b=document.createElement("button"),r=document.createElement("span");b.type="button";b.className="cc-son";
+    b.setAttribute("aria-label",l==="fr"?"Écouter en français":"Écouter en anglais");r.textContent="▶\ufe0e";b.appendChild(r);
+    b.onclick=function(){ccJouer(c,"audio/"+x.id+"-"+l+".mp3",p)};o.appendChild(b)}
+  var v=document.createElement("label"),i=document.createElement("input");v.className="cc-voir";i.type="checkbox";i.checked=true;
+  i.setAttribute("aria-label",l==="fr"?"Montrer la phrase en français":"Montrer la phrase en anglais");
+  i.onchange=function(){c.classList.toggle("cache",!i.checked)};v.appendChild(i);o.appendChild(v);return c}
+function ccPage(){if(ccPrete)return;ccPrete=true;var page=el("cote-a-cote");
+  [[TEXTES,"Textes","Texts"],[THEMES,"Phrases utiles","Useful phrases"]].forEach(function(g){
+    var h=document.createElement("h2");deux(h,g[1],g[2]);page.appendChild(h);
+    g[0].forEach(function(x){var b=document.createElement("section"),t=document.createElement("h3");b.className="cc-bloc";deux(t,x.titreFr,x.titreEn);b.appendChild(t);
+      x.phrases.forEach(function(p){var d=document.createElement("div");d.className="cc-ligne";d.append(ccCase(x,"fr",p.fr),ccCase(x,"en",p.en));b.appendChild(d)});page.appendChild(b)})});
+  [["fr","le français","French"],["en","l'anglais","English"]].forEach(function(l){var b=el("cc-"+l[0]),montre=true;
+    function nom(){deux(b,(montre?"Cacher ":"Montrer ")+l[1],(montre?"Hide ":"Show ")+l[2])}nom();
+    b.onclick=function(){montre=!montre;nom();page.querySelectorAll(".cc-case."+l[0]).forEach(function(c){var i=c.querySelector("input");if(i){i.checked=montre;c.classList.toggle("cache",!montre)}})}})}
 // Les textes sont dans textes.js, les phrases utiles dans phrases.js, la prononciation dans prononciation.js, les audios dans audio/. Rien à changer ici pour en ajouter.
 var courant=null,seg=null,idx=0;
 function el(id){return document.getElementById(id)}
 // Français, avec l'anglais dessous en plus petit
 function deux(e,fr,en){var s=document.createElement("small");s.lang="en";s.textContent=en;e.replaceChildren(fr.replace(/ ([?!])/g,"\u00a0$1"),s)}
-var LISTES=["textes","textes-anglais","phrases","phrases-anglais","prononciation","prononciation-anglais"],VUES=LISTES.concat("francais","anglais");
+var LISTES=["textes","textes-anglais","phrases","phrases-anglais","prononciation","prononciation-anglais"],VUES=LISTES.concat("francais","anglais","cote-a-cote");
 // x.parcours ("francais" ou "anglais") : présent dans ce parcours seulement. Liste vide : « Bientôt »
 function lister(t,lf,la){[[lf,"francais",""],[la,"anglais","-anglais"]].forEach(function(c){
   var l=t.filter(function(x){return !x.parcours||x.parcours===c[1]});
@@ -100,7 +144,7 @@ if(x&&x.parcours)en=x.parcours==="anglais";
 var j=!!x;
 document.getElementById("lecture").hidden=!j;document.getElementById("accueil").hidden=j||VUES.indexOf(h.slice(1))>=0;
 VUES.forEach(function(l){el(l).hidden=h!=="#"+l});
-document.querySelectorAll("audio").forEach(function(x){x.pause()});
+document.querySelectorAll("audio").forEach(function(x){x.pause()});ccStop();if(h==="#cote-a-cote")ccPage();
 if(!j){scrollTo(0,0);return}
 charger(x);
 var ru=PRONONCIATION.indexOf(x)>=0?2:THEMES.indexOf(x)>=0?1:0,lr=el("liste-retour");lr.setAttribute("href","#"+LISTES[ru*2+(en?1:0)]);
