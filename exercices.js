@@ -538,5 +538,60 @@ var EXERCICES = [
       ["We went for a walk around the city.", "Past Simple"],
       ["I was meeting a friend.", "Past Continuous"]
     ]
+  },
+  {
+    serieFr: "Maison et jardin",
+    serieEn: "House and garden",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["I need ___ blanket.", "a*", "some", "any"],
+      ["The tomatoes ___ on the ground.", "fell*", "falled", "fallen"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["After ___ my homework, I'm going to do the washing-up. (send)", "sending", "having sent"],
+      ["I don't want ___ the heating on. (turn)", "to turn"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Nous avons donné à manger aux écureuils.", "We fed the squirrels.", "We have fed the squirrels."],
+      ["Je dois enlever les mauvaises herbes.", "I need to pull out the weeds.", "I have to pull out the weeds."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["paper / in / of / I / half / a / fold / sheet", "I fold a sheet of paper in half."],
+      ["to / the / I / shower / clean / want", "I want to clean the shower."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["We saw much squirrels.", "many", "a lot of"],
+      ["Some squirrels is red.", "are", "were"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["I cleaned up my vegetable garden.", "Past Simple"],
+      ["I am folding the blanket.", "Present Continuous"]
+    ]
   }
 ];
