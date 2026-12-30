@@ -73,7 +73,7 @@ var REGLES = [
   }
 ];
 // EXERCICES : séries à réponse cachée ou à choix, toutes sur la même page.
-//   langue : langue des questions ; questions : [question, réponse en anglais], ou qcm comme dans REGLES
+//   langue : langue des questions ; questions : [question, réponse en anglais, autre réponse correcte (facultatif)], ou qcm comme dans REGLES
 //   serieFr, serieEn : grand titre au-dessus (facultatif, commence un nouveau groupe)
 var EXERCICES = [
   {
@@ -185,8 +185,8 @@ var EXERCICES = [
     titreEn: "Translate into English",
     langue: "fr",
     questions: [
-      ["Qu'est-ce que tu as mangé ?", "What did you eat?"],
-      ["J'ai vu des écureuils.", "I saw some squirrels."]
+      ["Qu'est-ce que tu as mangé ?", "What did you eat?", "What have you eaten?"],
+      ["J'ai vu des écureuils.", "I saw some squirrels.", "I have seen some squirrels."]
     ]
   },
   {
@@ -240,7 +240,7 @@ var EXERCICES = [
     titreEn: "Translate into English",
     langue: "fr",
     questions: [
-      ["Non, je n'en ai jamais bu.", "No, I've never had any."],
+      ["Non, je n'en ai jamais bu.", "No, I've never had any.", "No, I've never drunk any."],
       ["Tu es déjà allé en Chine ?", "Have you ever been to China?"]
     ]
   },
@@ -258,7 +258,7 @@ var EXERCICES = [
     titreEn: "Find the mistake",
     langue: "en",
     questions: [
-      ["I have saw him.", "have seen"],
+      ["I have saw him.", "have seen", "I saw him."],
       ["Have you ever ate French cheese?", "eaten"]
     ]
   },
@@ -295,7 +295,7 @@ var EXERCICES = [
     titreEn: "Translate into English",
     langue: "fr",
     questions: [
-      ["Je vais promener Rex.", "I'm going to walk Rex."],
+      ["Je vais promener Rex.", "I'm going to walk Rex.", "I will walk Rex."],
       ["Pendant les vacances, nous allons voyager en Italie.", "During the holidays, we are going to travel to Italy."]
     ]
   },
@@ -416,7 +416,7 @@ var EXERCICES = [
     titreEn: "Find the mistake",
     langue: "en",
     questions: [
-      ["He work as a chef.", "works"],
+      ["He work as a chef.", "works", "worked"],
       ["She was tired but happily.", "happy"]
     ]
   },

@@ -46,7 +46,7 @@ small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.
 .ex-regle .structure{display:inline-block;background:var(--soft);border-radius:8px;padding:3px 10px} .ex-trad{font-style:italic;opacity:.85}
 .choix{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0} .choix button{flex:1 1 auto;width:auto;margin:0;padding:7px 12px;font-size:16px}
 .choix button:disabled{cursor:default;border-color:var(--line);color:var(--ink)} .choix button.bon{border-color:var(--son2);color:var(--son2)} .choix button.faux{border-color:var(--faux);color:var(--faux)}
-button.voir-reponse{min-height:44px;font-size:15px;border-width:1px} .reponse b{color:var(--son2)} h2.serie{font-size:24px;line-height:1.25;margin:34px 0 18px;padding-top:22px;border-top:2px solid var(--line)}
+button.voir-reponse{min-height:44px;font-size:15px;border-width:1px} .reponse b{color:var(--son2)} .aussi{display:block} h2.serie{font-size:24px;line-height:1.25;margin:34px 0 18px;padding-top:22px;border-top:2px solid var(--line)}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
 <div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a><a class="carte vers-cote" href="#cote-a-cote">Côte à côte<small lang="en">Side by side</small></a></div>
@@ -135,6 +135,7 @@ function exQuestion(n,q,l,choix){var d=exEl("div","ex"),p=exEl("p"),t=exEl("span
     if(choix){var m=q[0].split("___");r.append(m[0],g,m[1]);
       c.querySelectorAll("button").forEach(function(x){x.disabled=true;if(x.textContent===bonne){x.className="bon";x.prepend("✓ ")}else if(x===b){x.className="faux";x.prepend("✗ ")}})}
     else r.append(g);
+    if(!choix&&q[2]){var a=exEl("span","aussi","Aussi correct : ");a.appendChild(exAnglais("b","",q[2]));r.append(a);a.lang="fr"}
     rep.append(b?(b.className==="bon"?"Oui\u00a0! ":"Non. "):"→ ",r)}
   v.onclick=function(){montrer()};d.appendChild(p);
   if(choix){q.slice(1).forEach(function(x){var b=exAnglais("button","",x.replace(/\*$/,""));b.type="button";b.onclick=function(){montrer(b)};c.appendChild(b)});d.appendChild(c)}
