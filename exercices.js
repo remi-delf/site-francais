@@ -601,7 +601,7 @@ var EXERCICES = [
     titreEn: "Choose the right answer",
     qcm: [
       ["I haven't finished ___ this episode yet.", "watching*", "watch", "watched"],
-      ["The series ___ six episodes.", "has*", "have", "having"]
+      ["This series ___ six episodes.", "has*", "have", "having"]
     ]
   },
   {
