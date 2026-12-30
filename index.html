@@ -46,7 +46,7 @@ small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.
 .ex-regle .structure{display:inline-block;background:var(--soft);border-radius:8px;padding:3px 10px} .ex-trad{font-style:italic;opacity:.85}
 .choix{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0} .choix button{flex:1 1 auto;width:auto;margin:0;padding:7px 12px;font-size:16px}
 .choix button:disabled{cursor:default;border-color:var(--line);color:var(--ink)} .choix button.bon{border-color:var(--son2);color:var(--son2)} .choix button.faux{border-color:var(--faux);color:var(--faux)}
-button.voir-reponse{min-height:44px;font-size:15px;border-width:1px} .reponse b{color:var(--son2)} .aussi{display:block} h2.serie{font-size:24px;line-height:1.25;margin:34px 0 18px;padding-top:22px;border-top:2px solid var(--line)}
+button.voir-reponse,button.recommencer{min-height:44px;font-size:15px;border-width:1px} .reponse b{color:var(--son2)} .aussi{display:block} h2.serie{font-size:24px;line-height:1.25;margin:34px 0 18px;padding-top:22px;border-top:2px solid var(--line)}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
 <div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a><a class="carte vers-cote" href="#cote-a-cote">Côte à côte<small lang="en">Side by side</small></a></div>
@@ -116,7 +116,7 @@ function lister(t,lf,la){[[lf,"francais",""],[la,"anglais","-anglais"]].forEach(
   l.forEach(function(x,i){var a=document.createElement("a");a.className="carte";a.href="#"+x.id+c[2];deux(a,(l.length-i)+". "+x.titreFr,x.titreEn);el(c[0]).appendChild(a)});
   if(!l.length){var p=document.createElement("p");p.className="carte";deux(p,"Bientôt","Coming soon");el(c[0]).appendChild(p)}})}
 lister(TEXTES,"textes","textes-anglais");lister(THEMES,"phrases","phrases-anglais");lister(PRONONCIATION,"prononciation","prononciation-anglais");
-// Rubrique « Exercices » (côté anglais) : tout est dans exercices.js. Une page est refaite à chaque ouverture : les réponses sont de nouveau cachées
+// Rubrique « Exercices » (côté anglais) : tout est dans exercices.js. Une page est refaite à chaque ouverture, puis les réponses déjà données sont remises
 function exEl(n,c,t){var e=document.createElement(n);if(c)e.className=c;if(t)e.textContent=t.replace(/ ([?!:;/»])/g,"\u00a0$1").replace(/« /g,"«\u00a0");return e}
 function exAnglais(n,c,t){var e=exEl(n,c,t);e.lang="en";return e}
 function exTitre(n,x){var e=exEl(n);deux(e,x.titreFr,x.titreEn);return e}
@@ -127,8 +127,12 @@ function exRegle(r){var d=exEl("div","ex-regle");
   if(r[0]){var h=exAnglais("h3","",r[0]);if(r[1]){var s=exEl("span","",r[1]);s.lang="fr";h.append(" ",s)}d.appendChild(h)}
   if(r[2])d.appendChild(exEl("p","structure",r[2]));
   d.append(exAnglais("p","",r[3]),exEl("p","ex-trad","→ "+r[4]));return d}
+// Réponses gardées sur l'appareil (localStorage) : « page/série/partie/question » → choix touché, ou true si « Voir la réponse »
+var EX_CLE="site-francais-exercices";
+function exLire(){try{var o=JSON.parse(localStorage.getItem(EX_CLE));return o&&typeof o==="object"?o:{}}catch(e){return {}}}
+function exNoter(f){try{var o=exLire();f(o);localStorage.setItem(EX_CLE,JSON.stringify(o))}catch(e){}}
 // Une question : avec des choix (« ___ » dans la phrase, * = bonne réponse), ou une seule réponse cachée
-function exQuestion(n,q,l,choix){var d=exEl("div","ex"),p=exEl("p"),t=exEl("span","",q[0]),v=exEl("button","voir-reponse"),rep=exEl("p","reponse"),c=exEl("div","choix");
+function exQuestion(n,q,l,choix,cle){var d=exEl("div","ex"),p=exEl("p"),t=exEl("span","",q[0]),v=exEl("button","voir-reponse"),rep=exEl("p","reponse"),c=exEl("div","choix");
   t.lang=l;p.append(n+". ",t);rep.setAttribute("aria-live","polite");v.type="button";deux(v,"Voir la réponse","Show the answer");
   var bonne=choix?q.slice(1).filter(function(x){return x.slice(-1)==="*"})[0].slice(0,-1):q[1];
   function montrer(b){v.hidden=true;var r=exAnglais("span"),g=exEl("b","",bonne);
@@ -137,15 +141,19 @@ function exQuestion(n,q,l,choix){var d=exEl("div","ex"),p=exEl("p"),t=exEl("span
     else r.append(g);
     if(!choix&&q[2]){var a=exEl("span","aussi","Aussi correct : ");a.appendChild(exAnglais("b","",q[2]));r.append(a);a.lang="fr"}
     rep.append(b?(b.className==="bon"?"Oui\u00a0! ":"Non. "):"→ ",r)}
-  v.onclick=function(){montrer()};d.appendChild(p);
-  if(choix){q.slice(1).forEach(function(x){var b=exAnglais("button","",x.replace(/\*$/,""));b.type="button";b.onclick=function(){montrer(b)};c.appendChild(b)});d.appendChild(c)}
-  d.append(v,rep);return d}
+  cle+="/"+q[0];v.onclick=function(){exNoter(function(o){o[cle]=true});montrer()};d.appendChild(p);
+  if(choix){q.slice(1).forEach(function(x){var b=exAnglais("button","",x.replace(/\*$/,""));b.type="button";b.onclick=function(){exNoter(function(o){o[cle]=b.textContent});montrer(b)};c.appendChild(b)});d.appendChild(c)}
+  d.append(v,rep);var s=exLire()[cle];if(s===true)montrer();else if(s)c.querySelectorAll("button").forEach(function(b){if(!v.hidden&&b.textContent===s)montrer(b)});
+  return d}
 function exPage(h){var x=REGLES.filter(function(r){return r.id===h})[0],L=[];if(!x&&h!=="entrainement")return;
   function bloc(l){var s=exEl("section","carte");s.append.apply(s,l);L.push(s)}
+  // Bouton « Recommencer » à la fin d'une série : n'efface que ses réponses, puis remonte à son début
+  function fin(debut,cle){var b=exEl("button","recommencer"),n=L.indexOf(debut);b.type="button";deux(b,"Recommencer","Start again");L.push(b);
+    b.onclick=function(){exNoter(function(o){Object.keys(o).forEach(function(k){if(k.indexOf(cle+"/")===0)delete o[k]})});exPage(h);el(h).querySelector(".ex-corps").children[n].scrollIntoView()}}
   if(x){x.parties.forEach(function(p){if(p.titreFr)L.push(exTitre("h2",p));bloc(p.regles.map(exRegle))});
-    L.push(exTitre("h2",{titreFr:"Exercices : choisis la bonne réponse",titreEn:"Exercises: choose the right answer"}));bloc(x.qcm.map(function(q,i){return exQuestion(i+1,q,"en",true)}))}
-  else EXERCICES.forEach(function(e){if(e.serieFr){var s=exTitre("h2",{titreFr:e.serieFr,titreEn:e.serieEn});s.className="serie";L.push(s)}
-    L.push(exTitre("h2",e));bloc((e.qcm||e.questions).map(function(q,i){return exQuestion(i+1,q,e.langue||"en",!!e.qcm)}))});
+    var t=exTitre("h2",{titreFr:"Exercices : choisis la bonne réponse",titreEn:"Exercises: choose the right answer"});L.push(t);bloc(x.qcm.map(function(q,i){return exQuestion(i+1,q,"en",true,h+"/")}));fin(t,h+"/")}
+  else{var debut,cle=h+"/";EXERCICES.forEach(function(e){if(e.serieFr){fin(debut,cle);cle=h+"/"+e.serieFr;var s=debut=exTitre("h2",{titreFr:e.serieFr,titreEn:e.serieEn});s.className="serie";L.push(s)}
+    var t=exTitre("h2",e);debut=debut||t;L.push(t);bloc((e.qcm||e.questions).map(function(q,i){return exQuestion(i+1,q,e.langue||"en",!!e.qcm,cle+"/"+e.titreFr)}))});fin(debut,cle)}
   var c=el(h).querySelector(".ex-corps");c.replaceChildren.apply(c,L)}
 // Libellés : textes, ou phrases (phrases utiles et prononciation)
 function mots(){return TEXTES.indexOf(courant)<0?
