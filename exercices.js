@@ -483,5 +483,60 @@ var EXERCICES = [
       ["She beats the eggs with a fork.", "Present Simple"],
       ["I haven't finished cooking yet.", "Present Perfect Simple"]
     ]
+  },
+  {
+    serieFr: "Météo et sorties",
+    serieEn: "Weather and going out",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["It ___ cold and damp this morning.", "was*", "were", "are"],
+      ["We went ___ a walk in the park.", "for*", "to", "at"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["In winter, the days ___ short. (be)", "are"],
+      ["The journey often ___ a whole day. (take)", "takes", "took"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Il pleut beaucoup.", "It rains a lot.", "It's raining a lot."],
+      ["Tu as déjà allumé le chauffage ?", "Have you turned the heating on yet?", "Have you turned on the heating yet?"]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["you / what / did / today / do / ?", "What did you do today?"],
+      ["walk / does / this / me / good", "This walk does me good."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["The nights is long.", "are", "The night is long."],
+      ["They wants to go on holiday.", "want", "wanted"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["We went for a walk around the city.", "Past Simple"],
+      ["I was meeting a friend.", "Past Continuous"]
+    ]
   }
 ];
