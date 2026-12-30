@@ -106,7 +106,7 @@ var EXERCICES = [
     titreFr: "1. Choisis la bonne réponse",
     titreEn: "Choose the right answer",
     qcm: [
-      ["Before leaving her house, she ___ a quick breakfast.", "makes", "made*", "has made"],
+      ["Before leaving her house, she ___ a quick breakfast.", "making", "made*", "has made"],
       ["This year, I ___ planted any courgettes.", "haven't*", "didn't", "am not"],
       ["While we were travelling in Italy, we ___ museums.", "visit", "visited*", "have visited"]
     ]
@@ -159,6 +159,274 @@ var EXERCICES = [
       ["At the moment, my sister is baking a cake.", "Present Continuous"],
       ["I have lost my keys.", "Present Perfect Simple"],
       ["My sister was baking a cake when I saw her.", "was baking : Past Continuous ; saw : Past Simple"]
+    ]
+  },
+  {
+    serieFr: "Le passé",
+    serieEn: "The past",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["Yesterday, Sarah ___ a very busy day.", "had*", "has", "is having"],
+      ["While they were watching the match, their team ___.", "scored*", "scores", "has scored"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["My mother ___ when we arrived for lunch. (cook, action en cours)", "was cooking"],
+      ["Last year, I ___ lots of tomatoes. (have)", "had"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Qu'est-ce que tu as mangé ?", "What did you eat?"],
+      ["J'ai vu des écureuils.", "I saw some squirrels."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["did / what / see / you / ?", "What did you see?"],
+      ["didn't / Rex / I / walk", "I didn't walk Rex."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["I didn't walked him.", "didn't walk"],
+      ["She drunk some orange juice yesterday.", "drank"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["My father woke up early.", "Past Simple"],
+      ["We were dancing when he arrived.", "were dancing : Past Continuous ; arrived : Past Simple"]
+    ]
+  },
+  {
+    serieFr: "Le Present Perfect",
+    serieEn: "The Present Perfect",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["Have you ever ___ rosé?", "had*", "have", "having"],
+      ["I have ___ finished my homework.", "already*", "yet", "ever"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["Have you ever ___ a giraffe? (see)", "seen"],
+      ["I have ___ some bread. (buy)", "bought"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Non, je n'en ai jamais bu.", "No, I've never had any."],
+      ["Tu es déjà allé en Chine ?", "Have you ever been to China?"]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["lost / I / keys / my / have", "I have lost my keys."],
+      ["you / Rex / have / walked / yet / ?", "Have you walked Rex yet?"]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["I have saw him.", "have seen"],
+      ["Have you ever ate French cheese?", "eaten"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["I have moved to an older apartment.", "Present Perfect Simple"],
+      ["We have been practising for an hour.", "Present Perfect Continuous"]
+    ]
+  },
+  {
+    serieFr: "Le futur et les projets",
+    serieEn: "The future and plans",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["I'm going to ___ French.", "study*", "studying", "studied"],
+      ["My friends ___ there.", "will be*", "will being", "will to be"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["We are going to ___ museums. (visit)", "visit"],
+      ["My mother will ___ a nice meal. (cook)", "cook"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Je vais promener Rex.", "I'm going to walk Rex."],
+      ["Pendant les vacances, nous allons voyager en Italie.", "During the holidays, we are going to travel to Italy."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["going / I / hide / am / to", "I am going to hide."],
+      ["you / are / to / going / eat / us / with / ?", "Are you going to eat with us?"]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["I will to work tomorrow.", "will work"],
+      ["We are going to visiting museums.", "visit"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["By Friday, they will have finished.", "Future Perfect"],
+      ["We will be working tomorrow.", "Future Continuous"]
+    ]
+  },
+  {
+    serieFr: "Les petits mots",
+    serieEn: "Little words",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["There are ___ customers.", "a lot of*", "much", "a lot"],
+      ["He saw five of ___.", "them*", "they", "their"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["Instead of ___ TV, he read a book. (watch)", "watching"],
+      ["My new car is ___ than my old one. (fast)", "faster"],
+      ["My house is ___ than your apartment. (big)", "bigger"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Il y en a vingt.", "There are twenty of them."],
+      ["Quelqu'un m'a donné des courgettes.", "Someone gave me some courgettes."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["know / I / why / don't", "I don't know why."],
+      ["many / there / customers / aren't", "There aren't many customers."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["There is fifty people.", "There are"],
+      ["I don't want working.", "want to work"],
+      ["There aren't some clouds.", "any"]
+    ]
+  },
+  {
+    serieFr: "La journée de Sarah",
+    serieEn: "Sarah's day",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["She woke up early ___ she wanted to buy a present.", "because*", "so", "but"],
+      ["Tom was in a hurry, ___ they only talked for five minutes.", "so*", "because", "or"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["Instead of ___ her car, she walked. (take)", "taking"],
+      ["She found the book by ___ an assistant. (ask)", "asking"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Elle a aussi acheté du joli papier cadeau.", "She also bought some nice wrapping paper."],
+      ["Elle adore cuisiner pour sa famille.", "She loves cooking for her family."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["friend / she / her / saw / Tom", "She saw her friend Tom."],
+      ["a / made / she / cake / chocolate", "She made a chocolate cake."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["He work as a chef.", "works"],
+      ["She was tired but happily.", "happy"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["While she was walking, she saw her friend.", "was walking : Past Continuous ; saw : Past Simple"],
+      ["He works as a chef.", "Present Simple"]
     ]
   }
 ];
