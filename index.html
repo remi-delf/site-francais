@@ -46,7 +46,7 @@ small{display:block;font-size:14px;font-weight:normal;line-height:1.35;opacity:.
 .ex-regle .structure{display:inline-block;background:var(--soft);border-radius:8px;padding:3px 10px} .ex-trad{font-style:italic;opacity:.85}
 .choix{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0} .choix button{flex:1 1 auto;width:auto;margin:0;padding:7px 12px;font-size:16px}
 .choix button:disabled{cursor:default;border-color:var(--line);color:var(--ink)} .choix button.bon{border-color:var(--son2);color:var(--son2)} .choix button.faux{border-color:var(--faux);color:var(--faux)}
-button.voir-reponse,button.recommencer{min-height:44px;font-size:15px;border-width:1px} .reponse b{color:var(--son2)} .aussi{display:block} h2.serie{font-size:24px;line-height:1.25;margin:34px 0 18px;padding-top:22px;border-top:2px solid var(--line)}
+button.voir-reponse,button.recommencer,.confirmer button{min-height:44px;font-size:15px;border-width:1px} .reponse b{color:var(--son2)} .aussi{display:block} h2.serie{font-size:24px;line-height:1.25;margin:34px 0 18px;padding-top:22px;border-top:2px solid var(--line)}
 .carres[hidden],[hidden]{display:none}
 </style></head><body><main>
 <div id="accueil" class="carres"><a class="carte" href="#francais">J'apprends le français<small lang="en">I'm learning French</small></a><a class="carte" href="#anglais">J'apprends l'anglais<small lang="en">I'm learning English</small></a><a class="carte vers-cote" href="#cote-a-cote">Côte à côte<small lang="en">Side by side</small></a></div>
@@ -147,9 +147,12 @@ function exQuestion(n,q,l,choix,cle){var d=exEl("div","ex"),p=exEl("p"),t=exEl("
   return d}
 function exPage(h){var x=REGLES.filter(function(r){return r.id===h})[0],L=[];if(!x&&h!=="entrainement")return;
   function bloc(l){var s=exEl("section","carte");s.append.apply(s,l);L.push(s)}
-  // Bouton « Recommencer » à la fin d'une série : n'efface que ses réponses, puis remonte à son début
-  function fin(debut,cle){var b=exEl("button","recommencer"),n=L.indexOf(debut);b.type="button";deux(b,"Recommencer","Start again");L.push(b);
-    b.onclick=function(){exNoter(function(o){Object.keys(o).forEach(function(k){if(k.indexOf(cle+"/")===0)delete o[k]})});exPage(h);el(h).querySelector(".ex-corps").children[n].scrollIntoView()}}
+  // Bouton « Recommencer » à la fin d'une série : demande confirmation, n'efface que ses réponses, puis remonte à son début
+  function fin(debut,cle){var b=exEl("button","recommencer"),n=L.indexOf(debut),d=exEl("div","confirmer"),p=exEl("p"),g=exEl("div","trois"),oui=exEl("button","oui"),non=exEl("button","non");
+    b.type=oui.type=non.type="button";deux(b,"Recommencer","Start again");deux(p,"Effacer tes réponses de cette série\u00a0?","Clear your answers in this series?");deux(oui,"Oui, effacer","Yes, clear");deux(non,"Non","No");
+    d.setAttribute("role","group");d.setAttribute("aria-label","Effacer tes réponses de cette série\u00a0?");d.hidden=true;g.append(non,oui);d.append(p,g);L.push(b,d);
+    b.onclick=function(){b.hidden=true;d.hidden=false;non.focus({preventScroll:true});d.scrollIntoView({block:"nearest"})};non.onclick=function(){d.hidden=true;b.hidden=false;b.focus({preventScroll:true})};
+    oui.onclick=function(){exNoter(function(o){Object.keys(o).forEach(function(k){if(k.indexOf(cle+"/")===0)delete o[k]})});exPage(h);el(h).querySelector(".ex-corps").children[n].scrollIntoView()}}
   if(x){x.parties.forEach(function(p){if(p.titreFr)L.push(exTitre("h2",p));bloc(p.regles.map(exRegle))});
     var t=exTitre("h2",{titreFr:"Exercices : choisis la bonne réponse",titreEn:"Exercises: choose the right answer"});L.push(t);bloc(x.qcm.map(function(q,i){return exQuestion(i+1,q,"en",true,h+"/")}));fin(t,h+"/")}
   else{var debut,cle=h+"/";EXERCICES.forEach(function(e){if(e.serieFr){fin(debut,cle);cle=h+"/"+e.serieFr;var s=debut=exTitre("h2",{titreFr:e.serieFr,titreEn:e.serieEn});s.className="serie";L.push(s)}
