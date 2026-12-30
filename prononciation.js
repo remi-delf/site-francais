@@ -7,6 +7,52 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-eu",
+    titreFr: "eu et œu",
+    titreEn: "eu and œu",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : Son fermé", "Part 1: Closed sound"], 8: ["Partie 2 : Son ouvert", "Part 2: Open sound"] },
+    legende: [["eu / œu", 2, "son fermé", "closed sound"], ["eu / œu", 3, "son ouvert", "open sound"]],
+    pourquoi: [
+      { fr: "Le son est souvent fermé quand le mot se termine par ce son (bleu, deux, vœu), et aussi avant le son « z » (heureuse). Il est souvent ouvert quand on prononce une consonne après, dans le même mot (peur, sœur, meuble).",
+        en: "The sound is often closed when the word ends with it (bleu, deux, vœu), and also before a \"z\" sound (heureuse). It is often open when a consonant is pronounced after it in the same word (peur, sœur, meuble)." }
+    ],
+    phrases: [
+      { fr: [0, 2.22, "J'ai deux chats."], lettres: [["deux", "eu", 2]],
+        en: "I have two cats." },
+      { fr: [3.81, 6.3, "Le ciel est bleu."], lettres: [["bleu", "eu", 2]],
+        en: "The sky is blue." },
+      { fr: [7.55, 9.5, "C'est un jeu."], lettres: [["jeu", "eu", 2]],
+        en: "It's a game." },
+      { fr: [10.95, 13.02, "Il y a du feu."], lettres: [["feu", "eu", 2]],
+        en: "There is a fire." },
+      { fr: [14.49, 17.08, "Il coupe ses cheveux."], lettres: [["cheveux", "eu", 2]],
+        en: "He is cutting his hair." },
+      { fr: [18.47, 20.33, "Elle est heureuse."], lettres: [["heureuse", "eu", 2]],
+        en: "She is happy." },
+      { fr: [21.57, 23.27, "Fais un vœu."], lettres: [["vœu", "œu", 2]],
+        en: "Make a wish." },
+      { fr: [24.59, 26.84, "Il fait un nœud."], lettres: [["nœud", "œu", 2]],
+        en: "He is tying a knot." },
+      { fr: [27.64, 29.19, "Elle a peur."], lettres: [["peur", "eu", 3]],
+        en: "She is scared." },
+      { fr: [29.82, 32.11, "Voici une fleur."], lettres: [["fleur", "eu", 3]],
+        en: "Here is a flower." },
+      { fr: [32.83, 34.61, "Il est neuf heures."], lettres: [["neuf", "eu", 3], ["heures", "eu", 3]],
+        en: "It's nine o'clock." },
+      { fr: [35.43, 37.64, "Il est encore jeune."], lettres: [["jeune", "eu", 3]],
+        en: "He is still young." },
+      { fr: [38.32, 40.04, "Ma sœur est là."], lettres: [["sœur", "œu", 3]],
+        en: "My sister is here." },
+      { fr: [40.78, 42.67, "Il a bon cœur."], lettres: [["cœur", "œu", 3]],
+        en: "He has a kind heart." },
+      { fr: [43.31, 45.72, "J'aime cette couleur."], lettres: [["couleur", "eu", 3]],
+        en: "I like this colour." },
+      { fr: [46.2, 48.4, "C'est un beau meuble."], lettres: [["meuble", "eu", 3]],
+        en: "It's a nice piece of furniture." }
+    ]
+  },
+  {
     id: "prononciation-e-paires",
     titreFr: "é ou è : les paires",
     titreEn: "é or è: word pairs",
