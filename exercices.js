@@ -444,7 +444,7 @@ var EXERCICES = [
     titreEn: "Complete the sentence",
     langue: "en",
     questions: [
-      ["I'm going ___. (shop)", "shopping"],
+      ["I'm going ___. (shop)", "shopping", "to shop"],
       ["I'm ___ for it to cool down. (wait)", "waiting"]
     ]
   },
@@ -453,8 +453,8 @@ var EXERCICES = [
     titreEn: "Translate into English",
     langue: "fr",
     questions: [
-      ["Je vais le mettre au frigo.", "I'm going to put it in the fridge."],
-      ["Ce n'est pas cher.", "It's not expensive."]
+      ["Je vais le mettre au frigo.", "I'm going to put it in the fridge.", "I will put it in the fridge."],
+      ["Ce n'est pas cher.", "It's not expensive.", "It's cheap."]
     ]
   },
   {
@@ -472,7 +472,7 @@ var EXERCICES = [
     langue: "en",
     questions: [
       ["There are an Aldi near my house.", "There is"],
-      ["I don't drink many tea.", "much"]
+      ["I don't drink many tea.", "much", "any"]
     ]
   },
   {
@@ -480,7 +480,7 @@ var EXERCICES = [
     titreEn: "Which tense is it?",
     langue: "en",
     questions: [
-      ["I beat the eggs with a fork.", "Present Simple"],
+      ["She beats the eggs with a fork.", "Present Simple"],
       ["I haven't finished cooking yet.", "Present Perfect Simple"]
     ]
   }
