@@ -428,5 +428,60 @@ var EXERCICES = [
       ["While she was walking, she saw her friend.", "was walking : Past Continuous ; saw : Past Simple"],
       ["He works as a chef.", "Present Simple"]
     ]
+  },
+  {
+    serieFr: "Courses et cuisine",
+    serieEn: "Shopping and cooking",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["I bought ___ potatoes.", "some*", "a", "much"],
+      ["I rarely ___ icing sugar at home.", "use*", "using", "uses"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["I'm going ___. (shop)", "shopping"],
+      ["I'm ___ for it to cool down. (wait)", "waiting"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Je vais le mettre au frigo.", "I'm going to put it in the fridge."],
+      ["Ce n'est pas cher.", "It's not expensive."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["eggs / I / the / crack / a / into / bowl", "I crack the eggs into a bowl."],
+      ["do / want / what / you / to / drink / ?", "What do you want to drink?"]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["There are an Aldi near my house.", "There is"],
+      ["I don't drink many tea.", "much"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["I beat the eggs with a fork.", "Present Simple"],
+      ["I haven't finished cooking yet.", "Present Perfect Simple"]
+    ]
   }
 ];
