@@ -7,6 +7,44 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-liaisons",
+    titreFr: "Les liaisons et le H",
+    titreEn: "Liaisons and H",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : On fait la liaison", "Part 1: With liaison"], 6: ["Partie 2 : Pas de liaison : h aspiré", "Part 2: No liaison: aspirated h"] },
+    legende: [["s / x / t / n", 2, "liaison : on entend la lettre", "liaison: you hear the letter"], ["h", 3, "h aspiré : pas de liaison devant", "aspirated h: no liaison before it"]],
+    pourquoi: [
+      { fr: "On fait la liaison devant une voyelle ou un h muet : « les‿amis », « les‿hommes ». Le h aspiré ne se prononce pas non plus, mais il bloque la liaison : « les | héros ». Il faut apprendre ces mots : héros, haricot, hibou, honte.",
+        en: "You make the liaison before a vowel or a silent h: \"les‿amis\", \"les‿hommes\". The aspirated h is not pronounced either, but it blocks the liaison: \"les | héros\". You have to learn these words: héros, haricot, hibou, honte." }
+    ],
+    phrases: [
+      { fr: [0, 1.79, "Les amis arrivent à trois heures."], lettres: [["Les", "s", 2], ["trois", "s", 2]],
+        en: "The friends arrive at three o'clock." },
+      { fr: [2.45, 4.8, "Nous avons un petit appartement."], lettres: [["Nous", "s", 2], ["petit", "t", 2]],
+        en: "We have a small flat." },
+      { fr: [5.53, 6.79, "Ils ont deux enfants."], lettres: [["Ils", "s", 2], ["deux", "x", 2]],
+        en: "They have two children." },
+      { fr: [7.48, 9.29, "Les hommes sont à l'hôtel."], lettres: [["Les", "s", 2], ["sont", "t", 2]],
+        en: "The men are at the hotel." },
+      { fr: [10.97, 12.67, "Mes horaires changent en hiver."], lettres: [["Mes", "s", 2], ["en", "n", 2]],
+        en: "My schedule changes in winter." },
+      { fr: [14.19, 15.35, "Elle arrive dans une heure."], lettres: [["dans", "s", 2]],
+        en: "She is arriving in an hour." },
+      { fr: [16.47, 18.27, "Les héros sont en haut."], lettres: [["héros", "h", 3], ["sont", "t", 2], ["haut", "h", 3]],
+        en: "The heroes are upstairs." },
+      { fr: [19.06, 20.86, "Nous mangeons des haricots verts."], lettres: [["haricots", "h", 3]],
+        en: "We are eating green beans." },
+      { fr: [21.67, 23.63, "Les hiboux dorment dehors."], lettres: [["hiboux", "h", 3]],
+        en: "The owls sleep outside." },
+      { fr: [24.31, 27.27, "Les hérons marchent près des haies."], lettres: [["hérons", "h", 3], ["haies", "h", 3]],
+        en: "The herons walk near the hedges." },
+      { fr: [28.2, 31.01, "Les hamsters dorment dans les hamacs."], lettres: [["hamsters", "h", 3], ["hamacs", "h", 3]],
+        en: "The hamsters sleep in the hammocks." },
+      { fr: [31.92, 33.92, "Nous achetons des harengs."], lettres: [["Nous", "s", 2], ["harengs", "h", 3]],
+        en: "We are buying herrings." }
+    ]
+  },
+  {
     id: "prononciation-nasales",
     titreFr: "Les sons nasaux",
     titreEn: "Nasal sounds",
