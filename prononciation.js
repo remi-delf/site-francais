@@ -14,8 +14,8 @@ var PRONONCIATION = [
     parties: { 0: ["Partie 1 : an / en", "Part 1: an / en"], 3: ["Partie 2 : on", "Part 2: on"], 6: ["Partie 3 : in", "Part 3: in"], 9: ["Partie 4 : un", "Part 4: un"] },
     legende: [["an / on / in / un", 2, "le son nasal de la partie", "the nasal sound of this part"], ["an / en", 3, "un autre son nasal", "another nasal sound"]],
     pourquoi: [
-      { fr: "Pour un son nasal, l'air passe aussi par le nez. On n'entend pas le n ni le m. Ici, « in » et « un » ne sonnent pas pareil, mais en France beaucoup de gens les prononcent de la même façon.",
-        en: "For a nasal sound, air also passes through the nose. You don't hear the n or the m. Here, \"in\" and \"un\" don't sound the same, but in France many people pronounce them the same way." }
+      { fr: "Pour un son nasal, l'air passe aussi par le nez. On n'entend pas le n ni le m. Ici, « in » et « un » ne sonnent pas pareil, mais en France beaucoup de gens les prononcent de la même façon. Attention à la liaison : devant une voyelle, on peut entendre le n, comme dans « mon‿oncle » ou « il y en‿a ».",
+        en: "For a nasal sound, air also passes through the nose. You don't hear the n or the m. Here, \"in\" and \"un\" don't sound the same, but in France many people pronounce them the same way. Watch out for the liaison: before a vowel, you may hear the n, as in \"mon‿oncle\" or \"il y en‿a\"." }
     ],
     phrases: [
       { fr: [0, 1.93, "Ma tante chante dans le vent."], lettres: [["tante", "an", 2], ["chante", "an", 2], ["dans", "an", 2], ["vent", "en", 2]],
