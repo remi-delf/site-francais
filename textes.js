@@ -3,6 +3,27 @@
 // Chaque phrase : [début en secondes, fin en secondes, "texte"]
 var TEXTES = [
   {
+    id: "livre-prefere",
+    titreFr: "Mon livre préféré",
+    titreEn: "My favourite book",
+    phrases: [
+      { fr: [0, 3.7, "J'aime beaucoup un livre : Le Petit Prince."],
+        en: [0, 3.14, "I really like one book: The Little Prince."] },
+      { fr: [4.61, 6.06, "J'ai lu ce livre à dix ans."],
+        en: [3.83, 5.6, "I read this book when I was ten."] },
+      { fr: [6.82, 9.37, "Je l'ai lu encore une fois quand j'étais adulte."],
+        en: [6.43, 8.21, "I read it again when I was an adult."] },
+      { fr: [10.19, 13.84, "Quand j'étais enfant, c'était pour moi une jolie histoire."],
+        en: [8.95, 11.98, "When I was a child, it was a nice story to me."] },
+      { fr: [14.59, 19.04, "Maintenant, je comprends que ce livre parle d'amitié et des choses importantes."],
+        en: [12.48, 17.76, "Now I understand that this book is about friendship and important things."] },
+      { fr: [19.59, 23.56, "Ma phrase préférée est : « On ne voit bien qu'avec le cœur. »"],
+        en: [18.44, 23.09, "My favourite line is: \"One sees clearly only with the heart.\""] },
+      { fr: [24.13, 26.45, "Aujourd'hui, je donne ce livre à tous mes amis."],
+        en: [24.03, 26.58, "Today, I give this book to all my friends."] }
+    ]
+  },
+  {
     id: "journee",
     titreFr: "Une journée bien remplie",
     titreEn: "A busy day",
