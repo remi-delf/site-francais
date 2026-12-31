@@ -7,6 +7,44 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-nasales",
+    titreFr: "Les sons nasaux",
+    titreEn: "Nasal sounds",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : an / en", "Part 1: an / en"], 3: ["Partie 2 : on", "Part 2: on"], 6: ["Partie 3 : in", "Part 3: in"], 9: ["Partie 4 : un", "Part 4: un"] },
+    legende: [["an / on / in / un", 2, "le son nasal de la partie", "the nasal sound of this part"], ["an / en", 3, "un autre son nasal", "another nasal sound"]],
+    pourquoi: [
+      { fr: "Pour un son nasal, l'air passe aussi par le nez. On n'entend pas le n ni le m. Ici, « in » et « un » ne sonnent pas pareil, mais en France beaucoup de gens les prononcent de la même façon.",
+        en: "For a nasal sound, air also passes through the nose. You don't hear the n or the m. Here, \"in\" and \"un\" don't sound the same, but in France many people pronounce them the same way." }
+    ],
+    phrases: [
+      { fr: [0, 1.93, "Ma tante chante dans le vent."], lettres: [["tante", "an", 2], ["chante", "an", 2], ["dans", "an", 2], ["vent", "en", 2]],
+        en: "My aunt sings in the wind." },
+      { fr: [3.09, 5.21, "Les enfants mangent des amandes."], lettres: [["enfants", "en", 2, 0], ["enfants", "an", 2], ["mangent", "an", 2], ["amandes", "an", 2]],
+        en: "The children are eating almonds." },
+      { fr: [6.24, 8.45, "En septembre, le temps change."], lettres: [["En", "En", 2], ["septembre", "em", 2], ["temps", "em", 2], ["change", "an", 2]],
+        en: "In September, the weather changes." },
+      { fr: [9.51, 12.14, "Mon oncle monte sur le pont."], lettres: [["Mon", "on", 2], ["oncle", "on", 2], ["monte", "on", 2], ["pont", "on", 2]],
+        en: "My uncle goes up onto the bridge." },
+      { fr: [13.06, 14.76, "Nous allons à la maison."], lettres: [["allons", "on", 2], ["maison", "on", 2]],
+        en: "We're going home." },
+      { fr: [15.85, 18.19, "Ce ballon est gros et rond."], lettres: [["ballon", "on", 2], ["rond", "on", 2]],
+        en: "This ball is big and round." },
+      { fr: [19.21, 23.02, "Le matin, le lapin court dans le jardin."], lettres: [["matin", "in", 2], ["lapin", "in", 2], ["dans", "an", 3], ["jardin", "in", 2]],
+        en: "In the morning, the rabbit runs in the garden." },
+      { fr: [24.43, 26.82, "Le train est plein ce matin."], lettres: [["train", "ain", 2], ["plein", "ein", 2], ["matin", "in", 2]],
+        en: "The train is full this morning." },
+      { fr: [27.98, 30.81, "Cinq sapins poussent près du chemin."], lettres: [["Cinq", "in", 2], ["sapins", "in", 2], ["chemin", "in", 2]],
+        en: "Five fir trees grow near the path." },
+      { fr: [31.83, 34.54, "Lundi, chacun apporte un parfum."], lettres: [["Lundi", "un", 2], ["chacun", "un", 2], ["un", "un", 2], ["parfum", "um", 2]],
+        en: "On Monday, everyone brings a perfume." },
+      { fr: [35.46, 37.17, "Le sac brun est à quelqu'un."], lettres: [["brun", "un", 2], ["quelqu'un", "un", 2]],
+        en: "The brown bag belongs to someone." },
+      { fr: [38.06, 39.33, "Il y en a un pour chacun."], lettres: [["en", "en", 3], ["un", "un", 2], ["chacun", "un", 2]],
+        en: "There is one for everyone." }
+    ]
+  },
+  {
     id: "prononciation-chiffres",
     titreFr: "Les chiffres de 1 à 20",
     titreEn: "Numbers from 1 to 20",
