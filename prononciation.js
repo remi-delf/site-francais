@@ -14,8 +14,8 @@ var PRONONCIATION = [
     parties: { 0: ["Partie 1 : C dur, « k »", "Part 1: Hard C, \"k\""], 3: ["Partie 2 : C doux, « s »", "Part 2: Soft C, \"s\""], 6: ["Partie 3 : G dur, « gue »", "Part 3: Hard G, \"g\" as in \"go\""], 9: ["Partie 4 : G doux, « je »", "Part 4: Soft G, like the \"s\" in \"pleasure\""] },
     legende: [["ca / ga", 2, "son dur : « k » ou « gue »", "hard sound"], ["ce / ge", 3, "son doux : « s » ou « je »", "soft sound"]],
     pourquoi: [
-      { fr: "Devant a, o, u ou une consonne, le c se prononce « k » et le g se prononce « gue ». Devant e, i ou y, le c se prononce « s » et le g se prononce « je ». La cédille (ç) donne le son « s » devant a, o, u. Dans « gu » devant e ou i (guitare), le u ne s'entend pas : le g reste dur.",
-        en: "Before a, o, u or a consonant, c sounds like \"k\" and g sounds like the \"g\" in \"go\". Before e, i or y, c sounds like \"s\" and g sounds like the \"s\" in \"pleasure\". The cedilla (ç) gives the \"s\" sound before a, o, u. In \"gu\" before e or i (guitare), you don't hear the u: the g stays hard." }
+      { fr: "Devant a, o, u ou une consonne, le c se prononce « k » et le g se prononce « gue ». Devant e, i ou y, le c se prononce « s » et le g se prononce « je ». La cédille (ç) donne le son « s » devant a, o, u. Dans « gu » devant e ou i (guitare), le u ne s'entend pas : le g reste dur. Exception : « ch » (chat) et « gn » (montagne) ont leur propre son.",
+        en: "Before a, o, u or a consonant, c sounds like \"k\" and g sounds like the \"g\" in \"go\". Before e, i or y, c sounds like \"s\" and g sounds like the \"s\" in \"pleasure\". The cedilla (ç) gives the \"s\" sound before a, o, u. In \"gu\" before e or i (guitare), you don't hear the u: the g stays hard. Exception: \"ch\" (chat) and \"gn\" (montagne) have their own sound." }
     ],
     phrases: [
       { fr: [0, 2.19, "Le canard est dans la cour."], lettres: [["canard", "ca", 2], ["cour", "co", 2]],
