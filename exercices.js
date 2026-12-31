@@ -703,5 +703,60 @@ var EXERCICES = [
       ["We won't study together tomorrow.", "Future Simple"],
       ["We're not practising tomorrow.", "Present Continuous"]
     ]
+  },
+  {
+    serieFr: "La vie quotidienne",
+    serieEn: "Daily life",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["He is eighty-eight years ___.", "old*", "age", "olds"],
+      ["I get up ___ half past five.", "at*", "on", "in"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    langue: "en",
+    questions: [
+      ["I stay in bed ___ thirty minutes. (pendant)", "for"],
+      ["My neighbour wants ___ on holiday. (go)", "to go"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Je me réveille à cinq heures.", "I wake up at five.", "I wake up at five o'clock."],
+      ["Elle est très timide.", "She is very shy."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["very / she / run / must / fast", "She must run very fast."],
+      ["has / she / here / before / been", "She has been here before."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["He are retired.", "is", "was"],
+      ["She is going back to home.", "going back home"]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    langue: "en",
+    questions: [
+      ["She is staying for just one night.", "Present Continuous"],
+      ["My neighbour is retired.", "Present Simple"]
+    ]
   }
 ];
