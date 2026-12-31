@@ -7,6 +7,44 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-c-g",
+    titreFr: "Le C et le G",
+    titreEn: "C and G",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : C dur, « k »", "Part 1: Hard C, \"k\""], 3: ["Partie 2 : C doux, « s »", "Part 2: Soft C, \"s\""], 6: ["Partie 3 : G dur, « gue »", "Part 3: Hard G, \"g\" as in \"go\""], 9: ["Partie 4 : G doux, « je »", "Part 4: Soft G, like the \"s\" in \"pleasure\""] },
+    legende: [["ca / ga", 2, "son dur : « k » ou « gue »", "hard sound"], ["ce / ge", 3, "son doux : « s » ou « je »", "soft sound"]],
+    pourquoi: [
+      { fr: "Devant a, o, u ou une consonne, le c se prononce « k » et le g se prononce « gue ». Devant e, i ou y, le c se prononce « s » et le g se prononce « je ». La cédille (ç) donne le son « s » devant a, o, u. Dans « gu » devant e ou i (guitare), le u ne s'entend pas : le g reste dur.",
+        en: "Before a, o, u or a consonant, c sounds like \"k\" and g sounds like the \"g\" in \"go\". Before e, i or y, c sounds like \"s\" and g sounds like the \"s\" in \"pleasure\". The cedilla (ç) gives the \"s\" sound before a, o, u. In \"gu\" before e or i (guitare), you don't hear the u: the g stays hard." }
+    ],
+    phrases: [
+      { fr: [0, 2.19, "Le canard est dans la cour."], lettres: [["canard", "ca", 2], ["cour", "co", 2]],
+        en: "The duck is in the yard." },
+      { fr: [3.45, 5.76, "Ma cousine boit un café."], lettres: [["cousine", "co", 2], ["café", "ca", 2]],
+        en: "My cousin is drinking a coffee." },
+      { fr: [7.11, 8.79, "Il coupe des carottes."], lettres: [["coupe", "co", 2], ["carottes", "ca", 2]],
+        en: "He is cutting carrots." },
+      { fr: [9.87, 11.95, "Voici cinq cerises."], lettres: [["Voici", "ci", 3], ["cinq", "ci", 3], ["cerises", "ce", 3]],
+        en: "Here are five cherries." },
+      { fr: [13.82, 15.77, "Cette leçon est facile."], lettres: [["Cette", "Ce", 3], ["leçon", "ço", 3], ["facile", "ci", 3]],
+        en: "This lesson is easy." },
+      { fr: [17.29, 18.84, "Le citron est ici."], lettres: [["citron", "ci", 3], ["ici", "ci", 3]],
+        en: "The lemon is here." },
+      { fr: [19.84, 21.71, "Le gâteau est très bon."], lettres: [["gâteau", "gâ", 2]],
+        en: "The cake is very good." },
+      { fr: [23.29, 25.54, "Ma guitare est à gauche."], lettres: [["guitare", "gui", 2], ["gauche", "ga", 2]],
+        en: "My guitar is on the left." },
+      { fr: [26.94, 28.85, "La gomme est dans la gare."], lettres: [["gomme", "go", 2], ["gare", "ga", 2]],
+        en: "The eraser is in the train station." },
+      { fr: [30.05, 32.21, "La girafe est géante."], lettres: [["girafe", "gi", 3], ["géante", "gé", 3]],
+        en: "The giraffe is gigantic." },
+      { fr: [33.68, 35.69, "Les gens sont gentils."], lettres: [["gens", "ge", 3], ["gentils", "ge", 3]],
+        en: "The people are kind." },
+      { fr: [37.27, 39.07, "Nous mangeons des oranges."], lettres: [["mangeons", "ge", 3], ["oranges", "ge", 3]],
+        en: "We are eating oranges." }
+    ]
+  },
+  {
     id: "prononciation-liaisons",
     titreFr: "Les liaisons et le H",
     titreEn: "Liaisons and H",
