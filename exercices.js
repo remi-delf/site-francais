@@ -758,5 +758,58 @@ var EXERCICES = [
       ["She is staying for just one night.", "Present Continuous"],
       ["My neighbour is retired.", "Present Simple"]
     ]
+  },
+  {
+    serieFr: "Au restaurant",
+    serieEn: "At the restaurant",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["___ I have a glass of water, please?", "Could*", "Am", "Does"],
+      ["There isn't ___ salt in the soup.", "much*", "many", "a"],
+      ["We look forward to ___ you again.", "seeing*", "see", "saw"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    qcm: [
+      ["We ___ a table for two.", "would like*", "would likes", "are like"],
+      ["I have never ___ this dessert.", "eaten*", "ate", "eating"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["L'addition, s'il vous plaît.", "The bill, please.", "The check, please."],
+      ["Je voudrais réserver une table.", "I would like to book a table.", "I'd like to reserve a table."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["like / would / what / you / to drink / ?", "What would you like to drink?"],
+      ["meal / was / the / delicious / .", "The meal was delicious."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["I drink my coffee without to add sugar.", "I drink my coffee without adding sugar."],
+      ["She don't like fish.", "She doesn't like fish."]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    qcm: [
+      ["The waiter is bringing our dishes.", "Present Continuous*", "Present Simple", "Past Simple"]
+    ]
   }
 ];

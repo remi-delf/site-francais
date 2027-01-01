@@ -136,7 +136,7 @@ function exQuestion(n,q,l,choix,cle){var d=exEl("div","ex"),p=exEl("p"),t=exEl("
   t.lang=l;p.append(n+". ",t);rep.setAttribute("aria-live","polite");v.type="button";deux(v,"Voir la réponse","Show the answer");
   var bonne=choix?q.slice(1).filter(function(x){return x.slice(-1)==="*"})[0].slice(0,-1):q[1];
   function montrer(b){v.hidden=true;var r=exAnglais("span"),g=exEl("b","",bonne);
-    if(choix){var m=q[0].split("___");r.append(m[0],g,m[1]);
+    if(choix){var m=q[0].split("___");if(m.length>1)r.append(m[0],g,m[1]);else r.append(g);
       c.querySelectorAll("button").forEach(function(x){x.disabled=true;if(x.textContent===bonne){x.className="bon";x.prepend("✓ ")}else if(x===b){x.className="faux";x.prepend("✗ ")}})}
     else r.append(g);
     if(!choix&&q[2]){var a=exEl("span","aussi","Aussi correct : ");a.appendChild(exAnglais("b","",q[2]));r.append(a);a.lang="fr"}
