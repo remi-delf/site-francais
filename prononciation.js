@@ -7,6 +7,38 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-o-au-eau",
+    titreFr: "Un son, plusieurs écritures : o, au, eau",
+    titreEn: "One sound, several spellings: o, au, eau",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : o", "Part 1: o"], 3: ["Partie 2 : au", "Part 2: au"], 6: ["Partie 3 : eau", "Part 3: eau"] },
+    legende: [["o / au / eau", 2, "on entend « o »", "you hear \"o\""]],
+    pourquoi: [
+      { fr: "« o », « au » et « eau » peuvent faire le même son : « vélo », « jaune », « bateau ». Dans « au » et « eau », on n'entend pas les lettres une par une. Attention : le « o » est parfois plus ouvert, comme dans « porte » ou « pomme ».",
+        en: "\"o\", \"au\" and \"eau\" can make the same sound: \"vélo\", \"jaune\", \"bateau\". In \"au\" and \"eau\", you don't hear the letters one by one. Be careful: the \"o\" is sometimes more open, as in \"porte\" or \"pomme\"." }
+    ],
+    phrases: [
+      { fr: [0, 1.34, "Je prends le métro."], lettres: [["métro", "o", 2]],
+        en: "I'm taking the metro." },
+      { fr: [3.15, 4.35, "Il joue du piano."], lettres: [["piano", "o", 2]],
+        en: "He plays the piano." },
+      { fr: [5.89, 7.37, "Mon vélo est rose."], lettres: [["vélo", "o", 2], ["rose", "o", 2]],
+        en: "My bike is pink." },
+      { fr: [8.4, 9.9, "Le mur est jaune."], lettres: [["jaune", "au", 2]],
+        en: "The wall is yellow." },
+      { fr: [11.1, 12.66, "Il saute très haut."], lettres: [["saute", "au", 2], ["haut", "au", 2]],
+        en: "He jumps very high." },
+      { fr: [13.69, 15.31, "Je prends un café au lait."], lettres: [["au", "au", 2]],
+        en: "I'm having a coffee with milk." },
+      { fr: [16.39, 18.28, "Le bateau est sur l'eau."], lettres: [["bateau", "eau", 2], ["eau", "eau", 2]],
+        en: "The boat is on the water." },
+      { fr: [19.07, 20.94, "J'ai un beau chapeau."], lettres: [["beau", "eau", 2], ["chapeau", "eau", 2]],
+        en: "I have a beautiful hat." },
+      { fr: [21.64, 23.26, "Ce gâteau est nouveau."], lettres: [["gâteau", "eau", 2], ["nouveau", "eau", 2]],
+        en: "This cake is new." }
+    ]
+  },
+  {
     id: "prononciation-ch-j-gn",
     titreFr: "ch, j et gn",
     titreEn: "ch, j and gn",
