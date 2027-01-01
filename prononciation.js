@@ -7,6 +7,38 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-ch-j-gn",
+    titreFr: "ch, j et gn",
+    titreEn: "ch, j and gn",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : ch", "Part 1: ch"], 3: ["Partie 2 : j", "Part 2: j"], 6: ["Partie 3 : gn", "Part 3: gn"] },
+    legende: [["ch", 2, "comme dans « chat »", "like \"sh\" in \"shoe\""], ["j", 3, "comme dans « jardin »", "like the \"s\" in \"pleasure\""], ["gn", 2, "comme dans « montagne »", "a bit like \"ny\" in \"canyon\""]],
+    pourquoi: [
+      { fr: "« ch » se prononce comme dans « chat ». Dans quelques mots, il se prononce « k » : orchestre, chorale. « j » se prononce comme dans « jardin » ; c'est le même son que le g devant e ou i. « gn » fait un seul son, comme dans « montagne ».",
+        en: "\"ch\" is pronounced as in \"chat\". In a few words, it sounds like \"k\": orchestre, chorale. \"j\" is pronounced as in \"jardin\"; it is the same sound as g before e or i. \"gn\" makes a single sound, as in \"montagne\"." }
+    ],
+    phrases: [
+      { fr: [0, 2.27, "Le chat dort sur la chaise."], lettres: [["chat", "ch", 2], ["chaise", "ch", 2]],
+        en: "The cat is sleeping on the chair." },
+      { fr: [2.99, 4.7, "Je cherche mes chaussures."], lettres: [["Je", "J", 3], ["cherche", "ch", 2, 0], ["cherche", "ch", 2], ["chaussures", "ch", 2]],
+        en: "I'm looking for my shoes." },
+      { fr: [5.75, 7.42, "Le chocolat est chaud."], lettres: [["chocolat", "ch", 2], ["chaud", "ch", 2]],
+        en: "The chocolate is hot." },
+      { fr: [8.43, 10.62, "Julie joue dans le jardin."], lettres: [["Julie", "J", 3], ["joue", "j", 3], ["jardin", "j", 3]],
+        en: "Julie is playing in the garden." },
+      { fr: [12.3, 14.24, "Aujourd'hui, c'est jeudi."], lettres: [["Aujourd'hui", "j", 3], ["jeudi", "j", 3]],
+        en: "Today is Thursday." },
+      { fr: [15.26, 17.04, "Je bois un jus de pomme."], lettres: [["Je", "J", 3], ["jus", "j", 3]],
+        en: "I'm drinking an apple juice." },
+      { fr: [18.12, 20.52, "La montagne est magnifique."], lettres: [["montagne", "gn", 2], ["magnifique", "gn", 2]],
+        en: "The mountain is magnificent." },
+      { fr: [21.81, 24.08, "L'agneau est près de la vigne."], lettres: [["agneau", "gn", 2], ["vigne", "gn", 2]],
+        en: "The lamb is near the vineyard." },
+      { fr: [25.28, 26.67, "Il a gagné un peigne."], lettres: [["gagné", "gn", 2], ["peigne", "gn", 2]],
+        en: "He won a comb." }
+    ]
+  },
+  {
     id: "prononciation-c-g",
     titreFr: "Le C et le G",
     titreEn: "C and G",
