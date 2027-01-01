@@ -7,6 +7,38 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-ill",
+    titreFr: "« ill » : fille, ville",
+    titreEn: "“ill”: fille, ville",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : « iy »", "Part 1: \"ee\" + \"y\" sound"], 3: ["Partie 2 : « il »", "Part 2: \"eel\" sound"], 6: ["Partie 3 : ail, eil, ouille", "Part 3: ail, eil, ouille"] },
+    legende: [["ill", 2, "on entend « iy »", "you hear \"ee\" + \"y\""], ["ill", 3, "on entend « il »", "you hear \"eel\""], ["ail / eil / ouille", 2, "on entend « y » à la fin", "you hear \"y\" at the end"]],
+    pourquoi: [
+      { fr: "« ill » se prononce souvent « iy », comme dans « fille » ou « famille ». Dans quelques mots, on entend « il » : ville, village, mille, tranquille. Avec une voyelle avant (ail, eil, ouille), on entend aussi le son « y » : travail, soleil, grenouille.",
+        en: "\"ill\" is often pronounced \"iy\" (\"ee\" + \"y\"), as in \"fille\" or \"famille\". In a few words, you hear \"il\" (like \"eel\"): ville, village, mille, tranquille. With a vowel before it (ail, eil, ouille), you also hear the \"y\" sound: travail, soleil, grenouille." }
+    ],
+    phrases: [
+      { fr: [0, 1.98, "La fille joue aux billes."], lettres: [["fille", "ill", 2], ["billes", "ill", 2]],
+        en: "The girl is playing marbles." },
+      { fr: [3.29, 5.46, "Ma famille aime les papillons."], lettres: [["famille", "ill", 2], ["papillons", "ill", 2]],
+        en: "My family likes butterflies." },
+      { fr: [6.81, 8.4, "La bille est jaune."], lettres: [["bille", "ill", 2]],
+        en: "The marble is yellow." },
+      { fr: [9.45, 11.34, "J'habite dans un village."], lettres: [["village", "ill", 3]],
+        en: "I live in a village." },
+      { fr: [12.06, 14.84, "Il y a mille maisons dans la ville."], lettres: [["mille", "ill", 3], ["ville", "ill", 3]],
+        en: "There are a thousand houses in the town." },
+      { fr: [15.54, 17.24, "Ma rue est tranquille."], lettres: [["tranquille", "ill", 3]],
+        en: "My street is quiet." },
+      { fr: [18.31, 20.03, "Je vais au travail."], lettres: [["travail", "ail", 2]],
+        en: "I'm going to work." },
+      { fr: [21.78, 23.49, "Le soleil est chaud."], lettres: [["soleil", "eil", 2]],
+        en: "The sun is hot." },
+      { fr: [25.13, 27.12, "La grenouille saute dans l'eau."], lettres: [["grenouille", "ouille", 2]],
+        en: "The frog jumps into the water." }
+    ]
+  },
+  {
     id: "prononciation-o-au-eau",
     titreFr: "Un son, plusieurs écritures : o, au, eau",
     titreEn: "One sound, several spellings: o, au, eau",
