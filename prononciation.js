@@ -7,6 +7,38 @@
 // Même format que phrases.js, avec en plus l'explication « Pourquoi ? ». Audios : audio/<id>-fr.mp3 et audio/<id>-en.mp3
 var PRONONCIATION = [
   {
+    id: "prononciation-exceptions",
+    titreFr: "Les exceptions",
+    titreEn: "Exceptions",
+    parcours: "francais",
+    parties: { 0: ["Partie 1 : œuf, bœuf", "Part 1: œuf, bœuf"], 3: ["Partie 2 : Des mots surprenants", "Part 2: Surprising words"], 6: ["Partie 3 : Des lettres surprenantes", "Part 3: Surprising letters"] },
+    legende: [["fs / r / a / p / i", 1, "muet", "silent"], ["f / t / s", 2, "on entend la lettre", "you hear the letter"], ["e / on", 3, "un autre son : « fam », « meussieu »", "another sound: \"fam\", \"meussieu\""]],
+    pourquoi: [
+      { fr: "Ces mots ne suivent pas les règles : il faut les apprendre. « Un œuf » : on entend le f ; « des œufs », « des bœufs » : on ne l'entend pas. « Femme » se prononce « fam ». « Monsieur » se prononce « meussieu ». Dans « os » (un seul), on entend le s. Dans « sept », le p est muet. « Oignon » se prononce « ognon ».",
+        en: "These words don't follow the rules: you have to learn them. \"Un œuf\": you hear the f; \"des œufs\", \"des bœufs\": you don't hear it. \"Femme\" is pronounced \"fam\". \"Monsieur\" is pronounced \"meussieu\". In \"os\" (just one), you hear the s. In \"sept\", the p is silent. \"Oignon\" is pronounced \"ognon\"." }
+    ],
+    phrases: [
+      { fr: [0, 1.65, "Je mange un œuf."], lettres: [["œuf", "f", 2]],
+        en: "I'm eating an egg." },
+      { fr: [2.23, 3.2, "J'achète des œufs."], lettres: [["œufs", "fs", 1]],
+        en: "I'm buying eggs." },
+      { fr: [4.05, 5.44, "Les bœufs sont dans le pré."], lettres: [["bœufs", "fs", 1]],
+        en: "The oxen are in the meadow." },
+      { fr: [6.44, 7.78, "Bonjour, monsieur."], lettres: [["monsieur", "on", 3], ["monsieur", "r", 1]],
+        en: "Hello, sir." },
+      { fr: [9.6, 11.54, "Cette femme est gentille."], lettres: [["femme", "e", 3, 1]],
+        en: "This woman is kind." },
+      { fr: [13.06, 14.73, "Nous partons en août."], lettres: [["août", "a", 1], ["août", "t", 2]],
+        en: "We're leaving in August." },
+      { fr: [15.78, 17.91, "Le chien cherche un os."], lettres: [["os", "s", 2]],
+        en: "The dog is looking for a bone." },
+      { fr: [18.84, 20.41, "Le chat a sept ans."], lettres: [["sept", "p", 1]],
+        en: "The cat is seven years old." },
+      { fr: [21.25, 23.52, "Il y a un oignon dans la soupe."], lettres: [["oignon", "i", 1]],
+        en: "There is an onion in the soup." }
+    ]
+  },
+  {
     id: "prononciation-ill",
     titreFr: "« ill » : fille, ville",
     titreEn: "“ill”: fille, ville",
