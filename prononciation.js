@@ -14,8 +14,8 @@ var PRONONCIATION = [
     parties: { 0: ["Partie 1 : œuf, bœuf", "Part 1: œuf, bœuf"], 3: ["Partie 2 : Des mots surprenants", "Part 2: Surprising words"], 6: ["Partie 3 : Des lettres surprenantes", "Part 3: Surprising letters"] },
     legende: [["fs / r / a / p / i", 1, "muet", "silent"], ["f / t / s", 2, "on entend la lettre", "you hear the letter"], ["e / on", 3, "un autre son : « fam », « meussieu »", "another sound: \"fam\", \"meussieu\""]],
     pourquoi: [
-      { fr: "Ces mots ne suivent pas les règles : il faut les apprendre. « Un œuf » : on entend le f ; « des œufs », « des bœufs » : on ne l'entend pas. « Femme » se prononce « fam ». « Monsieur » se prononce « meussieu ». Dans « os » (un seul), on entend le s. Dans « sept », le p est muet. « Oignon » se prononce « ognon ».",
-        en: "These words don't follow the rules: you have to learn them. \"Un œuf\": you hear the f; \"des œufs\", \"des bœufs\": you don't hear it. \"Femme\" is pronounced \"fam\". \"Monsieur\" is pronounced \"meussieu\". In \"os\" (just one), you hear the s. In \"sept\", the p is silent. \"Oignon\" is pronounced \"ognon\"." }
+      { fr: "Ces mots ne suivent pas les règles : il faut les apprendre. « Un œuf » : on entend le f ; « des œufs », « des bœufs » : on ne l'entend pas. « Femme » se prononce « fam ». « Monsieur » se prononce « meussieu ». Dans « os » (un seul), on entend le s. Dans « sept », le p est muet. « Oignon » se prononce « ognon ». « Août » se prononce « ou » ou « oute » : les deux sont corrects.",
+        en: "These words don't follow the rules: you have to learn them. \"Un œuf\": you hear the f; \"des œufs\", \"des bœufs\": you don't hear it. \"Femme\" is pronounced \"fam\". \"Monsieur\" is pronounced \"meussieu\". In \"os\" (just one), you hear the s. In \"sept\", the p is silent. \"Oignon\" is pronounced \"ognon\". \"Août\" is pronounced \"ou\" or \"oute\": both are correct." }
     ],
     phrases: [
       { fr: [0, 1.65, "Je mange un œuf."], lettres: [["œuf", "f", 2]],
