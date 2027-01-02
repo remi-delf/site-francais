@@ -961,7 +961,7 @@ var EXERCICES = [
     langue: "en",
     questions: [
       ["He didn't had time to have breakfast.", "He didn't have time to have breakfast.", "He had no time to have breakfast."],
-      ["He realised that he has forgotten his keys.", "He realised that he had forgotten his keys."]
+      ["He realised that he has forgotten his keys.", "He realised that he had forgotten his keys.", "He realises that he has forgotten his keys."]
     ]
   },
   {
