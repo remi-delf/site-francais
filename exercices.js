@@ -811,5 +811,58 @@ var EXERCICES = [
     qcm: [
       ["The waiter is bringing our dishes.", "Present Continuous*", "Present Simple", "Past Simple"]
     ]
+  },
+  {
+    serieFr: "La santé",
+    serieEn: "Health",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["You look tired. You ___ rest.", "should*", "should to", "ought"],
+      ["How ___ water do you drink a day?", "much*", "many", "long"],
+      ["Don't forget ___ your medicine.", "to take*", "taking", "take"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    qcm: [
+      ["I have ___ a headache since this morning.", "had*", "have", "having"],
+      ["If I ___ sick tomorrow, I will stay at home.", "am*", "will be", "would be"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["J'ai mal à la gorge.", "I have a sore throat.", "My throat hurts."],
+      ["Je dois prendre rendez-vous chez le médecin.", "I have to make an appointment with the doctor.", "I must make a doctor's appointment."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["how / you / feel / do / today / ?", "How do you feel today?"],
+      ["sleep / should / more / you / .", "You should sleep more."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["You can stay healthy by to walk every day.", "You can stay healthy by walking every day."],
+      ["I feel more better today.", "I feel better today."]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    qcm: [
+      ["She went to the doctor yesterday.", "Past Simple*", "Present Perfect", "Past Continuous"]
+    ]
   }
 ];
