@@ -3,6 +3,39 @@
 // Chaque phrase : [début en secondes, fin en secondes, "texte"]
 var TEXTES = [
   {
+    id: "journee-jacques",
+    titreFr: "La mauvaise journée de Jacques",
+    titreEn: "Jacques's bad day",
+    phrases: [
+      { fr: [0, 2.38, "Jacques a passé une très mauvaise journée."],
+        en: [0, 2.1, "Jacques had a very bad day."] },
+      { fr: [3.14, 7.69, "Quand son réveil a sonné, il ne l'a pas entendu parce qu'il dormait profondément."],
+        en: [2.64, 7.39, "When his alarm clock rang, he didn't hear it because he was sleeping deeply."] },
+      { fr: [8.45, 13.22, "Quand il s'est réveillé, il était déjà 8 heures et donc, il était très en retard."],
+        en: [8.06, 12.09, "When he woke up, it was already 8 o'clock, so he was very late."] },
+      { fr: [13.95, 16.77, "Il s'est levé très rapidement et il a pris une douche."],
+        en: [12.92, 15.42, "He got up very quickly and took a shower."] },
+      { fr: [17.13, 22.15, "Il s'est habillé, il s'est rasé mais il n'a pas eu le temps de prendre son petit déjeuner."],
+        en: [15.98, 20.24, "He got dressed and he shaved, but he didn't have time to have breakfast."] },
+      { fr: [22.85, 25.18, "Quand il est sorti de chez lui, il faisait beau."],
+        en: [21.07, 23.34, "When he left home, the weather was nice."] },
+      { fr: [25.76, 34.1, "Normalement, il met dix minutes à pied pour aller jusqu'à la gare mais ce jour-là, comme il s'est dépêché, il est arrivé en moins de 5 minutes."],
+        en: [23.82, 31.24, "It normally takes him ten minutes to walk to the station, but that day, because he hurried, he got there in less than 5 minutes."] },
+      { fr: [34.73, 37.61, "Manque de chance, il y avait une grève des transports."],
+        en: [31.92, 35.17, "As bad luck would have it, there was a transport strike."] },
+      { fr: [38.23, 40.94, "Il a téléphoné à son bureau pour expliquer la situation."],
+        en: [35.73, 37.97, "He phoned his office to explain the situation."] },
+      { fr: [41.44, 45.82, "Finalement, il est arrivé avec une heure de retard, et son chef était furieux."],
+        en: [38.5, 42.57, "In the end, he arrived an hour late, and his boss was furious."] },
+      { fr: [46.37, 50.92, "Le soir, en arrivant chez lui, il s'est aperçu qu'il avait oublié ses clés."],
+        en: [43.19, 47.28, "In the evening, when he got home, he realised that he had forgotten his keys."] },
+      { fr: [51.5, 54, "Il a donc attendu sa femme pendant deux heures."],
+        en: [47.59, 50.06, "So he waited for his wife for two hours."] },
+      { fr: [54.6, 57.57, "Non, vraiment ce jour-là, Jacques aurait mieux fait de rester couché."],
+        en: [50.64, 54.21, "No, really, that day Jacques would have been better off staying in bed."] }
+    ]
+  },
+  {
     id: "livre-prefere",
     titreFr: "Mon livre préféré",
     titreEn: "My favourite book",
