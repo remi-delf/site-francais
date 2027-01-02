@@ -864,5 +864,58 @@ var EXERCICES = [
     qcm: [
       ["She went to the doctor yesterday.", "Past Simple*", "Present Perfect", "Past Continuous"]
     ]
+  },
+  {
+    serieFr: "Expressions courantes",
+    serieEn: "Common expressions",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["It's not ___ it.", "worth*", "value", "cost"],
+      ["Sorry, it slipped my ___.", "mind*", "spirit", "idea"],
+      ["I wouldn't mind ___ for a few minutes.", "waiting*", "to wait", "wait"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    qcm: [
+      ["I'm running ___ of time.", "out*", "off", "away"],
+      ["It's easier said than ___.", "done*", "do", "doing"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["J'en ai marre.", "I'm fed up.", "I've had enough."],
+      ["Ne t'en fais pas.", "Don't worry.", "Don't worry about it."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["a / rings / that / bell / .", "That rings a bell."],
+      ["call / day / let's / it / a / .", "Let's call it a day."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["I'm fed off.", "I'm fed up."],
+      ["I didn't saw that coming.", "I didn't see that coming."]
+    ]
+  },
+  {
+    titreFr: "6. Choisis le sens",
+    titreEn: "Choose the right meaning",
+    qcm: [
+      ["I couldn't care less.", "Je m'en moque complètement.*", "Je fais très attention.", "Je suis très inquiet."]
+    ]
   }
 ];
