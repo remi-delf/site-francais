@@ -855,7 +855,7 @@ var EXERCICES = [
     langue: "en",
     questions: [
       ["You can stay healthy by to walk every day.", "You can stay healthy by walking every day."],
-      ["I feel more better today.", "I feel better today."]
+      ["I feel more better today.", "I feel better today.", "I feel much better today."]
     ]
   },
   {
