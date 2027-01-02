@@ -917,5 +917,58 @@ var EXERCICES = [
     qcm: [
       ["I couldn't care less.", "Je m'en moque complètement.*", "Je fais très attention.", "Je suis très inquiet."]
     ]
+  },
+  {
+    serieFr: "La journée de Jacques",
+    serieEn: "Jacques's day",
+    titreFr: "1. Choisis la bonne réponse",
+    titreEn: "Choose the right answer",
+    qcm: [
+      ["When his alarm clock ___, he didn't hear it.", "rang*", "ring", "has rung"],
+      ["It takes him ten minutes ___ to the station.", "to walk*", "walk", "for walk"],
+      ["He waited ___ his wife for two hours.", "for*", "to", "at"]
+    ]
+  },
+  {
+    titreFr: "2. Complète la phrase",
+    titreEn: "Complete the sentence",
+    qcm: [
+      ["He didn't hear it because he ___ deeply.", "was sleeping*", "is sleeping", "has slept"],
+      ["He phoned his office ___ the situation.", "to explain*", "for explain", "for to explain"]
+    ]
+  },
+  {
+    titreFr: "3. Traduis en anglais",
+    titreEn: "Translate into English",
+    langue: "fr",
+    questions: [
+      ["Il était très en retard.", "He was very late."],
+      ["Il y avait une grève des transports.", "There was a transport strike.", "There was a transportation strike."]
+    ]
+  },
+  {
+    titreFr: "4. Remets les mots dans l'ordre",
+    titreEn: "Put the words in the right order",
+    langue: "en",
+    questions: [
+      ["a / took / he / shower / .", "He took a shower."],
+      ["was / boss / his / furious / .", "His boss was furious."]
+    ]
+  },
+  {
+    titreFr: "5. Trouve l'erreur",
+    titreEn: "Find the mistake",
+    langue: "en",
+    questions: [
+      ["He didn't had time to have breakfast.", "He didn't have time to have breakfast.", "He had no time to have breakfast."],
+      ["He realised that he has forgotten his keys.", "He realised that he had forgotten his keys."]
+    ]
+  },
+  {
+    titreFr: "6. Quel est le temps ?",
+    titreEn: "Which tense is it?",
+    qcm: [
+      ["He was sleeping deeply.", "Past Continuous*", "Past Simple", "Past Perfect"]
+    ]
   }
 ];
